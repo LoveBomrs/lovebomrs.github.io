@@ -2,6 +2,51 @@
 layout: default
 ---
 
+
+## Yesterday 
+[@CityOfLosAngeles : Total Suspended Solids](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=13.06/-13154117.05/3992508.43&layers=AQV202610_tss_20261219_landsat:1.00:0.00:30.00:default) [@STATEOFCALiFORNAiA @USGS @cbs-news-data](https://share.google/aimode/oBRnapwlQebdXOX8u)
+<img  alt="image" src="https://github.com/user-attachments/assets/f9d89401-05ef-4a4e-8b7a-b3ccf930392d" />
+
+Total suspended solids (TSS) are undissolved solid particles floating in water that get trapped on a filter—typically measured as a dry weight in milligrams per liter (mg/L). Unlike total dissolved solids (TDS), which pass through the filter (like salts and minerals), TSS captures larger inorganic and organic bits such as silt, clay, sand, algae, plankton, bacteria, and decaying plant matter. [1](https://www.wwdmag.com/utility-management/article/10939708/what-is-total-suspended-solids-tss), [2](https://en.wikipedia.org/wiki/Total_suspended_solids), [3](https://datastream.org/en-ca/guidebook/total-suspended-solids-tss-and-total-dissolved-solids-tds), [4](https://archive.epa.gov/water/archive/web/html/vms58.html), [5](https://fieldreport.caes.uga.edu/publications/C1276/understanding-laboratory-wastewater-tests-ii-solids-ts-tss-tds-tvs-tfs/)
+
+Common Sources
+
+• Natural erosion & runoff: Rain washing topsoil, silt, and debris off bare slopes or riverbanks. [1](https://www.fondriest.com/environmental-measurements/parameters/water-quality/turbidity-total-suspended-solids-water-clarity/), [2](https://archive.epa.gov/water/archive/web/html/vms58.html)
+• Human & urban activity: Construction sites, road runoff, agriculture, industrial discharges, and sewage. [1](https://www.youtube.com/watch?v=7AAIKBndmaM&t=23), [2](https://archive.epa.gov/water/archive/web/html/vms58.html), [3](https://www.wwdmag.com/utility-management/article/10939708/what-is-total-suspended-solids-tss)
+• Biological activity: Algae blooms, die-offs, and stirred-up bottom sediment. [1](https://www.wwdmag.com/utility-management/article/10939708/what-is-total-suspended-solids-tss), [2](https://archive.epa.gov/water/archive/web/html/vms58.html)
+
+Why It Matters & Typical Benchmarks
+
+• Aquatic ecosystems: High TSS clouds the water, blocking sunlight needed for photosynthesis, raising temperatures, lowering dissolved oxygen as organics decay, clogging fish gills, and smothering eggs. [1](https://datastream.org/en-ca/guidebook/total-suspended-solids-tss-and-total-dissolved-solids-tds), [2](https://www.wwdmag.com/utility-management/article/10939708/what-is-total-suspended-solids-tss), [3] (https://www.youtube.com/watch?v=7AAIKBndmaM&t=23)
+• Infrastructure & treatment: Particles can coat pipes, foul membranes, and carry hitchhiking pollutants like heavy metals or pathogens. [1](https://www.sciencedirect.com/topics/engineering/total-suspended-solid), [2](https://www.wwdmag.com/utility-management/article/10939708/what-is-total-suspended-solids-tss), [3](https://www.youtube.com/watch?v=7AAIKBndmaM&t=23)
+• Reference ranges: Cold-water habitats are often cited around under 20 mg/L, warm-water habitats below 30 mg/L, and values above 40–80 mg/L as noticeably cloudy or impaired; municipal wastewater effluent is commonly regulated under 30 mg/L (exact permits vary by jurisdiction). [1](https://upperwapsi.org/plan/challenges-and-opportunities/water-quality/total-suspended-solids-tss/), [2](https://www.youtube.com/watch?v=7AAIKBndmaM&t=23)
+
+Health Context (Drinking Water)
+
+TSS itself is primarily an operational and aesthetic water-quality measure rather than a single health-based contaminant standard. Elevated particles can shield microbes from disinfection, contribute to gastrointestinal illness if pathogens are present, and complicate treatment—which is why utilities track clarity closely. [1](https://www.wwdmag.com/utility-management/article/10939708/what-is-total-suspended-solids-tss), [2](https://archive.epa.gov/water/archive/web/html/vms58.html), [3](https://www.youtube.com/watch?v=7AAIKBndmaM&t=23)
+
+How It's Measured & Removed
+
+• Lab gravimetric test: A measured volume of water is pulled through a pre-weighed glass-fiber filter (often around 1.5–2 µm nominal retention depending on the method), dried in an oven (commonly 103–105 °C), cooled, and reweighed. [1](https://www.youtube.com/watch?v=_fKGM040wvI&t=85), [2](https://en.wikipedia.org/wiki/Total_suspended_solids), [3](https://fieldreport.caes.uga.edu/publications/C1276/understanding-laboratory-wastewater-tests-ii-solids-ts-tss-tds-tvs-tfs/)
+• Turbidity pairing: Optical turbidity sensors estimate cloudiness continuously in the field, though operators still calibrate against lab TSS for a specific water body. [1](https://www.wwdmag.com/utility-management/article/10939708/what-is-total-suspended-solids-tss), [2](https://en.wikipedia.org/wiki/Total_suspended_solids), [3](https://datastream.org/en-ca/guidebook/total-suspended-solids-tss-and-total-dissolved-solids-tds) @nasa-jpl @podaac
+• Removal: Sedimentation/settling basins, coagulation and flocculation, media/membrane filtration, and vegetated buffers or constructed wetlands. [1](https://www.renkeer.com/what-is-total-suspended-solids/), [2](https://www.sciencedirect.com/topics/engineering/total-suspended-solid), [3](https://www.fondriest.com/environmental-measurements/parameters/water-quality/turbidity-total-suspended-solids-water-clarity/)
+For deeper lab procedures, see the UGA Extension Solids Field Report, or check ScienceDirect's Total Suspended Solid overview for engineering and treatment context. [1](https://fieldreport.caes.uga.edu/publications/C1276/understanding-laboratory-wastewater-tests-ii-solids-ts-tss-tds-tvs-tfs/), [2](https://www.sciencedirect.com/topics/engineering/total-suspended-solid)
+If you have a specific sample or goal in mind, share:
+• Water source (tap, well, stormwater, wastewater, aquarium)
+• Measured value or lab/sensor method (if you already have one)
+• Main concern (permit compliance, filtration sizing, ecosystem health)
+I can help interpret the numbers or narrow down the right test or treatment steps.
+Sponsored
+Water Data Management Tools
+To log water testing and compliance metrics without manual spreadsheets, digital utility platforms can help.
+Waterly provides digital data management tools for water and wastewater operators to track daily plant metrics and compliance.
+Waterly
+https://www.waterly.com
+Waterly - Connect anything to Waterly
+Operators pick Waterly for faster, easier daily rounds, and a lot less spreadsheets.
+AI can make mistakes, so double-check responses. Conversations aren't shared with advertisers, and they don't control AI responses.
+
+
 Text can be **bold**, _italic_, ~~strikethrough~~ or `keyword`.
 
 [Link to another page](./another-page.html).
