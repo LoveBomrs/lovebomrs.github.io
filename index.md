@@ -3,6 +3,11 @@ layout: default
 ---
 
 
+[![Gem Version](https://badge.fury.io/rb/jekyll-theme-leap-day.svg)](https://badge.fury.io/rb/jekyll-theme-leap-day) // Jekyll {{ jekyll.version }} // {{ "now" | date: "%Y-%m-%d %H:%M:%S" }} // `jekyll.version`  {{ jekyll.version }} 
+{{ page.date | date: "%m/%d/%Y/%r" }}
+ {{ site.time | date: '%B %d, %Y' }}
+{{ site.time }} 
+ {{ site.title | default: site.github.repository_name }}
 ## Yesterday 
 [@CityOfLosAngeles : Total Suspended Solids](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=13.06/-13154117.05/3992508.43&layers=AQV202610_tss_20261219_landsat:1.00:0.00:30.00:default) [@STATEOFCALiFORNAiA @USGS @cbs-news-data](https://share.google/aimode/oBRnapwlQebdXOX8u)
 <img  alt="image" src="https://github.com/user-attachments/assets/f9d89401-05ef-4a4e-8b7a-b3ccf930392d" />
