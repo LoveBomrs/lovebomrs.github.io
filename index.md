@@ -3,6 +3,9 @@ layout: default
 ---
 
 
+[@CityOFLOSANGELEs holly Mitchell WebSafeFontSampler https://codepen.io/Virtiserv000/pen/GgmVgKx](https://codepen.io/Virtiserv000/pen/GgmVgKx)
+<img   alt="image" src="https://github.com/user-attachments/assets/1a838244-5b37-4c38-bc5b-19fdfd06fd63" />
+
 ## @deptofwar here is our DNS @nasa-jpl
 # A Records 
 
