@@ -3,7 +3,7 @@ layout: default
 ---
 
 @weather-gov @nasa-jpl
-This is drought related
+This is drought related [@usgs @nasa](https://github.com/Virtiserv000/virtiserv000.github.io/blob/master/assets/plots/GIOVANNI-GPM_3IMERGHHE_07_randomErrorY94Qxohp.kmz)
 
 ![https://raw.githubusercontent.com/Virtiserv000/virtiserv000.github.io/refs/heads/master/assets/plots/GIOVANNI-outputsajkV7yD.png @eosdis-nasa @doug-newman-nasa](https://raw.githubusercontent.com/Virtiserv000/virtiserv000.github.io/refs/heads/master/assets/plots/GIOVANNI-outputsajkV7yD.png) 
 
