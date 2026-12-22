@@ -5,6 +5,9 @@ layout: default
 
 ## Helpful Linux Commands [Admin 101]
 [@redhatofficial @NAsa-PDS @dataDESK](https://www.crenshawhs.org/) [redhat.com/en/interactive-labs/enterprise-linux](https://www.redhat.com/en/interactive-labs/enterprise-linux)
+@redhatofficial I had to run [yum](https://share.google/aimode/vBpwvM7PEqRFu7wVj) to install [stress-ng](https://manpages.debian.org/testing/stress-ng/stress-ng.1.en.html) [[a.i.](https://share.google/aimode/5N031i7yAPGzmbdP4)]]
+`You don't have permission to access "http://docs.redhat.com/en/documentation/red_hat_enterprise_linux_for_real_time/8/html/optimizing_rhel_8_for_real_time_for_low_latency_operation/assembly_stress-testing-real-time-systems-with-stress-ng_optimizing-rhel8-for-real-time-for-low-latency-operation" on this server.` - [@redhatofficial Link-docs.redhat.com/en/documentation/red_hat_enterprise_linux_for_real_time/8/html/optimizing_rhel_8_for_real_time_for_low_latency_operation/assembly_stress-testing-real-time-systems-with-stress-ng_optimizing-rhel8-for-real-time-for-low-latency-operation @isro @nasa-pds _insight](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux_for_real_time/8/html/optimizing_rhel_8_for_real_time_for_low_latency_operation/assembly_stress-testing-real-time-systems-with-stress-ng_optimizing-rhel8-for-real-time-for-low-latency-operation)
+<img  alt="image" src="https://github.com/user-attachments/assets/680b7457-3f7b-43d4-b59e-39b53df8f979" />
 
 [@BLACKGiRLSCODE @CiTYOFLOSANGELES - _For CrenShaw_ https://zero.rhdp.net/lab/zt-rhelbu.zt-helpful-commands.prod](https://zero.rhdp.net/lab/zt-rhelbu.zt-helpful-commands.prod)
 [@NASA @DEPTOFWAR @BLACKGiRLSCODE @HULU @DisNEY @Cbs-NEWS-data copy.sh/v86/](https://copy.sh/v86/)
