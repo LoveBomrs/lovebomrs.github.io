@@ -174,11 +174,9 @@ header h1 {
   line-height: 1.5;
   margin: 0 0 0 -40px;
   font-weight: bold;
-  font-family: Monaco, "Bitstream Vera Sans Mono", "Lucida Console", Terminal, monospace;
-  color: $conifer;//$header;
-  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.1),
-               0 0 5px rgba(181, 232, 83, 0.1),
-               0 0 10px rgba(181, 232, 83, 0.1);
+  text-shadow: 0 0 8px #ffffff;
+  font-family: VT323, Monaco, "Bitstream Vera Sans Mono", "Lucida Console", Terminal, monospace;
+  color: white;
   letter-spacing: -1px;
   -webkit-font-smoothing: antialiased;
   @include media-max-width($container-max-width) {
@@ -267,6 +265,12 @@ blockquote {
   color: $blockquote-color;
   padding-left: 10px;
   border-left: 1px dotted $blockquote-border;
+    color: white;
+  background: transparent
+    url(https://raw.githubusercontent.com/ThakaRashard/tr/refs/heads/master/assets/images/PrairieWind.png);
+  background-size: tile;
+    text-shadow: 0 0 8px #ffffff;
+
 }
 
 pre {
@@ -314,6 +318,122 @@ hr {
 
 /* Buttons
 */
+
+
+.office {
+  justify-content: space-evenly;
+  padding: 20px;
+  border-style: inset;
+  border: 1px solid #08a0e9;
+  border-radius: 0px 0px 0px 0px;
+  font: normal 10px/18px Arial, "Helvetica Neue", Helvetica, sans-serif;
+  display: flex;
+  flex-direction: column;
+  column-count: auto;
+  flex-wrap: wrap;
+  color: white;
+  background: transparent
+    url(https://photojournal.jpl.nasa.gov/archive/PIA02831.gif);
+  
+  margin: 10%;
+}
+.font {
+  column-count: 2;
+  column-fill: balance-all;
+  padding: 10px;
+  flex-grow: 1;
+  flex-basis: 200px;
+  margin: 10px;
+  text-align: left;
+  color: white;
+  background: transparent
+    url(https://raw.githubusercontent.com/ThakaRashard/tr/refs/heads/master/assets/images/PrairieWind.png);
+  background-size: tile;
+  
+  border-style: inset;
+  border: 1px solid #08a0e9;
+  border-radius: 1px 1px 1px 1px;
+  border-radius: 1
+  flex: 1;
+  align-items: stretch;
+  
+}
+.trebuchet {
+  font: bold 10px/18px "Trebuchet MS";
+  display: block;
+  line-height: 1.2em;
+  font-size: 150%;
+}
+.logoF {font-size:650%;}
+.bigcaslon {
+  font: normal 10px/18px "Big Caslon";
+  display: block;
+  line-height: 1.2em;
+  font-size: 150%;
+}
+.lucidaconsole {
+  font: normal 10px/18px "Lucida Console";
+  display: block;
+  line-height: 1.2em;
+  font-size: 150%;
+}
+.Tahoma {
+  font: normal 10px/18px Tahoma;
+  display: block;
+  padding: 20px;
+  font-size: 150%;
+  letter-spacing: .1rem;
+}
+.arialnarrow {
+  font: normal 10px/18px "Arial Narrow";
+  display: block;
+  padding: 20px;
+  font-size: 150%;
+  letter-spacing: .01rem;
+}
+.verdana {
+  font: normal 10px/18px verdana;
+  display: block;
+  padding: 20px;
+  font-size: 150%;
+}
+.arial {
+  font: normal 10px/18px Arial, "Helvetica Neue", Helvetica, sans-serif;
+  display: block;
+  padding: 20px;
+  font-size: 150%;
+}
+.arialbold {
+  font: bold 10px/18px Arial;
+  display: block;
+  padding: 20px;
+  font-size: 150%;
+}
+.arialblack {
+  font: normal 10px/18px Arial Black;
+  display: block;
+  padding: 20px;
+  font-size: 150%;
+}
+.georgia {
+  font: normal 10px/18px georgia;
+  display: block;
+  line-height: 1.1em;
+  padding: 20px;
+  font-size: 150%;
+}
+.Baskerville {
+  font: normal 10px/18px Baskerville;
+  display: block;
+  padding: 20px;
+  font-size: 150%;
+}
+.Courier {
+  font: normal 10px/18px Courier;
+  display: block;
+  padding: 20px;
+  font-size: 150%;
+}
 
 .btn {
   display: inline-block;
