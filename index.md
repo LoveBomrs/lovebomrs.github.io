@@ -2,6 +2,13 @@
 layout: default
 ---
 
+@weather-gov @nasa-jpl
+This is drought related
+
+![https://raw.githubusercontent.com/Virtiserv000/virtiserv000.github.io/refs/heads/master/assets/plots/GIOVANNI-outputsajkV7yD.png @eosdis-nasa @doug-newman-nasa](https://raw.githubusercontent.com/Virtiserv000/virtiserv000.github.io/refs/heads/master/assets/plots/GIOVANNI-outputsajkV7yD.png) 
+
+[earth.google.com/web/ @nasa-jpl](https://earth.google.com/web/@35.35813103,-112.99879163,1520.89724484a,2151951.14307404d,35y,0h,0t,0r/data=CgRCAggBMikKJwolCiExVWkxbEJtcGZxRGRENVJGeDZKb3JLdWo5NEJnWURPVjUgAToDCgEwQgIIAEoICNClwpsBEAE?utm_source=google&utm_medium=cpc&utm_campaign=earth26_pmax_projectcreation_genAI&utm_content=pmax_earthweb&gclsrc=aw.ds&gad_source=1&gad_campaignid=24579624191&gbraid=0AAAAAD7yuMvgX_GQan7ECt2WoC71APqjH&gclid=CjwKCAiAuaPZBhBXEiwAYNuvuurN0cE3VcBxnD0KDYMaClL7AWk9m9BOCkrCsFzAmx1ib_9PsQ8PrRoCulcQAvD_BwE)
+<img  alt="image" src="https://github.com/user-attachments/assets/55d32ddc-788c-4f52-838b-417ea51a12f9" />
 
 ## Helpful Linux Commands [Admin 101]
 [@redhatofficial @NAsa-PDS @dataDESK](https://www.crenshawhs.org/) [redhat.com/en/interactive-labs/enterprise-linux](https://www.redhat.com/en/interactive-labs/enterprise-linux)
