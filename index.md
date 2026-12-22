@@ -3,6 +3,79 @@ layout: default
 ---
 
 
+## @deptofwar here is our DNS @nasa-jpl
+# A Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| jpl.nasa.gov | 600 | 35.162.200.176 | 
+| jpl.nasa.gov | 600 | 35.160.65.171 | 
+| jpl.nasa.gov | 600 | 54.68.88.92 | 
+
+# MX Records 
+
+| Name | TTL | Data | Address | Preferences | 
+|------|-----|------|---------|-------------|
+| jpl.nasa.gov | 21600 | 67.231.155.103 | mxb-0020b901.gslb.pphosted.com. | 20 | 
+| jpl.nasa.gov | 21600 | 67.231.155.103 | mxa-0020b901.gslb.pphosted.com. | 20 | 
+
+# NS Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| jpl.nasa.gov | 21360 | a1-91.akam.net. | 
+| jpl.nasa.gov | 21360 | a14-67.akam.net. | 
+| jpl.nasa.gov | 21360 | a7-65.akam.net. | 
+| jpl.nasa.gov | 21360 | a2-67.akam.net. | 
+| jpl.nasa.gov | 21360 | a11-67.akam.net. | 
+| jpl.nasa.gov | 21360 | a8-65.akam.net. | 
+
+# SOA Records 
+
+| Name | TTL | Mname | Rname | Serial | Refresh | Retry | Expire | 
+|------|-----|-------|-------|--------|---------|-------|--------|
+| jpl.nasa.gov | 21600 | gm-pas.jpl.nasa.gov. | hostmaster.jpl.nasa.gov. | 2021101957 | 10800 | 3600 | 2419200 | 
+
+# TXT Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| jpl.nasa.gov | "600" | "webexdomainverification.MFY6=5eb83660-8f20-4820-a8d4-cea60afbf98c" | 
+| jpl.nasa.gov | "600" | "iContact1389932" | 
+| jpl.nasa.gov | "600" | "MS=ms17220702" | 
+| jpl.nasa.gov | "600" | "apple-domain-verification=gyslrWod3yVFfroU" | 
+| jpl.nasa.gov | "600" | "apple-domain-verification=CrDyxQu4EXhG640s" | 
+| jpl.nasa.gov | "600" | "smartsheet-gov-site-validation=_k81IedpfEGHg3ymPBWe2tkcoUWfptWj" | 
+| jpl.nasa.gov | "600" | "autodesk-domain-verification=H9FrQrO-734hD9tlSeFb" | 
+| jpl.nasa.gov | "600" | "iContact1862074" | 
+| jpl.nasa.gov | "600" | "apple-domain-verification=ajJROzcyESiCet39" | 
+| jpl.nasa.gov | "600" | "08ffa807-da50-4759-b784-96971f49b061" | 
+| jpl.nasa.gov | "600" | "box-domain-verification=ff9fdfa2246d571fd99a42e933430aeb707f793f5263c72dcba8cd266714dba2" | 
+| jpl.nasa.gov | "600" | "beam-verification=bVjQvEm9t7GOWB77jDlQXnaFLbO4i7AfxYGCTrjLSHQt2R0O" | 
+| jpl.nasa.gov | "600" | "webexdomainverification.M979=4c83fc08-2e4f-4178-a2ac-9604ae1d1216" | 
+| jpl.nasa.gov | "600" | "amazonses:b6suq4INkZXiMBQq6EnylAa+hoVAbUkfwLWsPbuid9M=" | 
+| jpl.nasa.gov | "600" | "FFE6-E6AC-6BC0-C643-CD3A-C183-A312-F981" | 
+| jpl.nasa.gov | "600" | "webexdomainverification.433WA=8b55702b-23f2-40f8-aa94-3dec5654e1f8" | 
+| jpl.nasa.gov | "600" | "amazonses:patdoCCl2hO39ISRHQX8mmIYpX/BenOi1aM6r824/gI=" | 
+| jpl.nasa.gov | "600" | "mongodb-site-verification=BcS3xkTpGfzUYqP08TM3t0ywhxKMxCV3" | 
+| jpl.nasa.gov | "600" | "slack-domain-verification=43gtgnT7TSEA5A9vdR05r9scysFho5Gfk8qIysMK" | 
+| jpl.nasa.gov | "600" | "v=spf1 include:spfa.jpl.nasa.gov include:spfb.jpl.nasa.gov -all" | 
+
+# DS Records 
+
+| Name | TTL | Key Tag | Algorithm | Digest Type | Digest | 
+|------|-----|---------|-----------|-------------|--------|
+| jpl.nasa.gov | 21600 | 44764 | 8 | 2 | A46C6585A7B56BA6BE7B5786FD75E365A5A2850A4AD74A844D88CCD0E7DDF253 | 
+
+# DNSKEY Records 
+
+| Name | TTL | Algorithm ID | Protocol | Type | Key ID | Key | 
+|------|-----|--------------|----------|------|--------|-----|
+| jpl.nasa.gov | 7200 | 8 | 3 | ZSK | 29355 | "AwEAAff3dA3m1jh8nsJmUeuYAaFYR5GJoXYL9I7F6O5AYxMobkP9CUGm2/jMFoYh3NupFS61VwqzCeBR7Ww/LtVQQq5p8TmFeq5lud5Q//PCuxQ8JAUsVfk6h3xDAlbqnjoPEAFQ4iA7MCBiTlmZwDyeZ1rd8uPAExD8PARAa7Yj80tP" | 
+| jpl.nasa.gov | 7200 | 8 | 3 | KSK | 44764 | "AwEAAdQj3tBxWTcvLVYabByEIgN7Obxgfbx4SpBQWJv/QQ478GyefuoIaIe/2evpzdbDl8j+yp9eSJSVRqy0bW1QDre5PXLTLm0PgH26YXugWyGX2C95pnzkOSGKOnWoDO20VGryLctf7GZqHeheJufxEkt8xuhbupnXfn03MgjGHnwCh1JXYDCAVSaB6vY17ZLZrUTVZLzU2/yl9lwrBIKMolle5MHoTiKc0u4qi4evFtJMwq/MRFH1gtxNot0Lo4xa+PbKRXry24BAWWU33KODcDzdezHm5Ffz2df6R+4fChCf2nHhve9g0t44PVcaowqQKbXfi9RP3zPjZXNuXJExA60=" | 
+| jpl.nasa.gov | 7200 | 8 | 3 | ZSK | 16411 | "AwEAAbxrv4K7viuEVYrtFl11W96vHrmvkzA+POs161fYHud2fouWXIhHa5woBSqmwUTZxUV9h5RvW0u9Tqy7EAhWnqZMfxNS8AfXge7M6JF+xe7rG5FKL90eqrMMhB99mMznDOILVeN7iye3jXGRnYuIpwC4sdMrFLj4h78eTvq0skuZ" | 
+
+
 
 ## LaCity.ORg @CityOFLosangeles
 # A Records 
