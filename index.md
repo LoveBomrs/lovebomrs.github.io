@@ -3,6 +3,54 @@ layout: default
 ---
 
 
+[@la-county-isd @nasa-pds @cityOfLosAngeles https://dnschecker.org/all-dns-records-of-domain.php?query=lacity.gov&rtype=ALL&dns=google](https://dnschecker.org/all-dns-records-of-domain.php?query=lacity.gov&rtype=ALL&dns=google) 
+[@whitehouse ](lacity.gov)
+# A Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| lacity.gov | 20667 | 23.206.121.206 | 
+| lacity.gov | 20667 | 23.206.121.208 | 
+
+# MX Records 
+
+| Name | TTL | Data | Address | Preferences | 
+|------|-----|------|---------|-------------|
+| lacity.gov | 3600 | 172.253.62.27 | aspmx.l.google.com. | 1 | 
+| lacity.gov | 3600 | 192.178.223.27 | alt3.aspmx.l.google.com. | 10 | 
+| lacity.gov | 3600 | 172.253.157.26 | alt4.aspmx.l.google.com. | 10 | 
+| lacity.gov | 3600 | 192.178.234.26 | alt1.aspmx.l.google.com. | 5 | 
+| lacity.gov | 3600 | 172.253.116.27 | alt2.aspmx.l.google.com. | 5 | 
+
+# NS Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| lacity.gov | 20685 | ns4.dnsmadeeasy.com. | 
+| lacity.gov | 20685 | ns0.dnsmadeeasy.com. | 
+| lacity.gov | 20685 | ns1.dnsmadeeasy.com. | 
+| lacity.gov | 20685 | ns3.dnsmadeeasy.com. | 
+| lacity.gov | 20685 | ns2.dnsmadeeasy.com. | 
+
+# SOA Records 
+
+| Name | TTL | Mname | Rname | Serial | Refresh | Retry | Expire | 
+|------|-----|-------|-------|--------|---------|-------|--------|
+| lacity.gov | 21600 | ns10.digicertdns.com. | dns.digicertdns.com. | 2009060541 | 43200 | 3600 | 1209600 | 
+
+# TXT Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| lacity.gov | "3600" | "google-site-verification=gEBi2bgm0053bjwPWNKXVb7tBC81-EZ5M3XzErE8EFc" | 
+| lacity.gov | "3600" | "v=spf1 include:_spf.google.com -all" | 
+| lacity.gov | "3600" | "ms-domain-verification=a2e776d7-74c5-436e-9a58-a5771f8aa7fb" | 
+| lacity.gov | "3600" | "lucid-verification=!Sy4WneQkIq$" | 
+| lacity.gov | "3600" | "omnissa-connect-verification-074bd3d9-a8e2-4595-beed-2b73f378fadc" | 
+| lacity.gov | "3600" | "google-site-verification=xvnsMe8Sc3LM_muzNrsFL7PqXACKRIl-IynS3e4CAEE" | 
+
+
+
 [@Cityoflosangeles lapl.org/ @deptofwar @nasa-jpl @STATEOFCALiFORNiA @CiSAGOV](https://www.lapl.org/)
 
 # A Records 
