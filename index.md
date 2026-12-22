@@ -3,6 +3,57 @@ layout: default
 ---
 
 
+[@Cityoflosangeles lapl.org/ @deptofwar @nasa-jpl @STATEOFCALiFORNiA @CiSAGOV](https://www.lapl.org/)
+
+# A Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| lapl.org | 10587 | 185.178.196.1 | 
+
+# AAAA Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| lapl.org | 14400 | 2a0a:6c80::1 | 
+
+# MX Records 
+
+| Name | TTL | Data | Address | Preferences | 
+|------|-----|------|---------|-------------|
+| lapl.org | 86400 | 172.253.116.26 | alt2.aspmx.l.google.com. | 2 | 
+| lapl.org | 86400 | 192.178.234.26 | alt1.aspmx.l.google.com. | 2 | 
+| lapl.org | 86400 | 142.251.16.26 | aspmx.l.google.com. | 1 | 
+| lapl.org | 86400 | 172.253.157.27 | alt4.aspmx.l.google.com. | 3 | 
+| lapl.org | 86400 | 192.178.223.27 | alt3.aspmx.l.google.com. | 3 | 
+
+# NS Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| lapl.org | 14400 | ns2.lapl.org. | 
+| lapl.org | 14400 | ns1.lapl.org. | 
+| lapl.org | 14400 | ns3.lapl.org. | 
+
+# SOA Records 
+
+| Name | TTL | Mname | Rname | Serial | Refresh | Retry | Expire | 
+|------|-----|-------|-------|--------|---------|-------|--------|
+| lapl.org | 14400 | gridmaster.lapl.org. | hostmaster.lapl.org. | 2026112407 | 10800 | 3600 | 604800 | 
+
+# TXT Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| lapl.org | "14400" | "google-site-verification=k_BVCZNhLluD6XQua-Xn5LQdJBt8NSjhgFd0SyZV4V4" | 
+| lapl.org | "14400" | "google-site-verification=7OQt1oaaTvKkzwl6tgucPZiOv_9msq0vj76MHeLc0aA" | 
+| lapl.org | "14400" | "knowbe4-site-verification=3407fcda6a89d744661ea9995039ac3c" | 
+| lapl.org | "14400" | "google-site-verification=D-GZF2VewIH67oE7MozxWldPUN66ssXzCjjXD7SsA0E" | 
+| lapl.org | "14400" | "MS=6C5B0E49004069A7E785983A16FA290BF96EED27" | 
+| lapl.org | "14400" | "apple-domain-verification=KfSTFVQXRV05ZcG2" | 
+| lapl.org | "14400" | "v=spf1 mx ip4:173.196.26.80/29 ip4:173.196.26.95 ip4:173.196.26.94 ip4:45.79.68.140 ip4:97.107.141.21 ip6:fe80::f03c:91ff:fedf:7e33/64 ip4:52.1.14.157 ip4:107.23.16.222 ip4:54.173.83.138 include:_spf.google.com include:spf.mailjet.com ~all" | 
+
+
 [![Gem Version](https://badge.fury.io/rb/jekyll-theme-leap-day.svg)](https://badge.fury.io/rb/jekyll-theme-leap-day) // Jekyll {{ jekyll.version }} // {{ "now" | date: "%Y-%m-%d %H:%M:%S" }} // `jekyll.version`  {{ jekyll.version }} 
 {{ page.date | date: "%m/%d/%Y/%r" }}
  {{ site.time | date: '%B %d, %Y' }}
