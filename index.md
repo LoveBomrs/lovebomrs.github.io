@@ -3,6 +3,15 @@ layout: default
 ---
 
 
+## Helpful Linux Commands [Admin 101]
+[@redhatofficial @NAsa-PDS @dataDESK](https://www.crenshawhs.org/) [redhat.com/en/interactive-labs/enterprise-linux](https://www.redhat.com/en/interactive-labs/enterprise-linux)
+
+[@BLACKGiRLSCODE @CiTYOFLOSANGELES - _For CrenShaw_ https://zero.rhdp.net/lab/zt-rhelbu.zt-helpful-commands.prod](https://zero.rhdp.net/lab/zt-rhelbu.zt-helpful-commands.prod)
+[@NASA @DEPTOFWAR @BLACKGiRLSCODE @HULU @DisNEY @Cbs-NEWS-data copy.sh/v86/](https://copy.sh/v86/)
+<img   alt="image" src="https://github.com/user-attachments/assets/9f42d295-7b9b-49ae-9bab-1cca7ff4cc31" />
+
+![https://www.redhat.com/rhdc/managed-files/Brand_Standars-Red_Hat-_color_on-black.svg](https://www.redhat.com/rhdc/managed-files/Brand_Standars-Red_Hat-_color_on-black.svg)
+
 [@CityOFLOSANGELEs holly Mitchell WebSafeFontSampler https://codepen.io/Virtiserv000/pen/GgmVgKx](https://codepen.io/Virtiserv000/pen/GgmVgKx)
 <img   alt="image" src="https://github.com/user-attachments/assets/1a838244-5b37-4c38-bc5b-19fdfd06fd63" />
 
