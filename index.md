@@ -3,6 +3,69 @@ layout: default
 ---
 
 
+
+## LaCity.ORg @CityOFLosangeles
+# A Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| lacity.org | 21600 | 23.58.157.16 | 
+| lacity.org | 21600 | 23.58.157.13 | 
+
+# MX Records 
+
+| Name | TTL | Data | Address | Preferences | 
+|------|-----|------|---------|-------------|
+| lacity.org | 19776 | 172.253.157.26 | alt4.aspmx.l.google.com. | 10 | 
+| lacity.org | 19776 | 192.178.234.26 | alt1.aspmx.l.google.com. | 5 | 
+| lacity.org | 19776 | 192.178.223.26 | alt3.aspmx.l.google.com. | 10 | 
+| lacity.org | 19776 | 172.253.115.26 | aspmx.l.google.com. | 1 | 
+| lacity.org | 19776 | 172.253.116.26 | alt2.aspmx.l.google.com. | 5 | 
+
+# NS Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| lacity.org | 21600 | ns4.dnsmadeeasy.com. | 
+| lacity.org | 21600 | ns2.dnsmadeeasy.com. | 
+| lacity.org | 21600 | ns0.dnsmadeeasy.com. | 
+| lacity.org | 21600 | ns1.dnsmadeeasy.com. | 
+| lacity.org | 21600 | ns3.dnsmadeeasy.com. | 
+
+# SOA Records 
+
+| Name | TTL | Mname | Rname | Serial | Refresh | Retry | Expire | 
+|------|-----|-------|-------|--------|---------|-------|--------|
+| lacity.org | 21600 | ns10.digicertdns.com. | dns.digicertdns.com. | 2009224315 | 43200 | 3600 | 1209600 | 
+
+# TXT Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| lacity.org | "3600" | "ns2.bdm.microsoftonline.com" | 
+| lacity.org | "3600" | "globalsign-domain-verification=a8ce9e26c8c2d4d0e27e915b6f423e72" | 
+| lacity.org | "3600" | "google-site-verification=flfvWg7S2p_h7VOnlDZYyZug6fumwWfz_SDnrSVPh24" | 
+| lacity.org | "3600" | "docusign=3b85e379-88dd-467e-a926-0b63f700d89a" | 
+| lacity.org | "3600" | "ns3.bdm.microsoftonline.com" | 
+| lacity.org | "3600" | "ns1.bdm.microsoftonline.com" | 
+| lacity.org | "3600" | "bGFzYW5pdGF0aW9u" | 
+| lacity.org | "3600" | "MS=ms75803052" | 
+| lacity.org | "3600" | "MS=ms67733953" | 
+| lacity.org | "3600" | "lahd_srvadmin_proof_of_ownership_02092022 32600" | 
+| lacity.org | "3600" | "SFMC-ncJyU8WUemnFy1TPp3EN9hIeBeBqSlQfD6yPY2pl" | 
+| lacity.org | "3600" | "heroku-domain-verification=mxxujiigz7emosfzdpnqosrugnfwaixjw7/ax2l/oq" | 
+| lacity.org | "3600" | "h1-domain-verification=JVSVqaWKBowjkfWRXV3nbXvypHMrdfN42QPVWGkxBU8jw3mf" | 
+| lacity.org | "3600" | "MS=DF64969D6591FC0DC57C044898756F62FDDBBB5A" | 
+| lacity.org | "3600" | "_globalsign-domain-verification=QUBtdTL4KosckNHlwaHKyGu-BDF_wm-Y1WAtBbIefJ" | 
+| lacity.org | "3600" | "atlassian-domain-verification=/K0zXax3mquIrPOouzizSBLscd0v4A34feqNWC6scRH/ZYMr/jzbWi0bVpFpexTZ" | 
+| lacity.org | "3600" | "bw=9JZfAZ93WxPdYVqff5JNU3CBy+fF22dIPwK04oP8ip4w" | 
+| lacity.org | "3600" | "_globalsign-domain-verification=AFhp9Ei-9CLm9UhEX1j7QzaDhyb43wl-B8vj_XYCWo" | 
+| lacity.org | "3600" | "omnissa-connect-verification-5a8fed21-37e3-4981-ae6e-dcc2ed61cf40" | 
+| lacity.org | "3600" | "v=spf1 a ip4:161.149.240.0/24 ip4:161.149.49.0/24 ip4:74.125.148.0/22 ip4:161.149.63.0/24 ip4:161.149.95.0/24 ip4:216.151.85.250/32 include:_spf.google.com include:servers.mcsv.net include:_spf.salesforce.com include:spf-008a4302.pphosted.com    include:spf-009c9501.pphosted.com ~all" | 
+| lacity.org | "3600" | "ns4.bdm.microsoftonline.com" | 
+| lacity.org | "3600" | "brevo-code:5a890d526fbb944f2d377d25bda4de67" | 
+
+
 [@la-county-isd @nasa-pds @cityOfLosAngeles https://dnschecker.org/all-dns-records-of-domain.php?query=lacity.gov&rtype=ALL&dns=google](https://dnschecker.org/all-dns-records-of-domain.php?query=lacity.gov&rtype=ALL&dns=google) 
 [@whitehouse ](lacity.gov)
 # A Records 
