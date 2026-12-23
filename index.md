@@ -2,6 +2,9 @@
 layout: default
 ---
 
+![https://cdec.water.ca.gov/images/dwr-logo-new1.png](https://cdec.water.ca.gov/images/dwr-logo-new1.png) 
+[@nasa cdec.water.ca.gov/resapp/RescondMain](https://cdec.water.ca.gov/resapp/RescondMain)
+<img  alt="image" src="https://github.com/user-attachments/assets/74ee3acd-1213-404e-84bd-d971fcb47cdf" />
 
 [@CityOflosangeles @la-county-isd @usgs](https://share.google/aimode/WokcBiIrtliT9mq39) I'm trying to send [Supervisor Kathy Barger](https://lacounty.gov/government/board-of-supervisors/kathryn-barger/) the volume of our resiviors during the [fires](https://ra5hard.github.io/2026/09/30/Los-Angeles-County-Fire_Data.html) but get this message `404 PAGE NOT FOUND: https://waterdata.usgs.gov/nj/nwis/current/?type=lake&group_key=basin_cd ` @nasa-jpl @eosdis-nasa hi @blackgirlscode Page not found: [ @doi-do /nj/nwis/current/?type=lake&group_key=basin_cd](https://waterdata.usgs.gov/nj/nwis/current/?type=lake&group_key=basin_cd)
 
