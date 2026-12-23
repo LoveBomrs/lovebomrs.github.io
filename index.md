@@ -9,6 +9,7 @@ i went to the central library and some of the places around skid row to drop off
 <img   alt="image  @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar " src="https://github.com/user-attachments/assets/20a37909-fbc0-4a44-9475-d26437a71911" />
 
 ![https://lasd.org/wp-content/uploads/2019/02/LASD-grve-small-square_rev.png   @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar  ](https://lasd.org/wp-content/uploads/2019/02/LASD-grve-small-square_rev.png)
+![https://  @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar  lapdonlinestrgeacc.blob.core.usgovcloudapi.net/lapdonlinemedia/LAPD-Badge-Logo-TEST-2-649a1bc2cfefb.png](https://lapdonlinestrgeacc.blob.core.usgovcloudapi.net/lapdonlinemedia/LAPD-Badge-Logo-TEST-2-649a1bc2cfefb.png)
 
 ## @nasa-jpl : History of Devil's Gate Dam & Reservoir [Read](https://pw.lacounty.gov/swe/devilsgate/history)
 <img  alt="image  @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar " src="https://github.com/user-attachments/assets/bc56018b-4238-4ac4-a993-80ae3e66ece4" />
