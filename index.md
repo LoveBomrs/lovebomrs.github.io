@@ -2,6 +2,11 @@
 layout: default
 ---
 
+
+<img  alt="image" src="https://github.com/user-attachments/assets/a31c8a79-1712-4c0b-a4ee-023e6a59caf4" />
+
+<img  alt="image @usgs @nasa " src="https://github.com/user-attachments/assets/0b9e32d9-468f-47b6-b6dc-2c67d7e3c694" />
+
 @weather-gov @nasa-jpl
 This is drought related [@usgs @nasa](https://github.com/Virtiserv000/virtiserv000.github.io/blob/master/assets/plots/GIOVANNI-GPM_3IMERGHHE_07_randomErrorY94Qxohp.kmz)
 
