@@ -2,6 +2,39 @@
 layout: default
 ---
 
+
+[Perseverance](https://www.planetary.org/space-missions/perseverance) is a six-wheeled, nuclear-powered NASA Mars rover that landed in Jezero Crater on February 18, 2021, to search for signs of ancient microbial life and collect rock and soil samples. [1](/goto?url=CAESagHEIkXXBTZv3GKrxdp9Iut22nNiSIJqojRKYYUd7CjsERP_HWqLL3FPdJigtGC9g6cpen4CMcSjRH4nCFeCsl5qeXl55tdK8k_9mqd8NU0uRWpanfjJLfq740zKFb-xsMmBYfkvlHLXuTU), [2](/goto?url=CAESfQHEIkXXAQQleweyAfiFV0B0qiGvDdoEeXWNyQSY3rjkxwucshsJ-jMkg4gg3SfIE1zW-O61RuviHqX7cE-BOpnUglNYDxm3PtfK9e2Wi4O_HMoPygrU8aIst1MLOBlalzR2q5NC4lK4DJ7NrbaYwXSJIDZxw7kImM4PFKN3), [3](/goto?url=CAESbQHEIkXX4NBMQDZidfiWZTaK96tYbYKg913Ct-zEj-A0kQMBwqNGLU4-FrtaVG0LhiVtJaD12epH4CaHlXlZd89nJ0X20mVNMiM2EV37wr129JDNWUzY74V2P6bl2lorcdRZKU97RZ0EQUnhzMo)
+
+
+![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLF_2075_0851155696_191ECM_N0940000NCAM00501_01_295J01_1200.jpg](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLF_2075_0851155696_191ECM_N0940000NCAM00501_01_295J01_1200.jpg)
+![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLF_2075_0851155612_194ECM_N0940000NCAM00501_01_295J01_1200.jpg](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLF_2075_0851155612_194ECM_N0940000NCAM00501_01_295J01_1200.jpg)
+![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLF_2075_0851155545_285ECM_N0940000NCAM00501_01_295J01_1200.jpg]
+![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLF_2075_0851155478_895ECM_N0940000NCAM00501_01_295J01_1200.jpg](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLF_2075_0851155478_895ECM_N0940000NCAM00501_01_295J01_1200.jpg)
+![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLF_2075_0851155399_237ECM_N0940000NCAM00501_01_295J01_1200.jpg](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLF_2075_0851155399_237ECM_N0940000NCAM00501_01_295J01_1200.jpg) 
+
+### Mars Perseverance Sol 2075: Left Navigation Camera (Navcam)
+This image was acquired on Dec. 21, 2026 (Sol 2075) at the local mean solar time of 14:46:29.
+![https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLG_2075_0851155987_300ECM_N0940000NCAM00500_00_2I4J01_800.jpg](https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02075/ids/edr/browse/ncam/NLG_2075_0851155987_300ECM_N0940000NCAM00500_00_2I4J01_800.jpg) 
+
+
+
+Mission & Current Status
+
+• Built by: NASA-PDS 's Jet Propulsion Laboratory (nasa-JPL) in Pasadena, @STATEOFCalifornia, as part of the Mars 2020 mission (projected cost roughly $2.7B–$2.8B). [1](/goto?url=CAESXwHEIkXXWIuMhITzEizwqN1YW0B_SDv8YYZhpCqE0e3TjIpmnfVUgBYmmx58IBo-SzoL9enMpqvUOhgLVFqdNAcAbD7REkqofAnzJpw_o53MnP2ya-PpKwZ03KJUZoCA), [2](/goto?url=CAESYwHEIkXXCrtfzY2SdGVD3HXDPYgRZWXK3OudzNIQq1gpZYyPmrkuZmCHKODR9aTMgRYri0sD120vhtuX2vVvUR4RoAPcM3Q9dd0ouO6CZ1wpTddXtQs_OJQj0j0Hthz-6OL30g), [3](/goto?url=CAESagHEIkXXBTZv3GKrxdp9Iut22nNiSIJqojRKYYUd7CjsERP_HWqLL3FPdJigtGC9g6cpen4CMcSjRH4nCFeCsl5qeXl55tdK8k_9mqd8NU0uRWpanfjJLfq740zKFb-xsMmBYfkvlHLXuTU), [4] (/goto?url=CAESbQHEIkXX4NBMQDZidfiWZTaK96tYbYKg913Ct-zEj-A0kQMBwqNGLU4-FrtaVG0LhiVtJaD12epH4CaHlXlZd89nJ0X20mVNMiM2EV37wr129JDNWUzY74V2P6bl2lorcdRZKU97RZ0EQUnhzMo)
+• Distance & scale: About 28.14 miles (45.28 km) driven as of Sol 2072; weighs 2,260 lb (1,025 kg) and runs on a 110-watt MMRTG power source. [1](/goto?url=CAESfQHEIkXXAQQleweyAfiFV0B0qiGvDdoEeXWNyQSY3rjkxwucshsJ-jMkg4gg3SfIE1zW-O61RuviHqX7cE-BOpnUglNYDxm3PtfK9e2Wi4O_HMoPygrU8aIst1MLOBlalzR2q5NC4lK4DJ7NrbaYwXSJIDZxw7kImM4PFKN3), [2](/goto?url=CAESagHEIkXXBTZv3GKrxdp9Iut22nNiSIJqojRKYYUd7CjsERP_HWqLL3FPdJigtGC9g6cpen4CMcSjRH4nCFeCsl5qeXl55tdK8k_9mqd8NU0uRWpanfjJLfq740zKFb-xsMmBYfkvlHLXuTU)
+• Recent operations: Returned to normal primary UHF radio operations in December 2026 after resolving an October 30 anomaly, resuming science transmissions. [1](/goto?url=CAEScAHEIkXXrHOj65zFs2TubTZJ8viExuPmv5xkH8JFhjtL7V4Ov4bpnSiSc97hCCyY61fQQD5JLgvXULcwcYJzE2foIYv-44B60kpSzX3vSEqXA9jV7prw-DoLt929RZcaefTD5kTiOksZPIFmT4k8vsk)
+• Explore more: Check raw images, traverse animations, and mission updates on the NASA Science Mars 2020: Perseverance Rover page, or technical specs on Wikipedia's Perseverance (rover) entry. [1](/goto?url=CAEScAHEIkXXrHOj65zFs2TubTZJ8viExuPmv5xkH8JFhjtL7V4Ov4bpnSiSc97hCCyY61fQQD5JLgvXULcwcYJzE2foIYv-44B60kpSzX3vSEqXA9jV7prw-DoLt929RZcaefTD5kTiOksZPIFmT4k8vsk), [2](/goto?url=CAESagHEIkXXBTZv3GKrxdp9Iut22nNiSIJqojRKYYUd7CjsERP_HWqLL3FPdJigtGC9g6cpen4CMcSjRH4nCFeCsl5qeXl55tdK8k_9mqd8NU0uRWpanfjJLfq740zKFb-xsMmBYfkvlHLXuTU)
+
+Key Discoveries & Tech Demos
+
+• Potential biosignature: Its "Sapphire Canyon" core from the rock "Cheyava Falls" showed organic material, water history, and clues validated in Nature (September 2025) as potential biosignatures needing further study. [1](/goto?url=CAEScAHEIkXXrHOj65zFs2TubTZJ8viExuPmv5xkH8JFhjtL7V4Ov4bpnSiSc97hCCyY61fQQD5JLgvXULcwcYJzE2foIYv-44B60kpSzX3vSEqXA9jV7prw-DoLt929RZcaefTD5kTiOksZPIFmT4k8vsk)
+• Ingenuity helicopter: Hitchhiked to Mars and completed 72 flights—the first powered flights on another planet—before retiring in January 2024. [1](/goto?url=CAEShwEBxCJF19vIgvAF_Wfs7XuWNw8Ssr41eL1TTnKz6oLrZUNT6u-W7ezOMYRRxGE0EPqQnLOu4QDc6mQLZD8ko254DWBglkrSI2TnuM7Wz-HB-7ZtHxI9Y8bRKuCem-4amkuZAUGLAdgxcSwsFIcZzv_zNVNTJGefBDF-GFQMDz07_s2P2wUSoPc), [2](/goto?url=CAESbQHEIkXX4NBMQDZidfiWZTaK96tYbYKg913Ct-zEj-A0kQMBwqNGLU4-FrtaVG0LhiVtJaD12epH4CaHlXlZd89nJ0X20mVNMiM2EV37wr129JDNWUzY74V2P6bl2lorcdRZKU97RZ0EQUnhzMo), [3](/goto?url=CAESXwHEIkXXWIuMhITzEizwqN1YW0B_SDv8YYZhpCqE0e3TjIpmnfVUgBYmmx58IBo-SzoL9enMpqvUOhgLVFqdNAcAbD7REkqofAnzJpw_o53MnP2ya-PpKwZ03KJUZoCA)
+• MOXIE: Generated oxygen from Mars' carbon dioxide atmosphere in a technology demo that wrapped in September 2023. [1](/goto?url=CAEShwEBxCJF19vIgvAF_Wfs7XuWNw8Ssr41eL1TTnKz6oLrZUNT6u-W7ezOMYRRxGE0EPqQnLOu4QDc6mQLZD8ko254DWBglkrSI2TnuM7Wz-HB-7ZtHxI9Y8bRKuCem-4amkuZAUGLAdgxcSwsFIcZzv_zNVNTJGefBDF-GFQMDz07_s2P2wUSoPc)
+• Sample caching: Drills and seals cores for potential future return to Earth. [1](/goto?url=CAEShwEBxCJF1-kaxU-n7g4gSk92Oq6mbMj_1oFbRbZqM4XRkdXWhRtAOTXC6Pyks2YT1t8Hd51q--cSn-x6LFECbvPiQ97O90KB5uvR8NN4OdfUj1gKkgcZuylvycd-8i-eZnoLgc0ujAau9XrW9Rnfa8HLDdJU699hskSrCnovrBsibP53SZykquQ), [2](/goto?url=CAESXwHEIkXXWIuMhITzEizwqN1YW0B_SDv8YYZhpCqE0e3TjIpmnfVUgBYmmx58IBo-SzoL9enMpqvUOhgLVFqdNAcAbD7REkqofAnzJpw_o53MnP2ya-PpKwZ03KJUZoCA), [3](/goto?url=CAESfQHEIkXXAQQleweyAfiFV0B0qiGvDdoEeXWNyQSY3rjkxwucshsJ-jMkg4gg3SfIE1zW-O61RuviHqX7cE-BOpnUglNYDxm3PtfK9e2Wi4O_HMoPygrU8aIst1MLOBlalzR2q5NC4lK4DJ7NrbaYwXSJIDZxw7kImM4PFKN3)
+If you want to dig in further, tell me which angle matters most:
+Landing & EDL ("seven minutes of terror" and Jezero Crater)Comparison to Curiosity or OpportunityCost & twin rover (JPL testbed and lunar concepts)
+
+
 ## The uncomfortable truth about vibe coding
 February 17, 2026: [Todd Wardzinski](https://developers.redhat.com/author/todd-wardzinski)
 Related topics:[Artificial intelligence](https://developers.redhat.com/topics/ai-ml) , [Developer productivity](https://developers.redhat.com/topics/developer-productivity) @cityoflosangeles @blackgirlscode @ForATlanta
