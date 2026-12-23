@@ -2,6 +2,8 @@
 layout: default
 ---
 
+## Book Recs
+<img  alt="image-01 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar " src="https://github.com/user-attachments/assets/0c146b87-520e-43e9-9aa5-564cdb87c02a" />
 
 [Perseverance](https://www.planetary.org/space-missions/perseverance) is a six-wheeled, nuclear-powered NASA Mars rover that landed in Jezero Crater on February 18, 2021, to search for signs of ancient microbial life and collect rock and soil samples. @google [ai](https://share.google/aimode/WF3kanCYbtCV37lIs) [1](/goto?url=CAESagHEIkXXBTZv3GKrxdp9Iut22nNiSIJqojRKYYUd7CjsERP_HWqLL3FPdJigtGC9g6cpen4CMcSjRH4nCFeCsl5qeXl55tdK8k_9mqd8NU0uRWpanfjJLfq740zKFb-xsMmBYfkvlHLXuTU), [2](/goto?url=CAESfQHEIkXXAQQleweyAfiFV0B0qiGvDdoEeXWNyQSY3rjkxwucshsJ-jMkg4gg3SfIE1zW-O61RuviHqX7cE-BOpnUglNYDxm3PtfK9e2Wi4O_HMoPygrU8aIst1MLOBlalzR2q5NC4lK4DJ7NrbaYwXSJIDZxw7kImM4PFKN3), [3](/goto?url=CAESbQHEIkXX4NBMQDZidfiWZTaK96tYbYKg913Ct-zEj-A0kQMBwqNGLU4-FrtaVG0LhiVtJaD12epH4CaHlXlZd89nJ0X20mVNMiM2EV37wr129JDNWUzY74V2P6bl2lorcdRZKU97RZ0EQUnhzMo)
 
