@@ -3,7 +3,7 @@ layout: default
 ---
 
 
-[@CityOflosangeles @la-county-isd @usgs](https://share.google/aimode/WokcBiIrtliT9mq39) I'm trying to send [Supervisor Kathy Barger](https://lacounty.gov/government/board-of-supervisors/kathryn-barger/) the volume of our resiviors during the [fires](https://ra5hard.github.io/2026/09/30/Los-Angeles-County-Fire_Data.html) but get this message `4040 PAGE NOT FOUND: https://waterdata.usgs.gov/nj/nwis/current/?type=lake&group_key=basin_cd ` @nasa-jpl @eosdis-nasa hi @blackgirlscode 
+[@CityOflosangeles @la-county-isd @usgs](https://share.google/aimode/WokcBiIrtliT9mq39) I'm trying to send [Supervisor Kathy Barger](https://lacounty.gov/government/board-of-supervisors/kathryn-barger/) the volume of our resiviors during the [fires](https://ra5hard.github.io/2026/09/30/Los-Angeles-County-Fire_Data.html) but get this message `404 PAGE NOT FOUND: https://waterdata.usgs.gov/nj/nwis/current/?type=lake&group_key=basin_cd ` @nasa-jpl @eosdis-nasa hi @blackgirlscode Page not found: /nj/nwis/current/?type=lake&group_key=basin_cd
 
 ![https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005500/a005568/Overview_HD.png @CityOflosangeles @la-county-isd @usgs](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005500/a005568/Overview_HD.png) 
 
