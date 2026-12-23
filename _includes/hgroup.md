@@ -162,8 +162,7 @@ padding-bottom:280px;
 <HGROUP itemscope itemprop="workExample" itemtype="https://schema.org/WebPage" itemid="{{ site.url }}{{ site.baseurl }}">
   <img src="https://mayor.lacity.gov/sites/g/files/wph2066/files/styles/default/public/2023-04/Tri_Color_Ribbon_6000x75_v2.png.webp" />
 
-<h2>./virtiserv &</h2>
-[![Gem Version](https://badge.fury.io/rb/jekyll-theme-leap-day.svg)](https://badge.fury.io/rb/jekyll-theme-leap-day) // Jekyll {{ jekyll.version }} // {{ "now" | date: "%Y-%m-%d %H:%M:%S" }} // `jekyll.version`  {{ jekyll.version }} 
+<h2>./virtiserv | echo</h2> Jekyll {{ jekyll.version }} // {{ "now" | date: "%Y-%m-%d %H:%M:%S" }} // `jekyll.version`  {{ jekyll.version }} 
 {{ page.date | date: "%m/%d/%Y/%r" }} // {{ site.time }} `Latrice Monique Fitzpatrick LLC MAinTAiNER`  {{ site.title | default: site.github.repository_name }}
  {{ site.time | date: '%B %d, %Y' }}
 
