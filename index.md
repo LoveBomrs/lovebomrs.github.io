@@ -2,6 +2,11 @@
 layout: default
 ---
 
+## The uncomfortable truth about vibe coding
+February 17, 2026: [Todd Wardzinski](https://developers.redhat.com/author/todd-wardzinski)
+Related topics:[Artificial intelligence](https://developers.redhat.com/topics/ai-ml) , [Developer productivity](https://developers.redhat.com/topics/developer-productivity) @cityoflosangeles @blackgirlscode @ForATlanta
+[@doug-newman-nasa @isro @cbs-news-data developers.redhat.com/articles/2026/02/17/uncomfortable-truth-about-vibe-coding?sc_cid=RHCTG0260000503555&mkt_tok=NDI3LVRCQy00NzQAAAGmOS7HaUBYXu_LN3zdv7-jtUwY7TAnPR56jiqOiSMWpZeRNhf03Z3G8iPWRt2-fVjs7uXnxoHULuW7ejGHn_hBtr-H0XA3UUX0CmA6MPS-S66HCuim](https://developers.redhat.com/articles/2026/02/17/uncomfortable-truth-about-vibe-coding?sc_cid=RHCTG0260000503555&mkt_tok=NDI3LVRCQy00NzQAAAGmOS7HaUBYXu_LN3zdv7-jtUwY7TAnPR56jiqOiSMWpZeRNhf03Z3G8iPWRt2-fVjs7uXnxoHULuW7ejGHn_hBtr-H0XA3UUX0CmA6MPS-S66HCuim)
+<img  alt="image" src="https://github.com/user-attachments/assets/0bbb1fbc-c509-4945-a7d5-efd7ec4b34f8" />
 
 <img  alt="image" src="https://github.com/user-attachments/assets/a31c8a79-1712-4c0b-a4ee-023e6a59caf4" />
 
