@@ -2,6 +2,15 @@
 layout: default
 ---
 
+
+[@CityOflosangeles @la-county-isd @usgs](https://share.google/aimode/WokcBiIrtliT9mq39) I'm trying to send [Supervisor Kathy Barger](https://lacounty.gov/government/board-of-supervisors/kathryn-barger/) the volume of our resiviors during the [fires](https://ra5hard.github.io/2026/09/30/Los-Angeles-County-Fire_Data.html) but get this message `https://waterdata.usgs.gov/nj/nwis/current/?type=lake&group_key=basin_cd` @nasa-jpl @eosdis-nasa hi @blackgirlscode 
+
+![https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005500/a005568/Overview_HD.png @CityOflosangeles @la-county-isd @usgs](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a005500/a005568/Overview_HD.png) 
+
+### Southern California Oil Field
+[link](https://airbornescience.nasa.gov/image/Southern_California_Oil_Field)
+![@la-county-isd @cityoflosangeles](https://airbornescience.nasa.gov/sites/default/files/styles/large/public/images/Kern%20River%20Oil%20Field_0.jpg?itok=ZkDYBaQR)
+
 ### @CityOfLosAngeles [EMAiL](https://mail.google.com/mail/u/0/#sent/KtbxLthpxvvgmbplKKZnXkHxsWqrPWbMWg)
 @douglas.j.newman@nasa.gov
 i went to the central library and some of the places around skid row to drop off this book, because due to the network segmentation many of the public services are over burdoned and your predecessor Bill Nelson left a directive to  move info that link services for fire victims . . . the library staff was uncomfortable accepting it, maybe i went about it the wrong way. @local@ocregister.com  I want to say im sorry for saying they dont know the law... they dont, but its dns!  [https://lacounty.gov/newsroom/public-information/guide-to-county-services/](https://lacounty.gov/newsroom/public-information/guide-to-county-services/) [@saccounty @la-county-isd](mailto:@Secretary.Weber@sos.ca.gov) the city of la is an annex of the county that is becoming far too siloed and the quality of life is being affected @contact.lapdonline@lapd.online @doja.cat@gmail.com [@foratlanta @ajcnews](mailto:lanajharris@gmail.com) @ThirdDistrict@bos.lacounty.gov ----------- @library@southpasadenaca.gov [https://www.senate.ca.gov/system/files/2026-04/2025-26_california_and_us_constitution.pdf](https://www.senate.ca.gov/system/files/2026-04/2025-26_california_and_us_constitution.pdf)
