@@ -2,10 +2,30 @@
 layout: default
 ---
 
+
+## 
+<img  alt="PalisadesArroyoSeco-19 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar " src="https://github.com/user-attachments/assets/044110db-eae2-4455-b4dd-936ac7a5ed50" />
+
+<img   alt="PalisadesArroyoSeco-01 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar" src="https://github.com/user-attachments/assets/80886437-7dcf-4e6f-9f05-6b242f0a432b" />
+<img  alt="PalisadesArroyoSeco-1 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar 1" src="https://github.com/user-attachments/assets/e270e5e4-f7f7-4f08-9230-388cb4f7288c" />
+<img   alt="PalisadesArroyoSeco-15 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar" src="https://github.com/user-attachments/assets/7bef30b9-010c-488e-8c1b-d3b08da4326f" />
+<img  alt="PalisadesArroyoSeco-16 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar" src="https://github.com/user-attachments/assets/0e24655c-21c6-40ba-a111-69f2aab030d1" />
+<img   alt="PalisadesArroyoSeco-02 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar" src="https://github.com/user-attachments/assets/37e85733-1d9a-45f6-93d2-a1cb0a7a45a8" />
+
+
+
+
+
+<img   alt="PalisadesArroyoSeco-05" src="https://github.com/user-attachments/assets/58d025d3-3df2-479b-b1b4-1c2bd9276837" />
+
+<img   alt="image (1)-06" src="https://github.com/user-attachments/assets/1b2356d3-a0a9-432b-8718-33402562bfa8" />
+
 ## Book Recs
 <img  alt="image-01 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar " src="https://github.com/user-attachments/assets/0c146b87-520e-43e9-9aa5-564cdb87c02a" />
 <img   alt="image-05 image-01 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar " src="https://github.com/user-attachments/assets/2f0aa944-2a20-4824-9711-4562eac8a1f5" />
 <img  alt="image (1)-15 image-01 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar " src="https://github.com/user-attachments/assets/bb18b8fe-bfe9-4a40-babc-c5eed5d37f50" />
+<img   alt="image-08" src="https://github.com/user-attachments/assets/9555dd4d-0879-4c63-ba5a-2f8e30c46b70" />
+
 
 <img   alt="image (1)-17 image-01 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar " src="https://github.com/user-attachments/assets/5b014c7f-3185-42f5-b89f-0117d3d6b9c7" />
 
