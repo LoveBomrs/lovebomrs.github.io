@@ -2,6 +2,9 @@
 layout: default
 ---
 
+[@foratlanta @newshour @deptofwar @nasa-jpl @blaCKGIRLSCODE  about.me/rashardkelly](about.me/rashardkelly)
+<img  alt="image https://pw.lacounty.gov/swe/devilsgate/images/background/dg-2021.jpg @la-county-isd @nasa-jpl" src="https://github.com/user-attachments/assets/e50cba8f-6eb8-4c22-b498-ae7c3961c19e" />
+
 
 ![https://pw.lacounty.gov/swe/devilsgate/images/background/dg-2021.jpg @la-county-isd @nasa-jpl](https://pw.lacounty.gov/swe/devilsgate/images/background/dg-2021.jpg)
 <img  alt="image" src="https://github.com/user-attachments/assets/dd3832bb-2bae-475f-ba5c-5b08523cb255" />
