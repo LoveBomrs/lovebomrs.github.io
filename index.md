@@ -3,16 +3,17 @@ layout: default
 ---
 
 
+[@foratlanta @gatech @ajcnews @blackgirlscode `Georgia News` @nasa-jpl war.gov/News/News-Stories/Article/Article/4685386/georgia-national-guard-argentina-mark-10-year-partnership-with-black-hawk-deliv/](https://www.war.gov/News/News-Stories/Article/Article/4685386/georgia-national-guard-argentina-mark-10-year-partnership-with-black-hawk-deliv/)
 
 ![https://www.google.com/logos/doodles/2026/christmas-2026-dec-23-24th-6753651837111388-2x.png](https://www.google.com/logos/doodles/2026/christmas-2026-dec-23-24th-6753651837111388-2x.png) 
 
 ![https://www.google.com/logos/doodles/2026/year-in-search-2026-6753651837111189.3-2xa.gif @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar @google](https://www.google.com/logos/doodles/2026/year-in-search-2026-6753651837111189.3-2xa.gif)
 
-<video controls loop >
+<video controls loading="lazy" >
 
 <source src="https://archive.org/download/nasa-worldview-2026-nov-20-to-2026-nov-30/ARTEMiS2_pdsimg-atlas-curl_2026-12-24T00_19_05_932.webm" type="video/webm">
   
- <source src="https://github.com/Virtiserv000/virtiserv000.github.io/raw/refs/heads/master/assets/video/ARTEMiS2_pdsimg-atlas-curl_2026-12-24T00_19_05_932.webm" type="video/webm">
+<source src="https://github.com/Virtiserv000/virtiserv000.github.io/raw/refs/heads/master/assets/video/ARTEMiS2_pdsimg-atlas-curl_2026-12-24T00_19_05_932.webm" type="video/webm">
   
 </video>
 
