@@ -4,6 +4,7 @@ layout: default
 
 
 
+
 <img src="https://mars.nasa.gov/system/internal_resources/details/original/1684_PIA25965-Enhanced-web.jpg" > 
 
 [@foratlanta @gatech @ajcnews @blackgirlscode `Georgia News` @nasa-jpl war.gov/News/News-Stories/Article/Article/4685386/georgia-national-guard-argentina-mark-10-year-partnership-with-black-hawk-deliv/](https://www.war.gov/News/News-Stories/Article/Article/4685386/georgia-national-guard-argentina-mark-10-year-partnership-with-black-hawk-deliv/)
@@ -21,6 +22,16 @@ layout: default
 </video>
 
 <img  alt="art002e031260_saw3_src_v01 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar" src="https://github.com/user-attachments/assets/9a277dff-af04-4003-b0c8-e6c5080a9155" />
+
+## Lazy loading
+Lazy loading is a strategy to identify resources as non-blocking (non-critical) and load these only when needed. It's a way to shorten the length of the critical rendering path, which translates into reduced page load times. [@MDN `READ` @nasa-JPL @BLackgirlscode](https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Lazy_loading)
+
+```html
+<video controls loading="lazy" >
+<source src="https://archive.org/download/nasa-worldview-2026-nov-20-to-2026-nov-30/ARTEMiS2_pdsimg-atlas-curl_2026-12-24T00_19_05_932.webm" type="video/webm">
+<source src="https://github.com/Virtiserv000/virtiserv000.github.io/raw/refs/heads/master/assets/video/ARTEMiS2_pdsimg-atlas-curl_2026-12-24T00_19_05_932.webm" type="video/webm">
+</video>
+```
 
 [@nasa-jpl EATON CANYON https://www.monroviaca.gov/your-government/eaton-fire](https://www.monroviaca.gov/your-government/eaton-fire) // @nasa-pds [@STATEOFCALiFORNiA cdec.water.ca.gov/dynamicapp/selectQuery](https://cdec.water.ca.gov/dynamicapp/selectQuery) // [@LA-county-isd Eaton Wash Dam and Reservoir Post-Fire Cleanout – June 2026 Project Update](https://pw.lacounty.gov/projects/eaton-wash-dam-post-fire-emergency-project/) // [Eaton Fire victims still wonder about lack of water during firefight @ktla @cityoflosangeles](https://ktla.com/news/california/wildfires/los-angeles-firestorm/l-a-firestorm-one-year-later-eaton-fire-victims-still-wonder-about-lack-of-water-during-firefight/) // [@natgeosociety @nasa Here's what really caused L.A. fire hydrants to run out of water](https://www.nationalgeographic.com/environment/article/los-angeles-wildfires-water-scarcity)
 
