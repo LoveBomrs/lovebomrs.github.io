@@ -16,13 +16,15 @@ layout: default
   
 </video>
 
-[@nasa-jpl EATON CANYON https://www.monroviaca.gov/your-government/eaton-fire](https://www.monroviaca.gov/your-government/eaton-fire) // @nasa-pds [@STATEOFCALiFORNiA cdec.water.ca.gov/dynamicapp/selectQuery](https://cdec.water.ca.gov/dynamicapp/selectQuery)
+<img  alt="art002e031260_saw3_src_v01 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar" src="https://github.com/user-attachments/assets/9a277dff-af04-4003-b0c8-e6c5080a9155" />
+
+[@nasa-jpl EATON CANYON https://www.monroviaca.gov/your-government/eaton-fire](https://www.monroviaca.gov/your-government/eaton-fire) // @nasa-pds [@STATEOFCALiFORNiA cdec.water.ca.gov/dynamicapp/selectQuery](https://cdec.water.ca.gov/dynamicapp/selectQuery) // [@LA-county-isd Eaton Wash Dam and Reservoir Post-Fire Cleanout – June 2026 Project Update](https://pw.lacounty.gov/projects/eaton-wash-dam-post-fire-emergency-project/) // [Eaton Fire victims still wonder about lack of water during firefight @ktla @cityoflosangeles](https://ktla.com/news/california/wildfires/los-angeles-firestorm/l-a-firestorm-one-year-later-eaton-fire-victims-still-wonder-about-lack-of-water-during-firefight/) // [@natgeosociety @nasa Here's what really caused L.A. fire hydrants to run out of water](https://www.nationalgeographic.com/environment/article/los-angeles-wildfires-water-scarcity)
 
 
 
 [<video controls poster="https://media.defense.gov/2024/Jul/17/2003504898/2000/2000/0/240716-D-AF999-2001.PNG" src="https://d34w7g4gy10iej.cloudfront.net/video/2406/DOD_110409447/DOD_110409447-1024x576-2000k.mp4" />](https://d34w7g4gy10iej.cloudfront.net/video/2406/DOD_110409447/DOD_110409447-1024x576-2000k.mp4)
 
-<img  alt="art002e031260_saw3_src_v01 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar" src="https://github.com/user-attachments/assets/9a277dff-af04-4003-b0c8-e6c5080a9155" />
+
 
 ![https://cdec.water.ca.gov/images/dwr-logo-new1.png](https://cdec.water.ca.gov/images/dwr-logo-new1.png) 
 [@nasa cdec.water.ca.gov/resapp/RescondMain](https://cdec.water.ca.gov/resapp/RescondMain)
