@@ -3,6 +3,9 @@ layout: default
 ---
 
 
+
+<img src="https://mars.nasa.gov/system/internal_resources/details/original/1684_PIA25965-Enhanced-web.jpg" > 
+
 [@foratlanta @gatech @ajcnews @blackgirlscode `Georgia News` @nasa-jpl war.gov/News/News-Stories/Article/Article/4685386/georgia-national-guard-argentina-mark-10-year-partnership-with-black-hawk-deliv/](https://www.war.gov/News/News-Stories/Article/Article/4685386/georgia-national-guard-argentina-mark-10-year-partnership-with-black-hawk-deliv/)
 
 ![https://www.google.com/logos/doodles/2026/christmas-2026-dec-23-24th-6753651837111388-2x.png](https://www.google.com/logos/doodles/2026/christmas-2026-dec-23-24th-6753651837111388-2x.png) 
