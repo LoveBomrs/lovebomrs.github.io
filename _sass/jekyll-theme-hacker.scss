@@ -23,8 +23,8 @@ $container-max-width: 1000px;
 
 
 html { 
-  /* font: normal 10px/18px "Red Hat Mono","Lucida Grande", "Lucida Sans Unicode", verdana, lucida, sans-serif; */
-  font-size: 2rem;
+  /* font: normal 10px/18px "Red Hat Mono","Lucida Grande", "Lucida Sans Unicode", verdana, lucida, sans-serif; 
+  font-size: 2rem; */
   height: 100vh;
   width: 100vw;
 }
@@ -36,9 +36,11 @@ body {
   color: $body-foreground;
   text-shadow: 0 0 8px #ffffff;
   word-break: break-all;
-  font-size: 16px;
+  font-size: .9rem;
+  line-height: 1.12;
   line-height: 1.5;
-  font-family: Monaco, "Bitstream Vera Sans Mono", "Lucida Console", Terminal, monospace;
+  
+  font-family: "Red Hat Mono", Monaco, "Bitstream Vera Sans Mono", "Lucida Console", Terminal, monospace;
 }
 
 #main {
@@ -84,13 +86,22 @@ section {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  margin: 0 0 20px;
+  margin: 0 0 2em;
+}
+
+
+h1 {
+  font-family:  "VT323", Cluster, monospace;
+}
+
+h2 {
+font-family: Cluster, "VT323", monospace;
 }
 
 p {
   display:inline;
   font-family: "Red Hat Mono", "VT323", monospace;
-  font: normal 10px/18px "Red Hat Mono","Lucida Grande", "Lucida Sans Unicode", verdana, lucida, sans-serif;
+  /* font: normal 10px/18px "Red Hat Mono","Lucida Grande", "Lucida Sans Unicode", verdana, lucida, sans-serif; */
   text-align: center;
   color:white;
     background: transparent
