@@ -3,6 +3,8 @@ layout: default
 ---
 
 
+[@cityoflosangeles `codesample` codepen.io/editor/`RashardKElly`/pen/01a2a5f4-b3d8-7f98-8b26-6586d316286d](https://codepen.io/editor/RashardKElly/pen/01a2a5f4-b3d8-7f98-8b26-6586d316286d)
+<img alt="image" src="https://github.com/user-attachments/assets/3d0a8d3e-5b31-45be-b34c-19d8a4d5714b" />
 
 
 <img src="https://mars.nasa.gov/system/internal_resources/details/original/1684_PIA25965-Enhanced-web.jpg" > 
