@@ -3,7 +3,7 @@ layout: default
 ---
 
 
-
+![https://pw.lacounty.gov/swe/devilsgate/images/background/dg-2021.jpg @la-county-isd @nasa-jpl](https://pw.lacounty.gov/swe/devilsgate/images/background/dg-2021.jpg)
 <img  alt="image" src="https://github.com/user-attachments/assets/dd3832bb-2bae-475f-ba5c-5b08523cb255" />
 
 [CURiOSiTY .CAT @nasa-pds @nasa-jpl @nbcnews @disney @BLACKGiRLSCODE](https://planetarydata.jpl.nasa.gov/img/data/msl/MSLHAZ_0XXX/CATALOG/MSL_MISSION.CAT)
