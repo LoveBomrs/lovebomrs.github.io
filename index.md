@@ -2,6 +2,28 @@
 layout: default
 ---
 
+
+
+![https://www.google.com/logos/doodles/2026/christmas-2026-dec-23-24th-6753651837111388-2x.png](https://www.google.com/logos/doodles/2026/christmas-2026-dec-23-24th-6753651837111388-2x.png) 
+
+![https://www.google.com/logos/doodles/2026/year-in-search-2026-6753651837111189.3-2xa.gif @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar @google](https://www.google.com/logos/doodles/2026/year-in-search-2026-6753651837111189.3-2xa.gif)
+
+<video controls loop >
+
+<source src="https://archive.org/download/nasa-worldview-2026-nov-20-to-2026-nov-30/ARTEMiS2_pdsimg-atlas-curl_2026-12-24T00_19_05_932.webm" type="video/webm">
+  
+ <source src="https://github.com/Virtiserv000/virtiserv000.github.io/raw/refs/heads/master/assets/video/ARTEMiS2_pdsimg-atlas-curl_2026-12-24T00_19_05_932.webm" type="video/webm">
+  
+</video>
+
+[@nasa-jpl EATON CANYON https://www.monroviaca.gov/your-government/eaton-fire](https://www.monroviaca.gov/your-government/eaton-fire) // @nasa-pds [@STATEOFCALiFORNiA cdec.water.ca.gov/dynamicapp/selectQuery](https://cdec.water.ca.gov/dynamicapp/selectQuery)
+
+
+
+[<video controls poster="https://media.defense.gov/2024/Jul/17/2003504898/2000/2000/0/240716-D-AF999-2001.PNG" src="https://d34w7g4gy10iej.cloudfront.net/video/2406/DOD_110409447/DOD_110409447-1024x576-2000k.mp4" />](https://d34w7g4gy10iej.cloudfront.net/video/2406/DOD_110409447/DOD_110409447-1024x576-2000k.mp4)
+
+<img  alt="art002e031260_saw3_src_v01 @nasa-jpl @nasa-pds @usgs @blackgirlscode @nasa @whitehouse @deptofwar" src="https://github.com/user-attachments/assets/9a277dff-af04-4003-b0c8-e6c5080a9155" />
+
 ![https://cdec.water.ca.gov/images/dwr-logo-new1.png](https://cdec.water.ca.gov/images/dwr-logo-new1.png) 
 [@nasa cdec.water.ca.gov/resapp/RescondMain](https://cdec.water.ca.gov/resapp/RescondMain)
 <img  alt="image" src="https://github.com/user-attachments/assets/74ee3acd-1213-404e-84bd-d971fcb47cdf" />
@@ -412,6 +434,21 @@ https://www.waterly.com
 Waterly - Connect anything to Waterly
 Operators pick Waterly for faster, easier daily rounds, and a lot less spreadsheets.
 AI can make mistakes, so double-check responses. Conversations aren't shared with advertisers, and they don't control AI responses.
+
+
+![/mars_reconnaissance_orbiter_insignia.png__270x197_q85_crop_subject_location-1646%2C1097_subsampling-2.png](https://astrobiology.nasa.gov/uploads/filer_public_thumbnails/filer_public/18/2d/182d1cea-4669-46e3-bfc8-381abd27b23d/mars_reconnaissance_orbiter_insignia.png__270x197_q85_crop_subject_location-1646%2C1097_subsampling-2.png)
+
+![https://github.githubassets.com/assets/profile-first-issue-dark-b8dbb02687b2.svg](https://github.githubassets.com/assets/profile-first-issue-dark-b8dbb02687b2.svg)
+
+
+## Mission name: MRO
+[astrobiology.nasa.gov/missions/mro/](https://astrobiology.nasa.gov/missions/mro/)
+![https://d2pn8kiwq2w21t.cloudfront.net/images/27-mission-current-MRO.height-700.png](https://d2pn8kiwq2w21t.cloudfront.net/images/27-mission-current-MRO.height-700.png)
+
+[<img src="https://web.archive.org/web/20060104192812im_/http://mars.jpl.nasa.gov/mro/images/mro_banner.jpg">]( https://web.archive.org/web/20060108092026/http://mars.jpl.nasa.gov/mro/)
+### [Mars Reconnaissance Orbiter - hirise-pds.lpl.arizona.edu/PDS/CATALOG/`MISSION.CAT`](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT) :
+ [Mission Objectives](https://mars.nasa.gov/internal_resources/819/) NASA's Mars Reconnaissance Orbiter searches for evidence that water persisted on the surface of Mars for a long period of time. [`ReadMore`](https://science.nasa.gov/mission/mars-reconnaissance-orbiter/)  
+ 
 
 
 Text can be **bold**, _italic_, ~~strikethrough~~ or `keyword`.
