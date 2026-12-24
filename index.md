@@ -2,7 +2,8 @@
 layout: default
 ---
 
-<img   alt="2026-12-23-00_00_2026-12-23-23_59_Sentinel-2_L2A_NDSI" src="https://github.com/user-attachments/assets/39564ee1-3069-4ca0-a7f2-f8b05535ad3a" />
+
+
 
 [@doug-newman-nasa @usgs @nasa-jpl](https://www.jpl.nasa.gov/go/opera/resources/opera-code-repositories-and-resources/) hi after reading about Devils gate and the oil fields here are a few surface water maps @eu-cdse @esa the sentinel maps may need tuning @la-county-isd [SuperVisorKathy](https://kathrynbarger.lacounty.gov/) you can reach out to the opera team ... someone stole my cell and get something accurate 
 [@CityOfLosAngeles - https://worldview.earthdata.nasa.gov](https://worldview.earthdata.nasa.gov/?v=-118.83958039123745,33.5756733046082,-117.53726629941217,34.30822498125991&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Roads(hidden),Coastlines_15m(hidden),OPERA_L3_Dynamic_Surface_Water_Extent-HLS(disabled=5),OPERA_L3_Dynamic_Surface_Water_Extent-Sentinel-1(disabled=5),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&s=-124.3906,40.4071%2B-118.2014,34.205&t=2026-12-19-T02%3A36%3A59Z)
@@ -12,6 +13,12 @@ layout: default
 [Link -  https://dashboard.waterdata.usgs.gov/app/nwd/en/? ` DEViLS GATE RESiVOirR]( https://dashboard.waterdata.usgs.gov/app/nwd/en/?aoi=bbox-%5B-118.18952%2C34.18396%2C-118.14832%2C34.20073%5D&view=%7B%22basemap%22%3A%22EsriImagery2%22%2C%22bounds%22%3A%22-118.18952322006226%2C34.183956063637844%2C-118.14832448959352%2C34.20072871314538%22%2C%22insetMap%22%3Afalse%2C%22panel%22%3A%7B%22id%22%3A%22ViewerLayers%22%2C%22open%22%3Atrue%2C%22checkbox%22%3A%220%2C10%2C21%2C22%2C23%22%2C%22hiddenSubgroup%22%3A%22%22%2C%22range%22%3A%220%3A1.0%2C1%3A1.0%2C2%3A1.0%2C3%3A1.0%2C4%3A1.0%2C5%3A1.0%2C6%3A1.0%2C7%3A1.0%2C8%3A0.8%2C9%3A0.3%2C10%3A0.5%2C11%3A0.5%2C12%3A0.5%2C13%3A0.5%2C14%3A0.5%2C15%3A0.5%2C16%3A0.5%2C17%3A1.0%2C18%3A1.0%2C19%3A1.0%2C20%3A1.0%22%2C%22select%22%3A%220%3A0%2C1%3A0%2C2%3A0%2C3%3A0%2C4%3A0%2C5%3A0%2C6%3A0%2C7%3A0%2C8%3A0%2C9%3A0%2C10%3A0%2C11%3A0%2C12%3A0%2C13%3A0%2C14%3A0%2C15%3A0%2C16%3A0%2C17%3A0%2C18%3A0%2C19%3A0%22%7D%7D )
 
 <img  alt="image" src="https://github.com/user-attachments/assets/07b38cda-bfc8-4e99-8924-6707cf069621" />
+
+
+[@eu-cdse @esa browser.dataspace.copernicus.eu/?zoom=10&lat=34.0225&lng=-118.25684&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX185ihwlmYasEVeVuH0cSA8cXJkLNc%2Bk5u9tKxjVfGfJqmQSmDuc0UaibyE0oCR1IFmE4rzSLE8N4GUCANWA6Ub2pZn94izGD1WFwRpncwG9vMx3%2BkPy1c3P&datasetId=S2_L2A_CDAS&fromTime=2026-12-23T00%3A00%3A00.000Z&toTime=2026-12-23T23%3A59%3A59.999Z&layerId=8-NDSI&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=layers](https://browser.dataspace.copernicus.eu/?zoom=10&lat=34.0225&lng=-118.25684&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX185ihwlmYasEVeVuH0cSA8cXJkLNc%2Bk5u9tKxjVfGfJqmQSmDuc0UaibyE0oCR1IFmE4rzSLE8N4GUCANWA6Ub2pZn94izGD1WFwRpncwG9vMx3%2BkPy1c3P&datasetId=S2_L2A_CDAS&fromTime=2026-12-23T00%3A00%3A00.000Z&toTime=2026-12-23T23%3A59%3A59.999Z&layerId=8-NDSI&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=layers)
+<img   alt="2026-12-23-00_00_2026-12-23-23_59_Sentinel-2_L2A_NDSI" src="https://github.com/user-attachments/assets/39564ee1-3069-4ca0-a7f2-f8b05535ad3a" />
+@nasa-jpl AV320250110t231219_003_L1B_RDN_3f4aef90_RDN_BROWSE
+<img   alt="AV320250110t231219_003_L1B_RDN_3f4aef90_RDN_BROWSE" src="https://github.com/user-attachments/assets/be69a576-a409-472d-9724-7fdef47dc5dc" />
 
 `This California beach town is being swallowed by the ocean. Residents doubt it can be saved` @latimes @newshour @nasa-jpl @eosdis-nasa
 [`danapoint`.org/Community/Beach-Road-Updates](https://www.danapoint.org/Community/Beach-Road-Updates)
