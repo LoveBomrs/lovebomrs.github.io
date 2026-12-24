@@ -2,6 +2,10 @@
 layout: default
 ---
 
+`This California beach town is being swallowed by the ocean. Residents doubt it can be saved` @latimes @newshour @nasa-jpl @eosdis-nasa
+[`danapoint`.org/Community/Beach-Road-Updates](https://www.danapoint.org/Community/Beach-Road-Updates)
+[@nasa-jpl facebook.com/latimes/posts/a-stretch-of-some-200-homes-in-south-orange-countys-dana-point-are-being-battere/1753823866784478/](https://www.facebook.com/latimes/posts/a-stretch-of-some-200-homes-in-south-orange-countys-dana-point-are-being-battere/1753823866784478/) /// 
+![ @latimes @CiTYOFLOSANGELES @la-county-isd @newshour @nasa-jpl @eosdis-nasa https://ca-times.brightspotcdn.com/dims4/default/5fa04a5/2147483647/strip/true/crop/4088x2725+0+170/resize/2000x1333!/format/webp/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F86%2F21%2Ffe8c79ce43d8b8646e9f9dd69632%2F1572262-me-hurricane-polo-capo-beach-ajs-08.jpg](https://ca-times.brightspotcdn.com/dims4/default/5fa04a5/2147483647/strip/true/crop/4088x2725+0+170/resize/2000x1333!/format/webp/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F86%2F21%2Ffe8c79ce43d8b8646e9f9dd69632%2F1572262-me-hurricane-polo-capo-beach-ajs-08.jpg)
 
 [@cityoflosangeles `codesample` codepen.io/editor/`RashardKElly`/pen/01a2a5f4-b3d8-7f98-8b26-6586d316286d](https://codepen.io/editor/RashardKElly/pen/01a2a5f4-b3d8-7f98-8b26-6586d316286d)
 <img alt="image" src="https://github.com/user-attachments/assets/3d0a8d3e-5b31-45be-b34c-19d8a4d5714b" />
