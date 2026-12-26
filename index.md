@@ -4,7 +4,7 @@ layout: default
 
 
 ![https://leginfo.legislature.ca.gov/resources/images/header_img.png @cityoflosangeles ](https://leginfo.legislature.ca.gov/resources/images/header_img.png)
-[`ARTICLE I DECLARATION OF RIGHTS ` ( Article 1 adopted 1879. ) @cityoflo9sangeles @deptofwar @nasa-jpl leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%202.&article=I](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%202.&article=I)
+[`ARTICLE I DECLARATION OF RIGHTS ` ( Article 1 adopted 1879. ) @cityoflosangeles @deptofwar @nasa-jpl leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%202.&article=I](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%202.&article=I)
 
 
 ![https://github.githubassets.com/assets/profile-joined-github-dark-6369d0efb8b9.svg](https://github.githubassets.com/assets/profile-joined-github-dark-6369d0efb8b9.svg)
