@@ -3,6 +3,15 @@ layout: default
 ---
 
 
+### @CiTYOFLOSANGELES
+## About [Geoglows apps.geoglows.org/rfs#lon=-118.03&lat=33.91&zoom=11.10&definition=](https://apps.geoglows.org/rfs#lon=-118.03&lat=33.91&zoom=11.10&definition=)
+@LA-County-isd [Mayor Raman](https://mayor.lacity.gov/press) [@nasa Amanda Daflos](https://spring.smartcitiesconnect.org/bio2022.php?i=236) [[Amanda @linkedin ](https://www.linkedin.com/in/amandadaflos)
+<img  alt="image" src="https://github.com/user-attachments/assets/e79314fb-836a-4bd7-9c6e-ecab1a71cafd" />
+
+<blockquote class="twitter-tweet" data-theme="dark"><p lang="en" dir="ltr">Today, I’m delighted to introduce the first seven senior appointees to my administration. They’re seven relentless, hardworking, visionary women who will help us make City services more reliable, build more homes, bring more Angelenos indoors and bring more people into the work of City Hall.</p>&mdash; Nithya Raman (@nithyavraman) <a href="https://x.com/nithyavraman/status/2131502178271711281?ref_src=twsrc%5Etfw">December 11, 2026</a></blockquote>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+![https://mayor.lacity.gov/sites/g/files/wph2581/files/styles/xlarge_hero_image_992x343_58_384_133_/public/2026-12/IMG_6986.jpeg.webp?h=e2d9c511&itok=SKgciKvE](https://mayor.lacity.gov/sites/g/files/wph2581/files/styles/xlarge_hero_image_992x343_58_384_133_/public/2026-12/IMG_6986.jpeg.webp?h=e2d9c511&itok=SKgciKvE)
 
 ## Coastal Debris @usgs
 Hello [Supervisor Lindsey](https://www.ioes.ucla.edu/person/lindsey-horvath/), I am doing my normal @EOSDiS-NASA work , its expansive enough when I'm down cellularly, just slower. My Condolences about the properties at [Dana Point @nbcnews](https://www.nbclosangeles.com/video/weather-news/high-surf-damages-homes-on-dana-point-coast/3938897/) but I also have some drift wood, that should be tested at a county level, I will drop it off Monday ~ [@rashardikelly](https://rashardikelly.github.io/)
