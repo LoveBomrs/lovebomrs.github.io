@@ -4,6 +4,11 @@ layout: default
 
 
 
+[@ucsb Randy Rowse](https://santabarbaraca.gov/directory/randy-rowse) 
+[worldview.earthdata.nasa.gov/HLS_S30_Nadir_BRDF_Adjusted_Reflectance,Land_Water_Map&lg=true&t=2026-12-16-T05%3A00%3A00Z](https://worldview.earthdata.nasa.gov/?v=-121.61820538479337,34.11620295052941,-119.42199947513292,35.197148046690415&l=Reference_Labels_15m,Admin_Boundaries(hidden),DoS_International_Boundaries(hidden),Coastlines_15m(opacity=0.67),MODIS_Aqua_NDSI_Snow_Cover,MODIS_Terra_NDSI_Snow_Cover,HLS_NDSI_Sentinel(bandCombo=%7B%22assets%22%3A%5B%22B03%22;%22B11%22%5D;%22expression%22%3A%22%3CB03-B11%3E%2F%3CB03%2BB11%3E%22;%22rescale%22%3A%22-1;1%22;%22colormap_name%22%3A%22winter_r%22;%22bands_regex%22%3A%22B%5B0-9%5D%5B0-9A-Za-z%5D%22%7D),HLS_NDSI_Landsat(bandCombo=%7B%22assets%22%3A%5B%22B06%22;%22B03%22%5D;%22expression%22%3A%22%3CB03-B06%3E%2F%3CB03%2BB06%3E%22;%22rescale%22%3A%22-1;1%22;%22colormap_name%22%3A%22winter_r%22;%22bands_regex%22%3A%22B%5B0-9%5D%5B0-9%5D%22%7D),HLS_EVI_Sentinel(hidden,bandCombo=%7B%22assets%22%3A%5B%22B8A%22;%22B04%22;%22B02%22%5D;%22expression%22%3A%22%3C2.5*%3CB8A-B04%3E%3E%2F%3CB8A%2B6*B04-7.5*B02%2B1%3E%22;%22rescale%22%3A%22-1;1%22;%22colormap_name%22%3A%22brbg%22;%22bands_regex%22%3A%22B%5B0-9%5D%5B0-9A-Za-z%5D%22%7D),HLS_L30_Nadir_BRDF_Adjusted_Reflectance(hidden),HLS_S30_Nadir_BRDF_Adjusted_Reflectance,Land_Water_Map&lg=true&t=2026-12-16-T05%3A00%3A00Z)
+<img  alt="image" src="https://github.com/user-attachments/assets/ee7bf6e4-420e-40d2-b6a3-42c220972fa2" />
+
+![https://santabarbaraca.gov/themes/citizen_dart/images/city-seal-color.svg @cityoflosangeles @nasa @nasa-jpl](https://santabarbaraca.gov/themes/citizen_dart/images/city-seal-color.svg)
 
 ## did I do that?
 @nasa-jpl I was poking around trying to make a snowfall map and discovered this water map that is really detailed its just akll the water is blue ... [@nAsa-jpl ITS AN eLnINO dIRECTIVE FROM tHE mAYOR wORLD @NASA @EOSDIS-NASA](https://mayor.lacity.gov/sites/g/files/wph2581/files/2026-12/Executive%20Directive%20No.%201%20-%20El%20Ni%C3%B1o%20Storm%20Readiness%20and%20Departmental%20Response.pdf)
@@ -13,11 +18,6 @@ layout: default
 
 
 
-[@ucsb Randy Rowse](https://santabarbaraca.gov/directory/randy-rowse) 
-[worldview.earthdata.nasa.gov/HLS_S30_Nadir_BRDF_Adjusted_Reflectance,Land_Water_Map&lg=true&t=2026-12-16-T05%3A00%3A00Z](https://worldview.earthdata.nasa.gov/?v=-121.61820538479337,34.11620295052941,-119.42199947513292,35.197148046690415&l=Reference_Labels_15m,Admin_Boundaries(hidden),DoS_International_Boundaries(hidden),Coastlines_15m(opacity=0.67),MODIS_Aqua_NDSI_Snow_Cover,MODIS_Terra_NDSI_Snow_Cover,HLS_NDSI_Sentinel(bandCombo=%7B%22assets%22%3A%5B%22B03%22;%22B11%22%5D;%22expression%22%3A%22%3CB03-B11%3E%2F%3CB03%2BB11%3E%22;%22rescale%22%3A%22-1;1%22;%22colormap_name%22%3A%22winter_r%22;%22bands_regex%22%3A%22B%5B0-9%5D%5B0-9A-Za-z%5D%22%7D),HLS_NDSI_Landsat(bandCombo=%7B%22assets%22%3A%5B%22B06%22;%22B03%22%5D;%22expression%22%3A%22%3CB03-B06%3E%2F%3CB03%2BB06%3E%22;%22rescale%22%3A%22-1;1%22;%22colormap_name%22%3A%22winter_r%22;%22bands_regex%22%3A%22B%5B0-9%5D%5B0-9%5D%22%7D),HLS_EVI_Sentinel(hidden,bandCombo=%7B%22assets%22%3A%5B%22B8A%22;%22B04%22;%22B02%22%5D;%22expression%22%3A%22%3C2.5*%3CB8A-B04%3E%3E%2F%3CB8A%2B6*B04-7.5*B02%2B1%3E%22;%22rescale%22%3A%22-1;1%22;%22colormap_name%22%3A%22brbg%22;%22bands_regex%22%3A%22B%5B0-9%5D%5B0-9A-Za-z%5D%22%7D),HLS_L30_Nadir_BRDF_Adjusted_Reflectance(hidden),HLS_S30_Nadir_BRDF_Adjusted_Reflectance,Land_Water_Map&lg=true&t=2026-12-16-T05%3A00%3A00Z)
-<img  alt="image" src="https://github.com/user-attachments/assets/ee7bf6e4-420e-40d2-b6a3-42c220972fa2" />
-
-![https://santabarbaraca.gov/themes/citizen_dart/images/city-seal-color.svg @cityoflosangeles @nasa @nasa-jpl](https://santabarbaraca.gov/themes/citizen_dart/images/city-seal-color.svg)
 
 ![https://mayor.lacity.gov/sites/g/files/wph2581/files/styles/xlarge_hero_image_1920x665_384_133_/public/2026-12/IMG_6984.jpeg.webp](https://mayor.lacity.gov/sites/g/files/wph2581/files/styles/xlarge_hero_image_1920x665_384_133_/public/2026-12/IMG_6984.jpeg.webp)
 
