@@ -6,7 +6,7 @@ layout: default
 
 
 ## did I do that?
-@nasa-jpl I was poking around trying to make a snowfall map and discovered this water map that is really detailed its just akll the water is blue 
+@nasa-jpl I was poking around trying to make a snowfall map and discovered this water map that is really detailed its just akll the water is blue ... [@nAsa-jpl ITS AN eLnINO dIRECTIVE FROM tHE mAYOR wORLD @NASA @EOSDIS-NASA](https://mayor.lacity.gov/sites/g/files/wph2581/files/2026-12/Executive%20Directive%20No.%201%20-%20El%20Ni%C3%B1o%20Storm%20Readiness%20and%20Departmental%20Response.pdf)
 <img  alt="image" src="https://github.com/user-attachments/assets/ee286280-f25b-4b49-af05-4455e9fbf153" />
 <img alt="image" src="https://github.com/user-attachments/assets/d5f01071-483d-41a0-9bca-c327ba54afe9" />
 
