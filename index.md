@@ -19,6 +19,7 @@ layout: default
 
 ![https://santabarbaraca.gov/themes/citizen_dart/images/city-seal-color.svg @cityoflosangeles @nasa @nasa-jpl](https://santabarbaraca.gov/themes/citizen_dart/images/city-seal-color.svg)
 
+![https://mayor.lacity.gov/sites/g/files/wph2581/files/styles/xlarge_hero_image_1920x665_384_133_/public/2026-12/IMG_6984.jpeg.webp](https://mayor.lacity.gov/sites/g/files/wph2581/files/styles/xlarge_hero_image_1920x665_384_133_/public/2026-12/IMG_6984.jpeg.webp)
 
 ### BioMAsS 
 [earthdata.nasa.gov/maap-biomass/ @eosdis-nasa](https://www.earthdata.nasa.gov/maap-biomass/)
