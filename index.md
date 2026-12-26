@@ -3,6 +3,42 @@ layout: default
 ---
 
 
+
+## Coastal Debris @usgs
+Hello [Supervisor Lindsey](https://www.ioes.ucla.edu/person/lindsey-horvath/), I am doing my normal @EOSDiS-NASA work , its expansive enough when I'm down cellularly, just slower. My Condolences about the properties at [Dana Point @nbcnews](https://www.nbclosangeles.com/video/weather-news/high-surf-damages-homes-on-dana-point-coast/3938897/) but I also have some drift wood, that should be tested at a county level, I will drop it off Monday ~ [@rashardikelly](https://rashardikelly.github.io/)
+[@EOSDiS-NASA @DOUG-NEWMAN-NASA @NASA-JPL + @CiTYoFLOSANGELES @LA-County-isd](https://assets-us-01.kc-usercontent.com/0234f496-d2b7-00b6-17a4-b43e949b70a2/8fedfcab-6446-4bbe-9dee-5d0625ccc585/Agenda%20121526_links.pdf)
+
+
+<img   alt="image" src="https://github.com/user-attachments/assets/43fcee75-3e7e-4284-afbd-0c6da0754ca4" />
+
+<div class="tupperware">
+<img alt="image" src="https://github.com/user-attachments/assets/e0b685fe-3781-4f41-a7cf-125304d5ced7" />
+<img  alt="image" src="https://github.com/user-attachments/assets/5af01a05-917d-4b5f-a9c8-c381cc061a43" />
+<img alt="image" src="https://github.com/user-attachments/assets/8913a514-33b8-40e7-a654-5d5ccddb72bc" />
+<img alt="8c2f41d3-5ad5-4ad8-8f19-571906a58c3d (1)-7" src="https://github.com/user-attachments/assets/b800f885-1ff9-477b-beb1-9feb33a807e4" />
+<img   alt="image" src="https://github.com/user-attachments/assets/49b73f09-bc45-430a-a500-7e046428d76b" />
+
+
+
+
+
+</div>
+
+
+```shell
+County Of Los Angeles
+Access Denied
+Error 16
+lindseyhorvath.lacounty.gov
+2026-12-26 19:07:17 UTC
+What happened?
+This request was blocked by our security service
+Your IP: 155.190.9.6
+Proxy IP: 45.60.151.78 (ID 101419-100)
+Incident ID: 1419000850022422339-19465655166899530
+```
+<img   alt="image" src="https://github.com/user-attachments/assets/4b7ced05-ef82-431a-bb81-117fe106922a" />
+
 <STYLE>
 
 
