@@ -2,6 +2,10 @@
 layout: default
 ---
 
+### BioMAsS 
+[earthdata.nasa.gov/maap-biomass/ @eosdis-nasa](https://www.earthdata.nasa.gov/maap-biomass/)
+<img   alt="image" src="https://github.com/user-attachments/assets/3c0f0a6a-6f59-4b2b-b70f-431c9dd537c6" />
+
 
 ### @CiTYOFLOSANGELES
 ## About [Geoglows apps.geoglows.org/rfs#lon=-118.03&lat=33.91&zoom=11.10&definition=](https://apps.geoglows.org/rfs#lon=-118.03&lat=33.91&zoom=11.10&definition=)
