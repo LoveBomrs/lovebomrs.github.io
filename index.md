@@ -2,6 +2,15 @@
 layout: default
 ---
 
+## Dear La County /City 
+Staff and leaders, Secci is the transparency of liquid, so if an area is colored the light is not passing through efficiently! 
+<img  alt="image" src="https://github.com/user-attachments/assets/168000f1-97ac-4387-ae21-e680f1e3d591" />
+
+[@CiTYOFLOSANGELES @NASA-JPL ladsweb.modaps. @eosdis-nasa .gov/stream/map#map=9.31/-13138230.62/3972735.70&layers=AQV202610_secchi_20261223_sentinel:1.00:0.00:30.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=9.31/-13138230.62/3972735.70&layers=AQV202610_secchi_20261223_sentinel:1.00:0.00:30.00:default)
+<img   alt="image" src="https://github.com/user-attachments/assets/d002c793-1a46-4700-aa1d-adf76ef28b55" />
+
+[@CiTYOFLOSANGELES loc.gov/exhibits/lamapped/](https://www.loc.gov/exhibits/lamapped/)
+![https://www.loc.gov/exhibits/lamapped/images/lamappedheader.jpg](https://www.loc.gov/exhibits/lamapped/images/lamappedheader.jpg)
 
 ![https://leginfo.legislature.ca.gov/resources/images/header_img.png @cityoflosangeles ](https://leginfo.legislature.ca.gov/resources/images/header_img.png)
 [`ARTICLE I DECLARATION OF RIGHTS ` ( Article 1 adopted 1879. ) @cityoflosangeles @deptofwar @nasa-jpl leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%202.&article=I](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%202.&article=I)
