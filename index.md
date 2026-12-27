@@ -2,7 +2,11 @@
 layout: default
 ---
 
+@CiTYOFLOSANGELES NASA Data Captures El Niño’s Kelvin Waves Off California Coastline
+Dec. 2, 2026 [READ - jpl.nasa.gov/news/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/](https://www.jpl.nasa.gov/news/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/)
+<img   alt="image" src="https://github.com/user-attachments/assets/e702b21b-685a-4387-8d63-6d9a4534df8e" />
 
+![https://d2pn8kiwq2w21t.cloudfront.net/images/Newsletter_thankyou_heading-01.width-1280.png](https://d2pn8kiwq2w21t.cloudfront.net/images/Newsletter_thankyou_heading-01.width-1280.png)
 
 # Cassini: 
 A Saturn Odyssey [watch](https://youtu.be/fHaaIX-iSqM)
@@ -15,7 +19,7 @@ A Saturn Odyssey [watch](https://youtu.be/fHaaIX-iSqM)
 ![https://git-scm.com/images/progit2.png](https://git-scm.com/images/progit2.png)
 
 
-<h2 >Computing : CssFilters</h2>
+<h2 > Computing : CssFilters</h2>
 non destructive image editing there is a whole library on @mozilla’s <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/filter">mdn</a>
 
 #  with/without
