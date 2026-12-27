@@ -2,7 +2,7 @@
 layout: default
 ---
 
-  <h2 >Computing : CssFilters</h>
+  <h2 >Computing : CssFilters</h2>
       <p>-non destructive image editing there is a whole library on @mozilla’s <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/filter">mdn</a></p>
       <div class="language-css highlighter-rouge">
         <div class="highlight">
@@ -15,6 +15,7 @@ layout: default
 with/without
 
 <div class="tupperware">
+  
 <img class="ic" src="https://mars.nasa.gov/msl-raw-images/msss/04343/mcam/4343ML1066220121007579C00_DXXX.jpg" />
 
 <img src="https://mars.nasa.gov/msl-raw-images/msss/04343/mcam/4343ML1066220121007579C00_DXXX.jpg" />
