@@ -2,12 +2,41 @@
 layout: default
 ---
 
+
+
+## Dear MRO
+@nasa-pds I found ASU on Tumblr and an empty landing spots section on the website, I'm not sure how to talk there yet but I know that's my spot, so I told them I would submit landing spots on Tumblr, more casual tho... post as we get organized and I don't randomly keep losing as much work [@nasa-jpl @nasa-giss + @howard-university-web-services here is a update I let @asu have abt latrice https://www.tumblr.com/rashardmro/837193066821615616/beautifulmars-that-gil-in-the-picture-some-ppl?source=share](https://www.tumblr.com/rashardmro/837193066821615616/beautifulmars-that-gil-in-the-picture-some-ppl?source=share) // @qtsdatacenters I don't know what life is like over there now, but I wanted ppl to know my phone was stolen but it was a perfect demo for a fiscal blogger that works responsibly remote @commercegov @deptofwar @cityoflosangeles using git and markdown I hope she got her materials ![https://git-scm.com/images/logo@2x.png](https://git-scm.com/images/logo@2x.png)
+## [DOWNLOAD 📖📚 `PDF`](https://github.com/progit/progit2/releases/download/2.1.450/progit.pdf) // [DOWNLOAD 📖📚 `EPuB`](https://github.com/progit/progit2/releases/download/2.1.450/progit.epub)
+[HOMEPAGE @nasa-jpl @eosdis-nasa git-scm.com/book/en/v2](https://git-scm.com/book/en/v2) @blackgirlscode
+
+<img  alt="tumblr_ace5cadb1ccf33c2e7ba38f637092b73_78f01bce_2048" src="https://github.com/user-attachments/assets/246baf7a-ed35-4dd1-a4b7-6a6f50589176" />
+
+
+<div class="tupperware">
+    
+{% for image in site.static_files %}
+    {% if image.path contains 'assets/images/gallery-git' | sort: 'date'  %} 
+        <a href="{{ site.baseurl }}{{ image.path }}" target="_blank">
+            <img src="{{ site.baseurl }}{{ image.path }}" alt="" class="img-thumbnail" />
+        </a>
+    {% endif %}
+{% endfor %}
+
+</div>
+
 @CiTYOFLOSANGELES NASA Data Captures [El Niño](https://mayor.lacity.gov/sites/g/files/wph2581/files/2026-12/Executive%20Directive%20No.%201%20-%20El%20Ni%C3%B1o%20Storm%20Readiness%20and%20Departmental%20Response.pdf)’s Kelvin Waves Off California Coastline
 Dec. 2, 2026 [READ - jpl.nasa.gov/news/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/](https://www.jpl.nasa.gov/news/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/) // ON FIRST FULL DAY IN OFFICE, MAYOR RAMAN TAKES EXECUTIVE ACTION TO PREPARE LOS ANGELES FOR EL NIÑO
 Posted on 12/14/2026 [`READ` - @nasa-jpl mayor.lacity.gov/news/first-full-day-office-mayor-raman-takes-executive-action-prepare-los-angeles-el-nino](https://mayor.lacity.gov/news/first-full-day-office-mayor-raman-takes-executive-action-prepare-los-angeles-el-nino)
 <img   alt="image" src="https://github.com/user-attachments/assets/e702b21b-685a-4387-8d63-6d9a4534df8e" />
 
 ![https://mayor.lacity.gov/sites/g/files/wph2581/themes/site/logo.svg](https://mayor.lacity.gov/sites/g/files/wph2581/themes/site/logo.svg) 
+
+  
+<svg itemprop="logo" class="gradient-text" id="headerMargins" width="50%" height="50%"
+  viewBox="0 0 508.204 141.732" xml:space="preserve" xmlns="http://www.w3.org/2000/svg">
+   
+<path d="M91.991 104.699c1.576 5.961 4.119 8.266 8.613 8.266 4.659 0 7.102-2.799 7.102-8.266V3.2h29.184v101.499c0 14.307-1.856 20.506-9.11 27.762-5.228 5.229-14.871 9.271-27.047 9.271-9.837 0-19.25-3.256-25.253-9.27-5.263-5.273-8.154-10.689-12.672-27.764L44.9 37.033c-1.577-5.961-4.119-8.265-8.613-8.265-4.66 0-7.103 2.798-7.103 8.265v101.5H0v-101.5C0 22.727 1.857 16.527 9.111 9.271 14.337 4.044 23.981 0 36.158 0c9.837 0 19.25 3.257 25.253 9.27 5.263 5.273 8.154 10.689 12.672 27.764zm386.047 33.834L444.334 33.096c-.372-1.164-.723-2.152-1.263-2.811-.926-1.127-2.207-1.719-3.931-1.719-1.723 0-3.004.592-3.931 1.719-.539.658-.891 1.646-1.262 2.811l-33.703 105.437h-30.167l36.815-115.177c1.918-6 4.66-11.094 8.139-14.488C421.002 3.047 428.038 0 439.141 0s18.14 3.047 24.109 8.867c3.479 3.395 6.221 8.488 8.14 14.488l36.814 115.177zm-149.16 0c19.12 0 28.446-4.062 35.814-11.389 8.153-8.105 12.053-16.973 12.053-30.213 0-11.699-4.283-22.535-10.804-29.019-8.526-8.479-19.116-11.151-36.384-11.151l-24.187-.001c-9.242 0-12.925-1.117-15.839-3.98-2.001-1.964-2.939-4.885-2.939-8.328 0-3.559.857-7.074 3.303-9.475 2.171-2.131 5.13-3.109 10.816-3.109h69.903V3.2H306.05c-19.12 0-28.445 4.063-35.814 11.389-8.152 8.105-12.053 16.972-12.053 30.212 0 11.701 4.283 22.536 10.804 29.019 8.527 8.479 19.116 11.152 36.384 11.152l24.188.002c9.242 0 12.925 1.115 15.839 3.979 2.001 1.965 2.939 4.885 2.939 8.328 0 3.559-.857 7.074-3.302 9.475-2.172 2.131-5.131 3.109-10.817 3.109h-72.094l-27.651-86.509c-1.918-6-4.66-11.094-8.139-14.488C220.363 3.047 213.327 0 202.224 0s-18.14 3.047-24.108 8.867c-3.48 3.395-6.221 8.488-8.139 14.488l-36.815 115.177h30.166l33.704-105.437c.372-1.164.723-2.152 1.263-2.811.926-1.127 2.208-1.719 3.931-1.719s3.004.592 3.931 1.719c.54.658.891 1.646 1.262 2.811l33.704 105.437z" fill="#DB362D"/></svg>
+
 
 ![https://www.isro.gov.in/media_isro/image/isrobannerLarge.png.webp](https://www.isro.gov.in/media_isro/image/isrobannerLarge.png.webp)
 
