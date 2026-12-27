@@ -3,16 +3,9 @@ layout: default
 ---
 
   <h2 >Computing : CssFilters</h2>
-      <p>-non destructive image editing there is a whole library on @mozilla’s <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/filter">mdn</a></p>
-      <div class="language-css highlighter-rouge">
-        <div class="highlight">
-          <pre class="highlight"><code>
-<span class="nc">.ic</span> <span class="p">{</span>
-  <span class="nl">filter</span><span class="p">:</span> <span class="n">contrast</span><span class="p">(</span><span class="m">200%</span><span class="p">);</span> <span class="p">}</span>
-</code></pre>
-        </div>
-      </div>
-with/without
+  <p>non destructive image editing there is a whole library on @mozilla’s <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/filter">mdn</a></p>
+
+  with/without
 
 <div class="tupperware">
   
@@ -21,6 +14,16 @@ with/without
 <img src="https://mars.nasa.gov/msl-raw-images/msss/04343/mcam/4343ML1066220121007579C00_DXXX.jpg" />
 
 </div>
+   <div class="language-css highlighter-rouge">
+ <div class="highlight">
+ <pre class="highlight"><code>
+<span class="nc">.ic</span> <span class="p">{</span>
+  <span class="nl">filter</span><span class="p">:</span> <span class="n">contrast</span><span class="p">(</span><span class="m">200%</span><span class="p">);</span> <span class="p">}</span>
+</code></pre>
+   
+  </div>
+      </div>
+
 
 ![https://d2pn8kiwq2w21t.cloudfront.net/images/jpegPIA20753.width-1280.jpg @cityoflosangeles this is a map of one of our units  entering Jupiter's planet zone @ajcnews @newshour ](https://d2pn8kiwq2w21t.cloudfront.net/images/jpegPIA20753.width-1280.jpg)
       
