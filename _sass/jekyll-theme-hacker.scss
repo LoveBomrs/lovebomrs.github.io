@@ -2,6 +2,7 @@
 @import "default_colors";
 @import url('https://fonts.googleapis.com/css2?family=Red+Hat+Mono:ital,wght@0,300..700;1,300..700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Martian+Mono:wght@100..800&display=swap');
 @import "rouge-base16-dark";
 @font-face {
   font-family: Cluster;
@@ -86,7 +87,7 @@ section {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  margin: 0 0 2em;
+  margin: 0 0 0em;
 }
 
 
@@ -121,6 +122,7 @@ p::first-letter {
   font-weight: bold;
   color: dodgerblue;
 }
+
 p:first-of-type {
   animation-duration: 4s;
   animation-name: slidein;
@@ -282,7 +284,7 @@ h1, h2, h3, h4, h5, h6 {
 #main_content h1 {
   width: max-content;
      display:block;
-  font: bolder 3rem/4.5rem  "Martian Mono", "VT323", Cluster, monospace, Arial, "Lucida Sans Unicode", verdana,
+  font: bolder 4rem/4.5rem  "Martian Mono", "VT323", Cluster, monospace, Arial, "Lucida Sans Unicode", verdana,
     lucida, sans-serif;
   font-kerning: auto;
   letter-spacing: 1pt;
@@ -294,7 +296,7 @@ h1, h2, h3, h4, h5, h6 {
     lucida, sans-serif;
    width: max-content;
   display:block;
-  font-size: 24px;
+
   
 }
 
