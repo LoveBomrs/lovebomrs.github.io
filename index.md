@@ -2,10 +2,27 @@
 layout: default
 ---
 
-  <h2 >Computing : CssFilters</h2>
-  <p>non destructive image editing there is a whole library on @mozilla’s <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/filter">mdn</a></p>
+![https://git-scm.com/images/logo@2x.png](https://git-scm.com/images/logo@2x.png)
+## [DOWNLOAD 📖📚 `PDF`](https://github.com/progit/progit2/releases/download/2.1.450/progit.pdf) // [DOWNLOAD 📖📚 `EPuB`](https://github.com/progit/progit2/releases/download/2.1.450/progit.epub)
+![https://git-scm.com/images/progit2.png](https://git-scm.com/images/progit2.png)
 
-  with/without
+
+<h2 >Computing : CssFilters</h2>
+non destructive image editing there is a whole library on @mozilla’s <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/filter">mdn</a>
+
+#  with/without
+
+Sol 5112: Right Navigation Camera 
+[CURiOSiTY .CAT @nasa-pds @nasa-jpl @nbcnews @disney @BLACKGiRLSCODE](https://planetarydata.jpl.nasa.gov/img/data/msl/MSLHAZ_0XXX/CATALOG/MSL_MISSION.CAT)
+@NASA-JPL @CBS-NEWS-DATA I picked Curiosity for the [Css]() filter test because of its camera... [Taking a look at every CSS image filter property - thatsoftwaredude.com](https://www.thatsoftwaredude.com/content/13964/taking-a-look-at-every-css-image-filter-property) /// 
+
+<div class="tupperware">
+  
+<img class="ic" src="https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05112/opgs/edr/ncam/NRB_851310336EDR_F1271740NCAM00591M_.JPG" />
+
+<img src="https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05112/opgs/edr/ncam/NRB_851310336EDR_F1271740NCAM00591M_.JPG" />
+
+</div>
 
 <div class="tupperware">
   
@@ -21,6 +38,8 @@ layout: default
   filter: contrast(200%); }
   ```
 
+
+![https://images.squarespace-cdn.com/content/v1/68deda29a94f63082897b9e2/a1436785-b4d4-4b47-a6cf-0f15a7078658/Hollywood+Food+Coalition+logo.png](https://images.squarespace-cdn.com/content/v1/68deda29a94f63082897b9e2/a1436785-b4d4-4b47-a6cf-0f15a7078658/Hollywood+Food+Coalition+logo.png) 
 
 ![https://d2pn8kiwq2w21t.cloudfront.net/images/jpegPIA20753.width-1280.jpg @cityoflosangeles this is a map of one of our units  entering Jupiter's planet zone @ajcnews @newshour ](https://d2pn8kiwq2w21t.cloudfront.net/images/jpegPIA20753.width-1280.jpg)
       
