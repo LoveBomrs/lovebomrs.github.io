@@ -20,6 +20,8 @@ with/without
 <img src="https://mars.nasa.gov/msl-raw-images/msss/04343/mcam/4343ML1066220121007579C00_DXXX.jpg" />
 
 </div>
+
+![https://d2pn8kiwq2w21t.cloudfront.net/images/jpegPIA20753.width-1280.jpg @cityoflosangeles this is a map of one of our units  entering Jupiter's planet zone @ajcnews @newshour ](https://d2pn8kiwq2w21t.cloudfront.net/images/jpegPIA20753.width-1280.jpg)
       
 ## Dear La County /City 
 Staff and leaders, Secci is the transparency of liquid, so if an area is colored the light is not passing through efficiently! 
