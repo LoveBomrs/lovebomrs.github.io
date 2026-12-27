@@ -91,11 +91,23 @@ h1, h2, h3, h4, h5, h6 {
 
 
 h1 {
-  font-family:  "VT323", Cluster, monospace;
+   display:block;
+  font: bolder 3rem/4.5rem Cluster, "Martian Mono", "VT323", Cluster, monospace, Arial, "Lucida Sans Unicode", verdana,
+    lucida, sans-serif;
+  font-kerning: auto;
+  letter-spacing: 1pt;
+  text-shadow: rgba(255, 255, 255, 1) 0px 0px 6px;
+
 }
 
 h2 {
-font-family: Cluster, "VT323", monospace;
+     display:block;
+  font: bolder 2rem/2.5rem "Martian Mono", "VT323", Cluster, monospace, Arial, "Lucida Sans Unicode", verdana,
+    lucida, sans-serif;
+  font-kerning: auto;
+  letter-spacing: 1pt;
+  text-shadow: rgba(255, 255, 255, 1) 0px 0px 2px;
+
 }
 
 p {
@@ -123,6 +135,10 @@ p:first-of-type {
  img {  max-height: 100%;
   max-width: 100%;
 display:block;}
+
+.ic {
+  filter: contrast(250%);
+}
 
 img[alt*="USGS"] {width: 100%;border-bottom:solid 10px  #BF785E;}
 
