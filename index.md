@@ -2,9 +2,14 @@
 layout: default
 ---
 
-@CiTYOFLOSANGELES NASA Data Captures El Niño’s Kelvin Waves Off California Coastline
-Dec. 2, 2026 [READ - jpl.nasa.gov/news/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/](https://www.jpl.nasa.gov/news/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/)
+@CiTYOFLOSANGELES NASA Data Captures [El Niño](https://mayor.lacity.gov/sites/g/files/wph2581/files/2026-12/Executive%20Directive%20No.%201%20-%20El%20Ni%C3%B1o%20Storm%20Readiness%20and%20Departmental%20Response.pdf)’s Kelvin Waves Off California Coastline
+Dec. 2, 2026 [READ - jpl.nasa.gov/news/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/](https://www.jpl.nasa.gov/news/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/) // ON FIRST FULL DAY IN OFFICE, MAYOR RAMAN TAKES EXECUTIVE ACTION TO PREPARE LOS ANGELES FOR EL NIÑO
+Posted on 12/14/2026 [`READ` - @nasa-jpl mayor.lacity.gov/news/first-full-day-office-mayor-raman-takes-executive-action-prepare-los-angeles-el-nino](https://mayor.lacity.gov/news/first-full-day-office-mayor-raman-takes-executive-action-prepare-los-angeles-el-nino)
 <img   alt="image" src="https://github.com/user-attachments/assets/e702b21b-685a-4387-8d63-6d9a4534df8e" />
+
+![https://mayor.lacity.gov/sites/g/files/wph2581/themes/site/logo.svg](https://mayor.lacity.gov/sites/g/files/wph2581/themes/site/logo.svg) 
+
+![https://www.isro.gov.in/media_isro/image/isrobannerLarge.png.webp](https://www.isro.gov.in/media_isro/image/isrobannerLarge.png.webp)
 
 ![https://d2pn8kiwq2w21t.cloudfront.net/images/Newsletter_thankyou_heading-01.width-1280.png](https://d2pn8kiwq2w21t.cloudfront.net/images/Newsletter_thankyou_heading-01.width-1280.png)
 
