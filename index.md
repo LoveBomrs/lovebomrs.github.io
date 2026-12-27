@@ -3,6 +3,24 @@ layout: default
 ---
 
 
+# Bathemytry can @nasa-jpl 
+[Cityoflosangeles https://www.ncei.noaa.gov/maps/bathymetry/?bagShadedReliefVisible=true&xmax=-108.657&xmin=-177.651&ymax=41.994&ymin=10.349](https://www.ncei.noaa.gov/maps/bathymetry/?bagShadedReliefVisible=true&xmax=-108.657&xmin=-177.651&ymax=41.994&ymin=10.349) 
+[ncei.noaa.gov/maps/bathymetry-classic/](https://www.ncei.noaa.gov/maps/bathymetry-classic/)
+@doug-newman-nasa Hi I was trying to get the Bathymetry maps for the Mayor cabinet and it looks like @noaaGov is migrating something to the cloud @eosdis-nasa and my need assistance @deptofwar Cloud Migration Offers Bright Future for NOAA’s Data [ncei.noaa.gov/news/cloud-migration](https://www.ncei.noaa.gov/news/cloud-migration) //// [The Bathymetric Data Viewer provides discovery, access and visualization of bathymetric data in NCEI's archives](https://www.ncei.noaa.gov/news/explore-sea-floor-ncei-modernized-portal)
+
+@asfadmin the mayor wants updated data @nasa-jpl @la-county-isd 
+@nasa @howard-university-web-services [https://archive.org/download/screen-recording-2025-03-28-2.58.38-pm/Screen%20recording%202025-03-28%202.58.38%20PM.mp4 @whitehouse ](https://archive.org/download/screen-recording-2025-03-28-2.58.38-pm/Screen%20recording%202025-03-28%202.58.38%20PM.mp4) 
+
+<img   alt="image" src="https://github.com/user-attachments/assets/db1f9895-270f-461a-806f-68e6497c8098" />
+
+
+
+[ncei.noaa.gov/maps/bathymetry-classic/](https://www.ncei.noaa.gov/maps/bathymetry-classic/)
+<img  alt="image" src="https://github.com/user-attachments/assets/69ef8ed7-249e-494f-a6b4-f9f17ec7d101" />
+![https://www.ncei.noaa.gov/sites/default/files/styles/max_1300x1300/public/sites/default/files/Teaser-Banner_1200x480.png](https://www.ncei.noaa.gov/sites/default/files/styles/max_1300x1300/public/sites/default/files/Teaser-Banner_1200x480.png) 
+
+## Map of the city of Los Angeles : showing railway systems
+![https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364l:ct001797/full/pct:25/0/default.jpg @cityoflosangeles ](https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364l:ct001797/full/pct:25/0/default.jpg) 
 
 ## Dear MRO
 @nasa-pds I found ASU on Tumblr and an empty landing spots section on the website, I'm not sure how to talk there yet but I know that's my spot, so I told them I would submit landing spots on Tumblr, more casual tho... post as we get organized and I don't randomly keep losing as much work [@nasa-jpl @nasa-giss + @howard-university-web-services here is a update I let @asu have abt latrice https://www.tumblr.com/rashardmro/837193066821615616/beautifulmars-that-gil-in-the-picture-some-ppl?source=share](https://www.tumblr.com/rashardmro/837193066821615616/beautifulmars-that-gil-in-the-picture-some-ppl?source=share) // @qtsdatacenters I don't know what life is like over there now, but I wanted ppl to know my phone was stolen but it was a perfect demo for a fiscal blogger that works responsibly remote [@commercegov @deptofwar @cityoflosangeles](https://www.commerce.gov/) using [@git and markdown](https://www.ibm.com/docs/en/SSYKAV?topic=train-how-do-use-markdown) I hope she got her materials ![https://git-scm.com/images/logo@2x.png](https://git-scm.com/images/logo@2x.png)
