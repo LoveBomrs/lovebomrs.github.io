@@ -81,7 +81,7 @@ body {
 
 section {
   display: block;
-  margin: 0 0 20px 0;
+  margin: 0 0 0px 0;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -96,7 +96,7 @@ h1 {
 
 h2 {
      display:block;
-  font: bolder 2rem/2.5rem "Martian Mono", "VT323", Cluster, monospace, Arial, "Lucida Sans Unicode", verdana,
+  font: bolder 3rem/2.5rem  "VT323", Cluster, monospace, Arial, "Lucida Sans Unicode", verdana,
     lucida, sans-serif;
   font-kerning: auto;
   letter-spacing: 1pt;
@@ -105,7 +105,7 @@ h2 {
 }
 
 p {
-  display:inline;
+
   font-family: "Red Hat Mono", "VT323", monospace;
   /* font: normal 10px/18px "Red Hat Mono","Lucida Grande", "Lucida Sans Unicode", verdana, lucida, sans-serif; */
   text-align: center;
