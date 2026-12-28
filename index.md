@@ -3,6 +3,10 @@ layout: default
 ---
 
 
+
+@[cityoflosangeles I was asked to leave the library @rashardikelly ](https://worldview.earthdata.nasa.gov/?v=-160.5119269037591,18.118015924326524,-83.07630695622001,56.23086011725593&as=2026-12-17-T00%3A00%3A00Z&ae=2026-12-27-T00%3A00%3A00Z&l=Admin_Boundaries,DoS_International_Boundaries,Coastlines_15m,IMERG_Precipitation_Rate,VIIRS_SNPP_CorrectedReflectance_TrueColor&lg=true&tr=atmospheric_rivers&ab=on&t=2026-12-27-T10%3A00%3A00Z) 
+<img width="797" height="459" alt="nasa-worldview-2026 DEC 17-to-2026 DEC 27" src="https://github.com/user-attachments/assets/836427f5-27d4-458b-b78b-b6ded2c35709" />
+
 ## @nasa @cityoflosangeles
 <img width="200" height="200" alt="image @cityoflosangeles @nasa-jpl @eosdis-nasa" align="right"  src="https://github.com/user-attachments/assets/0c15b901-dfcb-4f9e-ac31-2dfe4443d913" />
 
