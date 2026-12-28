@@ -3,6 +3,14 @@ layout: default
 ---
 
 
+## @nasa @cityoflosangeles
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/0c15b901-dfcb-4f9e-ac31-2dfe4443d913" />
+@cityoflosangeles we are a coastal town [@podaac](https://github.com/podaac) happens to be short for [Physical Oceanography Distributed Active Archive Center](http://podaac.jpl.nasa.gov/) [[1](https://www.earthdata.nasa.gov/centers/po-daac)] , [@LA-County-isd @LACMTA _Holly J Mitchell](https://github.com/Virtiserv000/PlanetPatrol), [Planet PAtrol](https://nasa-pds.github.io/PlanetPatrol/) is a monitoring tool similar to [big brother](https://web.archive.org/web/20130807002425/http://www.bb4.com/) or [@NagiosEnterprises](https://github.com/NagiosEnterprises) , [nagiosCore](https://www.nagios.com/?gclid=EAIaIQobChMI7KnDkpX3mAMVHiJECB3XeQimEAAYASAAEgJSAPD_BwE&gbraid=0AAAAADzlkwNX0ApVRqPIfTbwECMsO-cV-&gad_source=1&gad_campaignid=21932410446&utm_source=google&utm_medium=cpc&utm_campaign=21932410446&utm_term=nagios&utm_content=171904914378) since its [Municipal](https://codelibrary.amlegal.com/codes/los_angeles/latest/lamc/0-0-0-422835) I don't know what is [foia](https://www.foia.gov/) and not, but website monitoring is something alot of the lines at Kenneth Hahn could benefit from, trip planning etc, take a look @GitHub's [Github Status - githubstatus.com/](https://www.githubstatus.com/)  @disney after @netflix when cloud computing and a lot of physical assets went away Monitoring changed. So I'm being proactive with a huge vurnability I see in the infrastructure [@blackgirlscode of course anything can be weaponized and mishandled @raytheonbbn @nasa-jpl @deptofwar @stateofcalifornia @CiTYOFLoSANGELES - `files/field_document/acoustic_weapons.pdf`](https://www.aclu.org/sites/default/files/field_document/acoustic_weapons.pdf)
+
+`salinity` [https://salinity.oceansciences.org/data-tutorials.htm](https://salinity.oceansciences.org/data-tutorials.htm)
+![https://mcc.podaac.earthdatacloud.nasa.gov/static/images/logo.png](https://mcc.podaac.earthdatacloud.nasa.gov/static/images/logo.png)
+<img  alt="image" src="https://github.com/user-attachments/assets/4b46999b-1cbd-41de-bc45-8b185afb475c" />
+![https://raw.githubusercontent.com/NASA-PDS/PlanetPatrol/master/assets/image.png](https://raw.githubusercontent.com/NASA-PDS/PlanetPatrol/master/assets/image.png)
 # Bathemytry can @nasa-jpl 
 [Cityoflosangeles https://www.ncei.noaa.gov/maps/bathymetry/?bagShadedReliefVisible=true&xmax=-108.657&xmin=-177.651&ymax=41.994&ymin=10.349](https://www.ncei.noaa.gov/maps/bathymetry/?bagShadedReliefVisible=true&xmax=-108.657&xmin=-177.651&ymax=41.994&ymin=10.349) 
 [ncei.noaa.gov/maps/bathymetry-classic/](https://www.ncei.noaa.gov/maps/bathymetry-classic/)
