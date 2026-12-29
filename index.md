@@ -3,6 +3,9 @@ layout: default
 ---
 
 
+[@cityoflosangeles @la-county-isd tran.house.gov/`2026/01/13`/icymi-representative-tran-urges-la-county-leaders-prioritize-public-safety](https://tran.house.gov/2026/01/13/icymi-representative-tran-urges-la-county-leaders-prioritize-public-safety/?_gl=1%2A1jsst36%2A_ga%2AMTM4ODUwNjk4My4xNzk4NTEyNzc5%2A_ga_3ZW74KK6BM%2AczE3OTg1MTI3NzkkbzEkZzEkdDE3OTg1MTI3NzkkajYwJGwwJGgw) [@cityoflosangeles @nasa-jpl _Hilda Solis_](https://search.house.gov/?search=Hilda+solis)
+![https://tran.house.gov/wp-content/uploads/2026/11/2025_Tran_Logo_Update_Color.png](https://tran.house.gov/wp-content/uploads/2026/11/2025_Tran_Logo_Update_Color.png)
+
 [@CityOfLosAngeles](https://gpm.nasa.gov/sites/default/files/document_files/IMERG_ATBD_V4.4.pdf) `GLOBAL PRECiPiTATiON` 
 _NearRealTime [@nasa-jpl @podaac @eosdis-nasa](https://weather.ndc.nasa.gov/sport/viewer/?dataset=imerglate&product=rrlate000&location=global) //// [@NOAAGOV _GOES HEALTH_ weather.ndc.nasa.gov/goeshealth/](https://weather.ndc.nasa.gov/goeshealth/) // [@foxbroadcasting @nbcnews @nasa-jpl @cityoflosangeles https://www.ncei.noaa.gov/alerts](https://www.ncei.noaa.gov/alerts) @NOAAGOV I use 21/20 and goes 18/19 regularly for storms and Elnino coverage for [@cityoflosangeles @stateofcalifornia mayor ramans initiative](https://mayor.lacity.gov/sites/g/files/wph2581/files/2026-12/Executive%20Directive%20No.%201%20-%20El%20Ni%C3%B1o%20Storm%20Readiness%20and%20Departmental%20Response.pdf) @weather-gov 
 
