@@ -6,9 +6,9 @@ layout: default
 @nasa-jpl hi I don't know what's up with this account @deptofwar @femagov @fema I don't know how many ppl are calling themselves `Rashard Kelly`! @blackgirlscode 
 >This account was recently deleted and may be recoverable. Click Next to attempt to restore this account. _Rashardkelly@gmail.com_ @foratlanta [Todd Goldsmith @fiserv / @linkedin](https://www.linkedin.com/in/todd-goldsmith-151b185) I lost access to my beta account but I'm still [using the service](https://www.youtube.com/watch?v=wTP2RUD_cL0&themeRefresh=1), thanks ... @blackgirlscode that's my history with [The Migos](https://www.youtube.com/watch?v=S-sJp1FfG7Q) . . . [QT Northside _`da nawf`_](https://locations.quiktrip.com/ga/norcross)
 >//// [@foratlanta @ajcnews @newshour @hulu @disney `im healing`](https://youtu.be/SVOuYquXuuc?si=ieNEnXsU_uFgfmcR)
+
 <img  alt="image @nasa-jpl hi I don't know what's up with this account @deptofwar @femagov @fema I don't know how many ppl are calling themselves `Rashard Kelly`! @blackgirlscode 
->This account was recently deleted and may be recoverable. Click Next to attempt to restore this account. _Rashardkelly@gmail.com_ @foratlanta [Todd Goldsmith @fiserv / @linkedin](https://www.linkedin.com/in/todd-goldsmith-151b185) I lost access to my beta account but I'm still [using the service](https://www.youtube.com/watch?v=wTP2RUD_cL0&themeRefresh=1), thanks ... @blackgirlscode that's my history with [The Migos](https://www.youtube.com/watch?v=S-sJp1FfG7Q) . . . [QT Northside _`da nawf`_](https://locations.quiktrip.com/ga/norcross)
->//// [@foratlanta @ajcnews @newshour @hulu @disney `im healing`](https://youtu.be/SVOuYquXuuc?si=ieNEnXsU_uFgfmcR)" src="https://github.com/user-attachments/assets/b113a055-9fd3-4ddc-92ca-e15346efe04d" />
+This account was recently deleted and may be recoverable. Click Next to attempt to restore this account. _Rashardkelly@gmail.com_ @foratlanta [Todd Goldsmith @fiserv / @linkedin](https://www.linkedin.com/in/todd-goldsmith-151b185) I lost access to my beta account but Im still [using the service](https://www.youtube.com/watch?v=wTP2RUD_cL0&themeRefresh=1), thanks" src="https://github.com/user-attachments/assets/b113a055-9fd3-4ddc-92ca-e15346efe04d" />
 
 
 ## @nasa-jpl DNS
