@@ -56,7 +56,7 @@ layout: default
 | whitehouse.gov | 930 | 13 | 3 | ZSK | 34505 | "oJMRESz5E4gYzS/q6XDrvU1qMPYIjCWzJaOau8XNEZeqCYKD5ar0IRd8KqXXFJkqmVfRvMGPmM1x8fGAa2XhSA==" | 
 | whitehouse.gov | 930 | 13 | 3 | KSK | 2371 | "mdsswUyr3DPW132mOi8V9xESWE8jTo0dxCjjnopKl+GqJxpVXckHAeF+KkxLbxILfDLUT0rAK9iUzy1L53eKGQ==" | 
 
-
+[@nasa-jpl @cityoflosangeles aclu.org/sites/default/files/field_document/acoustic_weapons.pdf](https://www.aclu.org/sites/default/files/field_document/acoustic_weapons.pdf)
 <img  alt="image" src="https://github.com/user-attachments/assets/cc627d2c-f981-49e5-aedf-8291341e192b" />
 
 @nasa-jpl hi I don't know what's up with this account @deptofwar @femagov @fema I don't know how many ppl are calling themselves `Rashard Kelly`! @blackgirlscode 
