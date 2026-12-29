@@ -2,6 +2,82 @@
 layout: default
 ---
 
+## [lacounty.gov](lacounty.gov)
+[@CityOflosangeles @Nasa-JPL @la-county-isd @cloudflare and @google](https://archive.org/details/20240727_20240727_0523/) have seemingly the same results, however [@LACMTA _Holly J. Mitchell_](https://women.ca.gov/los-angeles-county-supervisor-holly-j-mitchell/), It looks like your mail is still in draper according to cold DNS searches from [lapl](https://archive.org/details/20240727_20240727_0523/).. Im wrong its [SunnyVale](https://share.google/aimode/YSfz4ehI57W1mydCA) those ppl move things quick @nasa-jpl I will see if they moved us back across state lines, @deptofwar that's some progress at least 
+
+# MX Records 
+
+| Name | TTL | Data | Address | Preferences | 
+|------|-----|------|---------|-------------|
+| lacounty.gov | 10800 | 208.86.201.9 | mxa-002da105.gslb.pphosted.com. | 10 | 
+| lacounty.gov | 10800 | 208.84.65.9 | mxb-002da105.gslb.pphosted.com. | 10 | 
+
+<img  alt="image [ | lacounty.gov | 10800 | 208.86.201.9 | mxa-002da105.gslb.pphosted.com. | 10 |  @CityOflosangeles @Nasa-JPL @la-county-isd @cloudflare and @google](https://archive.org/details/20240727_20240727_0523/) have seemingly the same results, however [@LACMTA _Holly J. Mitchell_](https://women.ca.gov/los-angeles-county-supervisor-holly-j-mitchell/), It looks like your mail is still in draper according to cold DNS searches from [lapl](https://archive.org/details/20240727_20240727_0523/).. Im wrong its [SunnyVale](https://share.google/aimode/YSfz4ehI57W1mydCA) those ppl move things quick @nasa-jpl I will see if they moved us back across state lines, @deptofwar that's some progress at least | lacounty.gov | 10800 | 208.84.65.9 | mxb-002da105.gslb.pphosted.com. | 10 | " src="https://github.com/user-attachments/assets/6baebd74-45f7-4d8f-9b79-2032cc541147" />
+
+# NS Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| lacounty.gov | 10800 | lrci-ib-e03.isd.lacounty.gov. | 
+| lacounty.gov | 10800 | lrci-ib-e04.isd.lacounty.gov. | 
+| lacounty.gov | 10800 | dci-ib-e01.isd.lacounty.gov. | 
+| lacounty.gov | 10800 | dci-ib-e02.isd.lacounty.gov. | 
+
+# A Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| lacounty.gov | 7785 | 45.60.151.78 | 
+| lacounty.gov | 7785 | 45.60.171.78 | 
+
+
+# SOA Records 
+
+| Name | TTL | Mname | Rname | Serial | Refresh | Retry | Expire | 
+|------|-----|-------|-------|--------|---------|-------|--------|
+| lacounty.gov | 10800 | dc-ib-a01.isd.lacounty.gov. | please_set_email.absolutely.nowhere. | 2007048284 | 10800 | 3600 | 2419200 | 
+
+# TXT Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| lacounty.gov | "10800" | "globalsign-domain-verification=0D25D3B52EA92F3D42061241E27BC96F" | 
+| lacounty.gov | "10800" | "globalsign-domain-verification=B63CD45D3B82A4D3F93275E67143C275" | 
+| lacounty.gov | "10800" | "y68hJCZte7k9KiGVINQZlGXUVfsfEbrEwyu+RUVuI+lUzzuOd2bDA4py8I/fg2F1SPewbKE51ihkDInJh5yTVg==" | 
+| lacounty.gov | "10800" | "gTtEyCVZDyP70oqPvofaFS9d6iu1J61TZvEQGVErfMZ9ral+f1t0+wIjwMfAv1X7DgRisqaTt9CsWtGl9XoQ5g==" | 
+| lacounty.gov | "10800" | "_globalsign-domain-verification=z_J4aZzeMftlFWu9iuiaJhUs_a6nQ5h4Fhn81D-aIa" | 
+| lacounty.gov | "10800" | "google-site-verification=tuVDuiauWz_dg9qSfA2uJYR7-cmtn0N-TqqRYiGVeXo" | 
+| lacounty.gov | "10800" | "google-site-verification=9kN9Zk8w373BEUyZIU3L13w9CdFSa9tjbCRDJ8BE-K0" | 
+| lacounty.gov | "10800" | "globalsign-domain-verification=e397dfdea71940bfcc168554ba58c56b" | 
+| lacounty.gov | "10800" | "globalsign-domain-verification=F89755881A99C6E89F3BFA710089ABDC" | 
+| lacounty.gov | "10800" | "globalsign-domain-verification=9643E80AE21E8133955704677CD4EF1B" | 
+| lacounty.gov | "10800" | "globalsign-domain-verification=61610AE053F5E6DD54AFE43690953B3F" | 
+| lacounty.gov | "10800" | "globalsign-domain-verification=4e6d98b3e3ec0bf844d114976e50bec8" | 
+| lacounty.gov | "10800" | "globalsign-domain-verification=3BF47C6BEE012B669CDA7F94B35A0F0B" | 
+| lacounty.gov | "10800" | "smartsheet-site-validation=zNN3XlhKB6fuWuawWrjjsJUjOd-eL2IA" | 
+| lacounty.gov | "10800" | "apple-domain-verification=glgsRV4NAcXO2Kpb" | 
+| lacounty.gov | "10800" | "ZOOM_verify_UYvq32Qz4RZJreNeBIWWe2" | 
+| lacounty.gov | "10800" | "vqqdr8qdqisnfe3r15m7n8menr" | 
+| lacounty.gov | "10800" | "u91d4bv33oe357rd3dd2tfmlg7" | 
+| lacounty.gov | "10800" | "l6c6fi1it9c83mfgqu57n34hte" | 
+| lacounty.gov | "10800" | "cq51vtki48g3gg89a8m3iqtahb" | 
+| lacounty.gov | "10800" | "ca1k5lb7uvsu53kgqnmdij1irn" | 
+| lacounty.gov | "10800" | "a2l3v2m98762g8oehjmp4qgi8r" | 
+| lacounty.gov | "10800" | "7c5e7npjg7hnhbveulf62v7mlq" | 
+| lacounty.gov | "10800" | "3kkt9dl1lm9dpqg0anohpkhd1p" | 
+| lacounty.gov | "10800" | "MS=ms34739264" | 
+| lacounty.gov | "10800" | "globalsign-domain-verification=DE36FF66FE3CBAF41D4D4630B1E813C2" | 
+| lacounty.gov | "10800" | "globalsign-domain-verification=F6AF70082288C457C8718D51E646E139" | 
+| lacounty.gov | "10800" | "safebreach-domain-verification=b37ac52f-ead0-423c-9290-49c2ed5c9950" | 
+| lacounty.gov | "10800" | "dtm-domain-verification=EZK9JlcSDZpAcENe0c2PMTpXy5jPWFQS2aWcquRDIx0" | 
+| lacounty.gov | "10800" | "s93una03tlnvlp9nagpmae3md6" | 
+| lacounty.gov | "10800" | "5orcfkb0l1rhiq2te3foaipofd" | 
+| lacounty.gov | "10800" | "58cbp9k96fr4jgm59v28ksute6" | 
+| lacounty.gov | "10800" | "globalsign-domain-verification=FEF1D48032252FDC6D2B99760DD47FF1" | 
+| lacounty.gov | "10800" | "v=spf1 include:spf1.lacounty.gov include:spf2.lacounty.gov include:spf3.lacounty.gov -all" | 
+
+
+
 [`WATCH` -Representative Tran Urges LA County Leaders to Prioritize Public Safety in Contract Negotiations](https://youtu.be/1eZ4sCITvYo?t=146) - [Congressman Derek T. Tran](https://www.youtube.com/@RepDerekTranCA)
 [@cityoflosangeles @la-county-isd tran.house.gov/`2026/01/13`/icymi-representative-tran-urges-la-county-leaders-prioritize-public-safety](https://tran.house.gov/2026/01/13/icymi-representative-tran-urges-la-county-leaders-prioritize-public-safety/?_gl=1%2A1jsst36%2A_ga%2AMTM4ODUwNjk4My4xNzk4NTEyNzc5%2A_ga_3ZW74KK6BM%2AczE3OTg1MTI3NzkkbzEkZzEkdDE3OTg1MTI3NzkkajYwJGwwJGgw) [@cityoflosangeles @nasa-jpl _Hilda Solis_](https://search.house.gov/?search=Hilda+solis)
 ![https://tran.house.gov/wp-content/uploads/2026/11/2025_Tran_Logo_Update_Color.png](https://tran.house.gov/wp-content/uploads/2026/11/2025_Tran_Logo_Update_Color.png)
@@ -36,7 +112,7 @@ _NearRealTime [@nasa-jpl @podaac @eosdis-nasa](https://weather.ndc.nasa.gov/spor
 
 
 @[cityoflosangeles I was asked to leave the library @rashardikelly ](https://worldview.earthdata.nasa.gov/?v=-160.5119269037591,18.118015924326524,-83.07630695622001,56.23086011725593&as=2026-12-17-T00%3A00%3A00Z&ae=2026-12-27-T00%3A00%3A00Z&l=Admin_Boundaries,DoS_International_Boundaries,Coastlines_15m,IMERG_Precipitation_Rate,VIIRS_SNPP_CorrectedReflectance_TrueColor&lg=true&tr=atmospheric_rivers&ab=on&t=2026-12-27-T10%3A00%3A00Z) 
-<img width="797" height="459" alt="nasa-worldview-2026 DEC 17-to-2026 DEC 27" src="https://github.com/user-attachments/assets/836427f5-27d4-458b-b78b-b6ded2c35709" />
+<img  alt="nasa-worldview-2026 DEC 17-to-2026 DEC 27" src="https://github.com/user-attachments/assets/836427f5-27d4-458b-b78b-b6ded2c35709" />
 
 ## @nasa @cityoflosangeles
 <img width="200" height="200" alt="image @cityoflosangeles @nasa-jpl @eosdis-nasa" align="right"  src="https://github.com/user-attachments/assets/0c15b901-dfcb-4f9e-ac31-2dfe4443d913" />
