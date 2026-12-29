@@ -119,8 +119,6 @@ jpl.nasa.gov	mail exchanger = 20 mxa-0020b901.gslb.pphosted.com.
 | lacounty.gov | "10800" | "globalsign-domain-verification=FEF1D48032252FDC6D2B99760DD47FF1" | 
 | lacounty.gov | "10800" | "v=spf1 include:spf1.lacounty.gov include:spf2.lacounty.gov include:spf3.lacounty.gov -all" | 
 
-<img   alt="image" src="https://github.com/user-attachments/assets/52f3bc88-6e4d-48e0-ae52-def131241504" />
-<img   alt="image" src="https://github.com/user-attachments/assets/266db502-9e28-4780-9c6a-908f458f236f" />
 
 
 [browser.dataspace.copernicus.eu/?zoom=16&lat=40.49765&lng=-111.89029&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX1%2BSzFXCCULFTCiZj6dLBSsiAmRJnMMrxI05W%2B9%2BaVeJ3GrPiXmGIvEdyOO41IDRokdB1g7is9O7Kko1wooSIozqtrLHfX5qGEFvbQrGcZgKKPM8bPX5GDPj&datasetId=S2_L2A_CDAS&fromTime=2026-07-25T00%3A00%3A00.000Z&toTime=2026-07-25T23%3A59%3A59.999Z&layerId=2_FALSE_COLOR&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE](https://browser.dataspace.copernicus.eu/?zoom=16&lat=40.49765&lng=-111.89029&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX1%2BSzFXCCULFTCiZj6dLBSsiAmRJnMMrxI05W%2B9%2BaVeJ3GrPiXmGIvEdyOO41IDRokdB1g7is9O7Kko1wooSIozqtrLHfX5qGEFvbQrGcZgKKPM8bPX5GDPj&datasetId=S2_L2A_CDAS&fromTime=2026-07-25T00%3A00%3A00.000Z&toTime=2026-07-25T23%3A59%3A59.999Z&layerId=2_FALSE_COLOR&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE)
@@ -1058,6 +1056,8 @@ AI can make mistakes, so double-check responses. Conversations aren't shared wit
 ### [Mars Reconnaissance Orbiter - hirise-pds.lpl.arizona.edu/PDS/CATALOG/`MISSION.CAT`](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT) :
  [Mission Objectives](https://mars.nasa.gov/internal_resources/819/) NASA's Mars Reconnaissance Orbiter searches for evidence that water persisted on the surface of Mars for a long period of time. [`ReadMore`](https://science.nasa.gov/mission/mars-reconnaissance-orbiter/)  
  
+<img   alt="image" src="https://github.com/user-attachments/assets/52f3bc88-6e4d-48e0-ae52-def131241504" />
+<img   alt="image" src="https://github.com/user-attachments/assets/266db502-9e28-4780-9c6a-908f458f236f" />
 
 
 Text can be **bold**, _italic_, ~~strikethrough~~ or `keyword`.
