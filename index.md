@@ -119,7 +119,23 @@ jpl.nasa.gov	mail exchanger = 20 mxa-0020b901.gslb.pphosted.com.
 | lacounty.gov | "10800" | "globalsign-domain-verification=FEF1D48032252FDC6D2B99760DD47FF1" | 
 | lacounty.gov | "10800" | "v=spf1 include:spf1.lacounty.gov include:spf2.lacounty.gov include:spf3.lacounty.gov -all" | 
 
+<img   alt="image" src="https://github.com/user-attachments/assets/52f3bc88-6e4d-48e0-ae52-def131241504" />
+<img   alt="image" src="https://github.com/user-attachments/assets/266db502-9e28-4780-9c6a-908f458f236f" />
 
+
+[browser.dataspace.copernicus.eu/?zoom=16&lat=40.49765&lng=-111.89029&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX1%2BSzFXCCULFTCiZj6dLBSsiAmRJnMMrxI05W%2B9%2BaVeJ3GrPiXmGIvEdyOO41IDRokdB1g7is9O7Kko1wooSIozqtrLHfX5qGEFvbQrGcZgKKPM8bPX5GDPj&datasetId=S2_L2A_CDAS&fromTime=2026-07-25T00%3A00%3A00.000Z&toTime=2026-07-25T23%3A59%3A59.999Z&layerId=2_FALSE_COLOR&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE](https://browser.dataspace.copernicus.eu/?zoom=16&lat=40.49765&lng=-111.89029&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX1%2BSzFXCCULFTCiZj6dLBSsiAmRJnMMrxI05W%2B9%2BaVeJ3GrPiXmGIvEdyOO41IDRokdB1g7is9O7Kko1wooSIozqtrLHfX5qGEFvbQrGcZgKKPM8bPX5GDPj&datasetId=S2_L2A_CDAS&fromTime=2026-07-25T00%3A00%3A00.000Z&toTime=2026-07-25T23%3A59%3A59.999Z&layerId=2_FALSE_COLOR&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE)
+
+<img   alt="image" src="https://github.com/user-attachments/assets/37319bae-e736-44ac-a26b-b57e996d0285" />
+
+
+<img alt="image" src="https://github.com/user-attachments/assets/f289e426-816e-4825-9ea4-98b37dca6e7c" />
+
+
+<img alt="image" src="https://github.com/user-attachments/assets/063f49d1-4d98-4015-8037-00b909405580" />
+<img  alt="image" src="https://github.com/user-attachments/assets/861970a0-9a1b-43b6-ba2a-3dac9c2a16ef" />
+
+
+@nasa-pds im scared of how humiliating my try at dating was so if Total Uptime black please support me with rejection [linkedin.com/company/totaluptime](https://www.linkedin.com/company/totaluptime) @blackgirlscode
 
 [`WATCH` -Representative Tran Urges LA County Leaders to Prioritize Public Safety in Contract Negotiations](https://youtu.be/1eZ4sCITvYo?t=146) - [Congressman Derek T. Tran](https://www.youtube.com/@RepDerekTranCA)
 [@cityoflosangeles @la-county-isd tran.house.gov/`2026/01/13`/icymi-representative-tran-urges-la-county-leaders-prioritize-public-safety](https://tran.house.gov/2026/01/13/icymi-representative-tran-urges-la-county-leaders-prioritize-public-safety/?_gl=1%2A1jsst36%2A_ga%2AMTM4ODUwNjk4My4xNzk4NTEyNzc5%2A_ga_3ZW74KK6BM%2AczE3OTg1MTI3NzkkbzEkZzEkdDE3OTg1MTI3NzkkajYwJGwwJGgw) [@cityoflosangeles @nasa-jpl _Hilda Solis_](https://search.house.gov/?search=Hilda+solis)
