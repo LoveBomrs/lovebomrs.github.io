@@ -2,7 +2,7 @@
 layout: default
 ---
 
-
+[`WATCH` -Representative Tran Urges LA County Leaders to Prioritize Public Safety in Contract Negotiations](https://youtu.be/1eZ4sCITvYo?t=146) - [Congressman Derek T. Tran](https://www.youtube.com/@RepDerekTranCA)
 [@cityoflosangeles @la-county-isd tran.house.gov/`2026/01/13`/icymi-representative-tran-urges-la-county-leaders-prioritize-public-safety](https://tran.house.gov/2026/01/13/icymi-representative-tran-urges-la-county-leaders-prioritize-public-safety/?_gl=1%2A1jsst36%2A_ga%2AMTM4ODUwNjk4My4xNzk4NTEyNzc5%2A_ga_3ZW74KK6BM%2AczE3OTg1MTI3NzkkbzEkZzEkdDE3OTg1MTI3NzkkajYwJGwwJGgw) [@cityoflosangeles @nasa-jpl _Hilda Solis_](https://search.house.gov/?search=Hilda+solis)
 ![https://tran.house.gov/wp-content/uploads/2026/11/2025_Tran_Logo_Update_Color.png](https://tran.house.gov/wp-content/uploads/2026/11/2025_Tran_Logo_Update_Color.png)
 
