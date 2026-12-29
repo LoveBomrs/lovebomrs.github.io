@@ -4,7 +4,8 @@ layout: default
 
 
 [@CityOfLosAngeles](https://gpm.nasa.gov/sites/default/files/document_files/IMERG_ATBD_V4.4.pdf) `GLOBAL PRECiPiTATiON` 
-_NearRealTime [@nasa-jpl @podaac @eosdis-nasa](https://weather.ndc.nasa.gov/sport/viewer/?dataset=imerglate&product=rrlate000&location=global) //// [@NOAAGOV _GOES HEALTH_ weather.ndc.nasa.gov/goeshealth/](https://weather.ndc.nasa.gov/goeshealth/)
+_NearRealTime [@nasa-jpl @podaac @eosdis-nasa](https://weather.ndc.nasa.gov/sport/viewer/?dataset=imerglate&product=rrlate000&location=global) //// [@NOAAGOV _GOES HEALTH_ weather.ndc.nasa.gov/goeshealth/](https://weather.ndc.nasa.gov/goeshealth/) // [@foxbroadcasting @nbcnews @nasa-jpl @cityoflosangeles https://www.ncei.noaa.gov/alerts](https://www.ncei.noaa.gov/alerts) @NOAAGOV I use 21/20 and goes 18/19 regularly for storms and Elnino coverage for [@cityoflosangeles @stateofcalifornia mayor ramans initiative](https://mayor.lacity.gov/sites/g/files/wph2581/files/2026-12/Executive%20Directive%20No.%201%20-%20El%20Ni%C3%B1o%20Storm%20Readiness%20and%20Departmental%20Response.pdf) @weather-gov 
+
 [<video controls poster="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005600/a005650/annotated_flat.jpg" src="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005600/a005650/annotated_flat_2048x1024.mp4" />](https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005600/a005650/annotated_flat_2048x1024.mp4)
 
 ![https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/wus/GEOCOLOR/GOES18-WUS-GEOCOLOR-1000x1000.gif](https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/wus/GEOCOLOR/GOES18-WUS-GEOCOLOR-1000x1000.gif)
