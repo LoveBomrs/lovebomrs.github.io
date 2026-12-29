@@ -4,6 +4,18 @@ layout: default
 
 
 
+[@CityOfLosAngeles](https://gpm.nasa.gov/sites/default/files/document_files/IMERG_ATBD_V4.4.pdf) `GLOBAL PRECiPiTATiON` 
+_NearRealTime [@nasa-jpl @podaac @eosdis-nasa](https://weather.ndc.nasa.gov/sport/viewer/?dataset=imerglate&product=rrlate000&location=global)
+[<video controls poster="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005600/a005650/annotated_flat.jpg" src="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005600/a005650/annotated_flat_2048x1024.mp4" />](https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005600/a005650/annotated_flat_2048x1024.mp4)
+
+![https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a004300/a004304/rainbarwhite2.png?w=600&h=123&fit=clip](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a004300/a004304/rainbarwhite2.png?w=600&h=123&fit=clip)
+
+```markdown
+[<video controls poster="https://media.defense.gov/2024/Jul/17/2003504898/2000/2000/0/240716-D-AF999-2001.PNG" src="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005600/a005650/annotated_flat_2048x1024.mp4" />](https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005600/a005650/annotated_flat_2048x1024.mp4)
+```
+<img   alt="GIOVANNI-outputWPjCgFDt" src="https://github.com/user-attachments/assets/7d6ea60b-0f24-4b3e-89b0-487aec194863" />
+
+
 @[cityoflosangeles I was asked to leave the library @rashardikelly ](https://worldview.earthdata.nasa.gov/?v=-160.5119269037591,18.118015924326524,-83.07630695622001,56.23086011725593&as=2026-12-17-T00%3A00%3A00Z&ae=2026-12-27-T00%3A00%3A00Z&l=Admin_Boundaries,DoS_International_Boundaries,Coastlines_15m,IMERG_Precipitation_Rate,VIIRS_SNPP_CorrectedReflectance_TrueColor&lg=true&tr=atmospheric_rivers&ab=on&t=2026-12-27-T10%3A00%3A00Z) 
 <img width="797" height="459" alt="nasa-worldview-2026 DEC 17-to-2026 DEC 27" src="https://github.com/user-attachments/assets/836427f5-27d4-458b-b78b-b6ded2c35709" />
 
