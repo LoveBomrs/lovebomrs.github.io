@@ -9,6 +9,7 @@ layout: default
 <img   alt="image" src="https://github.com/user-attachments/assets/7d97583b-1e8c-4b54-abf5-3f89b6d4318c" />
 # MX Records @nasa-jpl @usnavy 
 @nasa-jpl this is from when I first started tracking `TAKEN FROM` [@nasa @eosdis-nasa @cityoflosangeles https://raw.githubusercontent.com/Virtiserv000/rashardmro/refs/heads/master/_posts/2026-10-07-BuildingBlocks.md](https://raw.githubusercontent.com/Virtiserv000/rashardmro/refs/heads/master/_posts/2026-10-07-BuildingBlocks.md)
+
 | Domain Name | MX | TTL | 
 |-------------|----|-----|
 | jpl.nasa.gov | mxb-0020b901.gslb.pphosted.com. | 15745 | 
