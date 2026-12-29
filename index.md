@@ -3,6 +3,62 @@ layout: default
 ---
 
 
+
+[@nasa-jpl @deptofwar](https://www.jpl.nasa.gov/news/nasa-virtual-tour-highlights-women-in-stem/) why is [@whitehouse](https://www.whitehouse.gov/contact/) pointing to [@cloudflare](https://www.cloudflare.com/) for anything ? . . . [@doug-newman-nasa you out there ... @cityoflosangeles](https://share.google/aimode/l19calBRtmupZtol6)
+
+![https://d2pn8kiwq2w21t.cloudfront.net/images/imageswomen20170308Diaz-16.width-640.jpg](https://d2pn8kiwq2w21t.cloudfront.net/images/imageswomen20170308Diaz-16.width-640.jpg)
+<img alt="image" src="https://github.com/user-attachments/assets/e08ce1ee-410c-4b92-b5ba-1465426ae830" />
+# A Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| whitehouse.gov | 300 | 192.0.66.51 | 
+
+# AAAA Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| whitehouse.gov | 300 | 2a04:fa87:fffd::c000:4233 | 
+
+# NS Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| whitehouse.gov | 21600 | wally.ns.cloudflare.com. | 
+| whitehouse.gov | 21600 | ernest.ns.cloudflare.com. | 
+
+# SOA Records 
+
+| Name | TTL | Mname | Rname | Serial | Refresh | Retry | Expire | 
+|------|-----|-------|-------|--------|---------|-------|--------|
+| whitehouse.gov | 1800 | ernest.ns.cloudflare.com. | dns.cloudflare.com. | 2424056256 | 10000 | 2400 | 604800 | 
+
+# TXT Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| whitehouse.gov | "3600" | "_ag15rep8dkdk6c65mcqgkcmtszqxbqt" | 
+| whitehouse.gov | "3600" | "_annzjem33a9incgz74j6bqwu65dmzac" | 
+| whitehouse.gov | "3600" | "MS=ms61205702" | 
+| whitehouse.gov | "3600" | "google-site-verification=TfE8QdIcAwpNcoG9l9AxMIzz69S5PPd8peS-Pj1qtXk" | 
+| whitehouse.gov | "3600" | "v=spf1 include:spf.mail.dmz.pitc.gov include:spf.protection.outlook.com include:spf.mandrillapp.com ip4:214.3.115.10/32 ip4:214.3.115.12/32 ip4:214.3.115.14/32 ip4:214.3.115.225/32 ip4:214.3.140.16/32 ip4:214.3.140.22/32 ip4:214.3.140.255/32 ~all" | 
+
+# DS Records 
+
+| Name | TTL | Key Tag | Algorithm | Digest Type | Digest | 
+|------|-----|---------|-----------|-------------|--------|
+| whitehouse.gov | 3600 | 2371 | 13 | 2 | BE4C7B11AD123596BA672B13FFDA04CA73C9FE0652E66542AEFADAF206B381AE | 
+
+# DNSKEY Records 
+
+| Name | TTL | Algorithm ID | Protocol | Type | Key ID | Key | 
+|------|-----|--------------|----------|------|--------|-----|
+| whitehouse.gov | 930 | 13 | 3 | ZSK | 34505 | "oJMRESz5E4gYzS/q6XDrvU1qMPYIjCWzJaOau8XNEZeqCYKD5ar0IRd8KqXXFJkqmVfRvMGPmM1x8fGAa2XhSA==" | 
+| whitehouse.gov | 930 | 13 | 3 | KSK | 2371 | "mdsswUyr3DPW132mOi8V9xESWE8jTo0dxCjjnopKl+GqJxpVXckHAeF+KkxLbxILfDLUT0rAK9iUzy1L53eKGQ==" | 
+
+
+<img  alt="image" src="https://github.com/user-attachments/assets/cc627d2c-f981-49e5-aedf-8291341e192b" />
+
 @nasa-jpl hi I don't know what's up with this account @deptofwar @femagov @fema I don't know how many ppl are calling themselves `Rashard Kelly`! @blackgirlscode 
 >This account was recently deleted and may be recoverable. Click Next to attempt to restore this account. _Rashardkelly@gmail.com_ @foratlanta [Todd Goldsmith @fiserv / @linkedin](https://www.linkedin.com/in/todd-goldsmith-151b185) I lost access to my beta account but I'm still [using the service](https://www.youtube.com/watch?v=wTP2RUD_cL0&themeRefresh=1), thanks ... @blackgirlscode that's my history with [The Migos](https://www.youtube.com/watch?v=S-sJp1FfG7Q) . . . [QT Northside _`da nawf`_](https://locations.quiktrip.com/ga/norcross)
 >//// [@foratlanta @ajcnews @newshour @hulu @disney `im healing`](https://youtu.be/SVOuYquXuuc?si=ieNEnXsU_uFgfmcR)
