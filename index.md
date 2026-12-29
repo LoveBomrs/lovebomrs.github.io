@@ -3,16 +3,31 @@ layout: default
 ---
 
 
-
 [@CityOfLosAngeles](https://gpm.nasa.gov/sites/default/files/document_files/IMERG_ATBD_V4.4.pdf) `GLOBAL PRECiPiTATiON` 
-_NearRealTime [@nasa-jpl @podaac @eosdis-nasa](https://weather.ndc.nasa.gov/sport/viewer/?dataset=imerglate&product=rrlate000&location=global)
+_NearRealTime [@nasa-jpl @podaac @eosdis-nasa](https://weather.ndc.nasa.gov/sport/viewer/?dataset=imerglate&product=rrlate000&location=global) //// [@NOAAGOV _GOES HEALTH_ weather.ndc.nasa.gov/goeshealth/](https://weather.ndc.nasa.gov/goeshealth/)
 [<video controls poster="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005600/a005650/annotated_flat.jpg" src="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005600/a005650/annotated_flat_2048x1024.mp4" />](https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005600/a005650/annotated_flat_2048x1024.mp4)
 
+![https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/wus/GEOCOLOR/GOES18-WUS-GEOCOLOR-1000x1000.gif](https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/wus/GEOCOLOR/GOES18-WUS-GEOCOLOR-1000x1000.gif)
+
+![https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/wus/Sandwich/GOES18-WUS-Sandwich-1000x1000.gif](https://cdn.star.nesdis.noaa.gov/GOES18/ABI/SECTOR/wus/Sandwich/GOES18-WUS-Sandwich-1000x1000.gif)
+
 ![https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a004300/a004304/rainbarwhite2.png?w=600&h=123&fit=clip](https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a004300/a004304/rainbarwhite2.png?w=600&h=123&fit=clip)
+
+![https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/Sandwich/GOES18-CONUS-Sandwich-625x375.gif](https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/Sandwich/GOES18-CONUS-Sandwich-625x375.gif)
+
+![https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/DMW/latest.jpg](https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/DMW/latest.jpg)
 
 ```markdown
 [<video controls poster="https://media.defense.gov/2024/Jul/17/2003504898/2000/2000/0/240716-D-AF999-2001.PNG" src="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005600/a005650/annotated_flat_2048x1024.mp4" />](https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005600/a005650/annotated_flat_2048x1024.mp4)
 ```
+
+![https://weather.ndc.nasa.gov/goes/abi/thumb/GOES18_abi_fullDisk_20261229_003021_band13.jpg](https://weather.ndc.nasa.gov/goes/abi/thumb/GOES18_abi_fullDisk_20261229_003021_band13.jpg)
+
+
+## 12/23
+[@cityoflosangeles @isro @hulu @cbs-news-data epic.gsfc.nasa.gov/](https://epic.gsfc.nasa.gov/)
+![https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223215815.jpg](https://epic.gsfc.nasa.gov/archive/natural/2026/12/23/jpg/epic_1b_20261223215815.jpg) 
+
 <img   alt="GIOVANNI-outputWPjCgFDt" src="https://github.com/user-attachments/assets/7d6ea60b-0f24-4b3e-89b0-487aec194863" />
 
 
