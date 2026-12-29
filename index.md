@@ -12,6 +12,9 @@ layout: default
 | lacounty.gov | 10800 | 208.86.201.9 | mxa-002da105.gslb.pphosted.com. | 10 | 
 | lacounty.gov | 10800 | 208.84.65.9 | mxb-002da105.gslb.pphosted.com. | 10 | 
 
+[@CityOfLosanGeles @nasa-pds nslookup.io/domains/mxa-002da105.gslb.pphosted.com/dns-records/](https://www.nslookup.io/domains/mxa-002da105.gslb.pphosted.com/dns-records/)
+<img  alt="image" src="https://github.com/user-attachments/assets/13589b4b-d36f-476c-a876-d0be5c5bb21e" />
+
 <img  alt="image [ | lacounty.gov | 10800 | 208.86.201.9 | mxa-002da105.gslb.pphosted.com. | 10 |  @CityOflosangeles @Nasa-JPL @la-county-isd @cloudflare and @google](https://archive.org/details/20240727_20240727_0523/) have seemingly the same results, however [@LACMTA _Holly J. Mitchell_](https://women.ca.gov/los-angeles-county-supervisor-holly-j-mitchell/), It looks like your mail is still in draper according to cold DNS searches from [lapl](https://archive.org/details/20240727_20240727_0523/).. Im wrong its [SunnyVale](https://share.google/aimode/YSfz4ehI57W1mydCA) those ppl move things quick @nasa-jpl I will see if they moved us back across state lines, @deptofwar that's some progress at least | lacounty.gov | 10800 | 208.84.65.9 | mxb-002da105.gslb.pphosted.com. | 10 | " src="https://github.com/user-attachments/assets/6baebd74-45f7-4d8f-9b79-2032cc541147" />
 
 # NS Records 
