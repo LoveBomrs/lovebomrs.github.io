@@ -2,6 +2,12 @@
 layout: default
 ---
 
+
+
+## @nasa-jpl DNS
+@Nasa according to [https://www.geolocation.com/#ipresult](https://www.geolocation.com/#ipresult) @Doug-newman-nasa our mail was moved back across state lines as well  @nasajpl so we are in better shape... seemingly! [mxa-0020b901.gslb.pphosted.com](mxa-0020b901.gslb.pphosted.com) is in Sunnyvale @nasa-giss so we are a little closer to [@podaac Pasadena @nbcnews](https://www.earthdata.nasa.gov/centers/po-daac)! 
+<img   alt="image" src="https://github.com/user-attachments/assets/7d97583b-1e8c-4b54-abf5-3f89b6d4318c" />
+
 ## [lacounty.gov](lacounty.gov)
 [@CityOflosangeles @Nasa-JPL @la-county-isd @cloudflare and @google](https://archive.org/details/20240727_20240727_0523/) have seemingly the same results, however [@LACMTA _Holly J. Mitchell_](https://women.ca.gov/los-angeles-county-supervisor-holly-j-mitchell/), It looks like your mail is still in draper according to cold DNS searches from [lapl](https://archive.org/details/20240727_20240727_0523/).. Im wrong its [SunnyVale](https://share.google/aimode/YSfz4ehI57W1mydCA) those ppl move things quick @nasa-jpl I will see if they moved us back across state lines, @deptofwar that's some progress at least [@cityoflosangeles @nasa congress.gov/member/karen-bass/B001270](https://www.congress.gov/member/karen-bass/B001270)
 <img alt="image @cityoflosangeles @nasa-jpl @eosdis-nasa @whitehouse Karen Bass" align="left" src="https://www.congress.gov/img/member/a81ac0524ad55cfb9ec88a4c71f0383e_200.jpg" />
