@@ -107,8 +107,8 @@ h2 {
 p {
 
   font-family: "Red Hat Mono", "VT323", monospace;
-  /* font: normal 10px/18px "Red Hat Mono","Lucida Grande", "Lucida Sans Unicode", verdana, lucida, sans-serif; */
-  text-align: center;
+  /* font: normal 10px/18px "Red Hat Mono","Lucida Grande", "Lucida Sans Unicode", @cityoflosangeles @nasa-jpl verdana, lucida, sans-serif; */
+  text-align: start;
   color:white;
     background: transparent
     url(https://raw.githubusercontent.com/ThakaRashard/bubblegumpop/gh-pages/img/halfscreen-black.gif)
@@ -116,7 +116,7 @@ p {
 }
 
 p::first-letter {
-  font-size: 1rem;
+  font-size: 1.5rem;
   font-weight: bold;
   color: dodgerblue;
 }
@@ -271,7 +271,7 @@ section img {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-weight: normal;
+  font-weight: bold;
   color: $header;
   letter-spacing: -0.03em;
   text-shadow: 0 1px 1px rgba(0, 0, 0, 0.1),
@@ -282,7 +282,7 @@ h1, h2, h3, h4, h5, h6 {
 #main_content h1 {
   width: max-content;
      display:block;
-  font: bolder 4rem/4.5rem  "Martian Mono", "VT323", Cluster, monospace, Arial, "Lucida Sans Unicode", verdana,
+  font: bolder 3rem/3.5rem  "Martian Mono", "VT323", Cluster, monospace, Arial, "Lucida Sans Unicode", verdana,
     lucida, sans-serif;
   font-kerning: auto;
   letter-spacing: 1pt;
@@ -301,7 +301,7 @@ h1, h2, h3, h4, h5, h6 {
 #main_content h3 {
   display:block;
    width: max-content;
-  font: bolder 14px/18px "VT323", Cluster, monospace, "Martian Mono", Arial, "Lucida Sans Unicode", verdana,
+  font: bolder 14px/18px Cluster, "VT323", monospace, "Martian Mono", Arial, "Lucida Sans Unicode", verdana,
     lucida, sans-serif;
 }
 
