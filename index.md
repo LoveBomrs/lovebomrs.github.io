@@ -2,12 +2,27 @@
 layout: default
 ---
 
+<img   alt="GIOVANNI-outputxtyN_YmX @cityoflosangeles" src="https://github.com/user-attachments/assets/382d65df-a47b-4590-970e-7568c48258b1" />
 
+[🎧What The Muslims Want/What The Muslims Believe : Hon. Elijah Muhammad @cia @deptofwar🎧](https://youtu.be/53Hx1-tC-L4?t=28)
+@deptofwar :::: dear [Secretary Pete](https://www.war.gov/About/Biographies/Biography/article/4040890/hon-pete-hegseth/), remember that the nation of Islam is largely offline! https://quran.com/ @nasa-jpl the women and the cow are legal books, mystics corrupted them, read it like @natgeosociety ... the article 
+The War: America Cannot Win the Victory
+By The Most Honorable Elijah Muhammad - December 28, 2026 was penned in 1973, at that time a lot of broadcasting was corrupt after mariner and ppl were isolated in a lot of ways, the hope that article offered is still brought up because although many problems have evolved, the ppl don't have healthy access to fresh information and they are often mislead by predators @deptofwar ~ handle with care @fbicyber @dhs-gov @la-county-isd @foratlanta @isro
+The Fall of America [https://new.finalcall.com/2026/12/28/the-war-america-cannot-win-the-victory/](https://new.finalcall.com/2026/12/28/the-war-america-cannot-win-the-victory/)
+It is impossible for America to be the victor in this universal war because of divine intervention against her. Although she has enough deadly material manufactured to try to win, can she win against Allah (God)?
+<img alt="finalfinaLCall-02 @cityoflosangeles" src="https://github.com/user-attachments/assets/418276e5-3991-4447-9d8c-d088933a8f6d" />
+
+[github.com/Virtiserv000/virtiserv000.github.io/blob/master/assets/pdf/finalfinaLCall.pdf @cityoflosangeles](https://github.com/Virtiserv000/virtiserv000.github.io/blob/master/assets/pdf/finalfinaLCall.pdf)
+<img  alt="image" src="https://github.com/user-attachments/assets/96a8045a-e955-45fc-a481-feebf14ddfad" />
 
 [@nasa-jpl @deptofwar](https://www.jpl.nasa.gov/news/nasa-virtual-tour-highlights-women-in-stem/) why is [@whitehouse](https://www.whitehouse.gov/contact/) pointing to [@cloudflare](https://www.cloudflare.com/) for anything ? . . . [@doug-newman-nasa you out there ... @cityoflosangeles](https://share.google/aimode/l19calBRtmupZtol6)
 
 ![https://d2pn8kiwq2w21t.cloudfront.net/images/imageswomen20170308Diaz-16.width-640.jpg](https://d2pn8kiwq2w21t.cloudfront.net/images/imageswomen20170308Diaz-16.width-640.jpg)
 <img alt="image" src="https://github.com/user-attachments/assets/e08ce1ee-410c-4b92-b5ba-1465426ae830" />
+
+
+<img  alt="GIOVANNI-outputxGBBrkQQ" src="https://github.com/user-attachments/assets/be15c98e-224f-4ae2-82e4-1a9efd482f8a" />
+
 # A Records 
 
 | Name | TTL | Data | 
