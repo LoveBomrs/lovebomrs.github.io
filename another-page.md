@@ -4,10 +4,135 @@ layout: default
 
 
 
+## [@CityOfSantaMonica Dan HAll & Council](https://www.smgov.net/departments/council/content.aspx?id=13705) 
 
+I have been trying to finish up some personal business with family services and got handcuffed into this issue, alot of municipal infrastructure is being handled by [Proof point.Com](https://www.proofpoint.com/us/blog/email-and-cloud-threats/elon-musk-wants-send-you-to-mars-recent-odd-lures) aND since the mailers are not in Los Angeles there have been censorship issues, I think coming from black mormans in Utah, but the instances possibly the computers are back across state lines and you guys need to know because Atlanta is there with @nasa and several other places key to @CityOfLosAngeles thriving and growing which is still you bc its [La County @la-county-isd](https://bos.lacounty.gov/) make it all do what it do! 
+
+
+## What is a DNS MX record?
+A DNS 'mail exchange' (MX) record directs email to a mail server. The MX record indicates how email messages should be routed in accordance with the Simple Mail Transfer Protocol (SMTP, the standard protocol for all email). - [@cloudflare](https://www.cloudflare.com/learning/dns/dns-records/dns-mx-record/)
+[@cityoflosangeles electdanhall.com/ @nasa-jpl](https://electdanhall.com/) /// [github.com/CityofSantaMonica](https://github.com/CityofSantaMonica) [ONLiNE DNS LOOKUP https://dnschecker.org/all-dns-records-of-domain.php?query=santamonica.gov&rtype=ALL&dns=google @cityofsantamonica @stateofcalifornia @cisagov](https://dnschecker.org/all-dns-records-of-domain.php?query=santamonica.gov&rtype=ALL&dns=google) + [@nasa https://iplocation.io/ip/smgov.net](https://iplocation.io/ip/smgov.net) 
+
+# MX Records 
+
+| Name | TTL | Data | Address | Preferences | 
+|------|-----|------|---------|-------------|
+| santamonica.gov | 167 | 148.163.137.194 | mxa-00399d01.gslb.pphosted.com. | 10 | 
+| santamonica.gov | 167 | 148.163.137.194 | mxb-00399d01.gslb.pphosted.com. | 10 | 
+<img   alt="image" src="https://github.com/user-attachments/assets/fe427224-f1a6-4d1f-aef7-32b7976102ee" />
+
+
+# A Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| santamonica.gov | 120 | 45.223.97.122 | 
+| santamonica.gov | 120 | 45.223.122.122 | 
+
+# MX Records 
+
+| Name | TTL | Data | Address | Preferences | 
+|------|-----|------|---------|-------------|
+| santamonica.gov | 167 | 148.163.137.194 | mxa-00399d01.gslb.pphosted.com. | 10 | 
+| santamonica.gov | 167 | 148.163.137.194 | mxb-00399d01.gslb.pphosted.com. | 10 | 
+
+# NS Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| santamonica.gov | 21600 | ns-156.awsdns-19.com. | 
+| santamonica.gov | 21600 | ns-1577.awsdns-05.co.uk. | 
+| santamonica.gov | 21600 | ns-587.awsdns-09.net. | 
+| santamonica.gov | 21600 | ns-1421.awsdns-49.org. | 
+
+# SOA Records 
+
+| Name | TTL | Mname | Rname | Serial | Refresh | Retry | Expire | 
+|------|-----|-------|-------|--------|---------|-------|--------|
+| santamonica.gov | 900 | ns-1577.awsdns-05.co.uk. | awsdns-hostmaster.amazon.com. | 1 | 7200 | 900 | 1209600 | 
+
+# TXT Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| santamonica.gov | "60" | "twilio-domain-verification=e4f1a70769040a6e4f31690fb1657c86" | 
+| santamonica.gov | "60" | "google-site-verification=0D0WEl7MPKTX3GJP19H9KWhziDoMO05CQ5KeBtQ6OW4" | 
+| santamonica.gov | "60" | "v=spf1 include:spf.protection.outlook.com include:service-now-spf.smgov.net include:mail-spf.smgov.net -all" | 
+| santamonica.gov | "60" | "docusign=583ee89e-1dd3-4199-9163-91d5fab3ef7a" | 
+| santamonica.gov | "60" | "canva-site-verification=yoRAI86-dzAmymOjRT54jQ" | 
+| santamonica.gov | "60" | "govinity-domain-verification-b4n8tn=IoEUHT2tlJh0MlOqgjIG0xWZm" | 
+| santamonica.gov | "60" | "MS=ms74119532" | 
+| santamonica.gov | "60" | "cisco-ci-domain-verification=bb5c65973b78564e762f5d9c71e4598ffaf19adad9f64f1853449ccae3a39de" | 
+| santamonica.gov | "60" | "XW7ZR3SWDIt5fvFiRhNV+ThbZ3fKJNeGSyrgtRieHv+o8Kxe7m1Oc3GK1rMKQ2FnhAYgMWZZCP2deyrWS3P/aQ==" | 
+| santamonica.gov | "60" | "ZOOM_verify_IpxbWqeVKmGUHugMzH62DN" | 
+| santamonica.gov | "60" | "docusign=595198ca-8371-42e3-a483-c8282abc9eca" | 
+| santamonica.gov | "60" | "google-site-verification=Fqsn8q_p_0pjHK7ASajbu0RNcNvOjmU6ezVlmpAueoA" | 
+| santamonica.gov | "60" | "0AF651FFA67F6BB628BE197223F1F4D729F7DC516AA5EDB6374CF30EA15FD59C" | 
+| santamonica.gov | "60" | "google-site-verification=1J59QNzLQArGP-8xCIzqJS6oRbbLenfNih6d6frVOiA" | 
+| santamonica.gov | "60" | "knowbe4-site-verification=a25403a74d6cbeb5f1ea41a47245fff5" | 
+
+
+
+![https://electdanhall.com/wp-content/uploads/2024/03/Main-Logo-on-Transparent.png](https://electdanhall.com/wp-content/uploads/2024/03/Main-Logo-on-Transparent.png)
+
+
+
+[smgov.net](https://www.smgov.net/departments/council/) @Cityoflosangeles @cityofsantamonica 
+
+# A Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| smgov.net | 120 | 45.223.97.122 | 
+| smgov.net | 120 | 45.223.122.122 | 
+
+# MX Records 
+
+| Name | TTL | Data | Address | Preferences | 
+|------|-----|------|---------|-------------|
+| smgov.net | 300 | 148.163.137.194 | mxb-00399d01.gslb.pphosted.com. | 10 | 
+| smgov.net | 300 | 148.163.137.194 | mxa-00399d01.gslb.pphosted.com. | 10 | 
+
+# NS Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| smgov.net | 3600 | ns-172.awsdns-21.com. | 
+| smgov.net | 3600 | ns-952.awsdns-55.net. | 
+| smgov.net | 3600 | ns-1568.awsdns-04.co.uk. | 
+| smgov.net | 3600 | ns-1377.awsdns-44.org. | 
+
+# SOA Records 
+
+| Name | TTL | Mname | Rname | Serial | Refresh | Retry | Expire | 
+|------|-----|-------|-------|--------|---------|-------|--------|
+| smgov.net | 900 | ns-172.awsdns-21.com. | awsdns-hostmaster.amazon.com. | 1 | 7200 | 900 | 1209600 | 
+
+# TXT Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| smgov.net | "120" | "docusign=76e7b414-4a3a-42fc-b9c7-fcd290f2d33d" | 
+| smgov.net | "120" | "google-site-verification=hH4HB7YTKxAIM6f9szDFgBR56uSF7LKO5aHPZm6cr9g" | 
+| smgov.net | "120" | "google-site-verification=6HH_L0s0_qi-dQO2gu_TIRuJoxkXLqi3LpCcF_nvF8U" | 
+| smgov.net | "120" | "ezMyNpt/8PLhBUX2WTNrcSSPFEpvIxzNZxH+mJdDkAs4F57HFtwDCn57z9QI57x1FJkwAW8BAgrX7StkJeOu6Q==" | 
+| smgov.net | "120" | "Docusign-Org-Admin-Request-4fa384eb-ddb7-4f6d-bea9-30b362cf946d" | 
+| smgov.net | "120" | "MS=ms96674053" | 
+| smgov.net | "120" | "2kldpq101g86dpqfgtmvkvyv0w8zk1zm" | 
+| smgov.net | "120" | "adobe-sign-verification=aa985e54d0dd937a635caf581989e42b" | 
+| smgov.net | "120" | "docusign=8c8255fe-01ad-4011-ba77-4f22726a2c06" | 
+| smgov.net | "120" | "globalsign-domain-verification=E9A75F67BC5FFCDF2508A8AB7E0AD741" | 
+| smgov.net | "120" | "v=spf1 include:spf.protection.outlook.com include:service-now-spf.smgov.net include:mail-spf.smgov.net ip4:148.163.137.194 ip4:148.163.133.194 -all" | 
+| smgov.net | "120" | "36d2f67e-5f9f-4f79-b9bb-74d0ca25179f" | 
+| smgov.net | "120" | "adobe-idp-site-verification=a390779a50da963ae74ab1743563fc8dd89acb5336aec4fd44243d631835d9b4" | 
+
+![https://www.smgov.net/uploadedImages/Departments/Council/2026%20Santa%20Monica%20City%20Council.jpg](https://www.smgov.net/uploadedImages/Departments/Council/2026%20Santa%20Monica%20City%20Council.jpg)
+![https://www.smgov.net/App_Themes/sm_Council/Images/RotatingHeader/City_hall.jpg](https://www.smgov.net/App_Themes/sm_Council/Images/RotatingHeader/City_hall.jpg)
+
+<img alt="image @cityoflosangeles @nasa-jpl @eosdis-nasa @whitehouse Karen Bass" align="left" src="https://www.congress.gov/img/member/a81ac0524ad55cfb9ec88a4c71f0383e_200.jpg" />
 ## [lacounty.gov](lacounty.gov)
 [@CityOflosangeles @Nasa-JPL @la-county-isd @cloudflare and @google](https://archive.org/details/20240727_20240727_0523/) have seemingly the same results, however [@LACMTA _Holly J. Mitchell_](https://women.ca.gov/los-angeles-county-supervisor-holly-j-mitchell/), It looks like your mail is still in draper according to cold DNS searches from [lapl](https://archive.org/details/20240727_20240727_0523/).. Im wrong its [SunnyVale](https://share.google/aimode/YSfz4ehI57W1mydCA) those ppl move things quick @nasa-jpl I will see if they moved us back across state lines, @deptofwar that's some progress at least [@cityoflosangeles @nasa congress.gov/member/karen-bass/B001270](https://www.congress.gov/member/karen-bass/B001270)
-<img alt="image @cityoflosangeles @nasa-jpl @eosdis-nasa @whitehouse Karen Bass" align="left" src="https://www.congress.gov/img/member/a81ac0524ad55cfb9ec88a4c71f0383e_200.jpg" />
+
 # MX Records 
 
 | Name | TTL | Data | Address | Preferences | 
