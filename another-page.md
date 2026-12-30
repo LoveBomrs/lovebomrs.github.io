@@ -6,12 +6,10 @@ layout: default
 
 ## [@CityOfSantaMonica Dan HAll & Council](https://www.smgov.net/departments/council/content.aspx?id=13705) 
 
+<img alt="image @cityoflosangeles @nasa-jpl @eosdis-nasa @whitehouse Karen Bass" align="left" src="https://cityofsantamonica.getbynder.com/m/6ea0bbad77c648a7/Inset_Image-2024-Council-Candidate-Dan-Hall-Headshot-Outdoors.jpg" />
+
 I have been trying to finish up some personal business with family services and got handcuffed into this issue, alot of municipal infrastructure is being handled by [Proof point.Com](https://www.proofpoint.com/us/blog/email-and-cloud-threats/elon-musk-wants-send-you-to-mars-recent-odd-lures) aND since the mailers are not in Los Angeles there have been censorship issues, I think coming from black mormans in Utah, but the instances possibly the computers are back across state lines and you guys need to know because Atlanta is there with @nasa and several other places key to @CityOfLosAngeles thriving and growing which is still you bc its [La County @la-county-isd](https://bos.lacounty.gov/) make it all do what it do! 
 
-
-## What is a DNS MX record?
-A DNS 'mail exchange' (MX) record directs email to a mail server. The MX record indicates how email messages should be routed in accordance with the Simple Mail Transfer Protocol (SMTP, the standard protocol for all email). - [@cloudflare](https://www.cloudflare.com/learning/dns/dns-records/dns-mx-record/)
-[@cityoflosangeles electdanhall.com/ @nasa-jpl](https://electdanhall.com/) /// [github.com/CityofSantaMonica](https://github.com/CityofSantaMonica) [ONLiNE DNS LOOKUP https://dnschecker.org/all-dns-records-of-domain.php?query=santamonica.gov&rtype=ALL&dns=google @cityofsantamonica @stateofcalifornia @cisagov](https://dnschecker.org/all-dns-records-of-domain.php?query=santamonica.gov&rtype=ALL&dns=google) + [@nasa https://iplocation.io/ip/smgov.net](https://iplocation.io/ip/smgov.net) 
 
 # MX Records 
 
@@ -19,6 +17,26 @@ A DNS 'mail exchange' (MX) record directs email to a mail server. The MX record 
 |------|-----|------|---------|-------------|
 | santamonica.gov | 167 | 148.163.137.194 | mxa-00399d01.gslb.pphosted.com. | 10 | 
 | santamonica.gov | 167 | 148.163.137.194 | mxb-00399d01.gslb.pphosted.com. | 10 | 
+| lacounty.gov | 10800 | 208.86.201.9 | mxa-002da105.gslb.pphosted.com. | 10 | 
+| lacounty.gov | 10800 | 208.84.65.9 | mxb-002da105.gslb.pphosted.com. | 10 | 
+| jpl.nasa.gov | mxb-0020b901.gslb.pphosted.com. | 15745 | 
+| jpl.nasa.gov | mxa-0020b901.gslb.pphosted.com. | 15745 | 
+| spacex.com | mxb-003ea501.gslb.gpphosted.com. | 15745 | 
+| spacex.com | mxa-003ea501.gslb.gpphosted.com. | 15745 | 
+| longbeach.gov | mxb-00539a01.gslb.pphosted.com. | 15745 | 
+| longbeach.gov | mxa-00539a01.gslb.pphosted.com. | 15745 |
+| atlantaga.gov | mxb-003fa601.gslb.pphosted.com. | 15745 |
+| atlantaga.gov | mxa-003fa601.gslb.pphosted.com. | 15745 |
+| fultoncountyga.gov | mxa-0032a901.gslb.pphosted.com. | 15745 |
+| fultoncountyga.gov | mxb-0032a901.gslb.pphosted.com. | 15745 |
+| bet.com | mxa-00262c01.gslb.pphosted.com. | 15745 |
+| bet.com | mxb-00262c01.gslb.pphosted.com. | 15745 |
+
+## What is a DNS MX record?
+A DNS 'mail exchange' (MX) record directs email to a mail server. The MX record indicates how email messages should be routed in accordance with the Simple Mail Transfer Protocol (SMTP, the standard protocol for all email). - [@cloudflare](https://www.cloudflare.com/learning/dns/dns-records/dns-mx-record/)
+[@cityoflosangeles electdanhall.com/ @nasa-jpl](https://electdanhall.com/) /// [github.com/CityofSantaMonica](https://github.com/CityofSantaMonica) [ONLiNE DNS LOOKUP https://dnschecker.org/all-dns-records-of-domain.php?query=santamonica.gov&rtype=ALL&dns=google @cityofsantamonica @stateofcalifornia @cisagov](https://dnschecker.org/all-dns-records-of-domain.php?query=santamonica.gov&rtype=ALL&dns=google) + [@nasa https://iplocation.io/ip/smgov.net](https://iplocation.io/ip/smgov.net) 
+
+
 <img   alt="image" src="https://github.com/user-attachments/assets/fe427224-f1a6-4d1f-aef7-32b7976102ee" />
 
 
@@ -130,6 +148,7 @@ A DNS 'mail exchange' (MX) record directs email to a mail server. The MX record 
 ![https://www.smgov.net/App_Themes/sm_Council/Images/RotatingHeader/City_hall.jpg](https://www.smgov.net/App_Themes/sm_Council/Images/RotatingHeader/City_hall.jpg)
 
 <img alt="image @cityoflosangeles @nasa-jpl @eosdis-nasa @whitehouse Karen Bass" align="left" src="https://www.congress.gov/img/member/a81ac0524ad55cfb9ec88a4c71f0383e_200.jpg" />
+
 ## [lacounty.gov](lacounty.gov)
 [@CityOflosangeles @Nasa-JPL @la-county-isd @cloudflare and @google](https://archive.org/details/20240727_20240727_0523/) have seemingly the same results, however [@LACMTA _Holly J. Mitchell_](https://women.ca.gov/los-angeles-county-supervisor-holly-j-mitchell/), It looks like your mail is still in draper according to cold DNS searches from [lapl](https://archive.org/details/20240727_20240727_0523/).. Im wrong its [SunnyVale](https://share.google/aimode/YSfz4ehI57W1mydCA) those ppl move things quick @nasa-jpl I will see if they moved us back across state lines, @deptofwar that's some progress at least [@cityoflosangeles @nasa congress.gov/member/karen-bass/B001270](https://www.congress.gov/member/karen-bass/B001270)
 
@@ -141,6 +160,7 @@ A DNS 'mail exchange' (MX) record directs email to a mail server. The MX record 
 | lacounty.gov | 10800 | 208.84.65.9 | mxb-002da105.gslb.pphosted.com. | 10 | 
 
 [@CityOfLosanGeles @nasa-pds nslookup.io/domains/mxa-002da105.gslb.pphosted.com/dns-records/](https://www.nslookup.io/domains/mxa-002da105.gslb.pphosted.com/dns-records/)
+
 <img  alt="image" src="https://github.com/user-attachments/assets/13589b4b-d36f-476c-a876-d0be5c5bb21e" />
 
 <img  alt="image [ | lacounty.gov | 10800 | 208.86.201.9 | mxa-002da105.gslb.pphosted.com. | 10 |  @CityOflosangeles @Nasa-JPL @la-county-isd @cloudflare and @google](https://archive.org/details/20240727_20240727_0523/) have seemingly the same results, however [@LACMTA _Holly J. Mitchell_](https://women.ca.gov/los-angeles-county-supervisor-holly-j-mitchell/), It looks like your mail is still in draper according to cold DNS searches from [lapl](https://archive.org/details/20240727_20240727_0523/).. Im wrong its [SunnyVale](https://share.google/aimode/YSfz4ehI57W1mydCA) those ppl move things quick @nasa-jpl I will see if they moved us back across state lines, @deptofwar that's some progress at least | lacounty.gov | 10800 | 208.84.65.9 | mxb-002da105.gslb.pphosted.com. | 10 | " src="https://github.com/user-attachments/assets/6baebd74-45f7-4d8f-9b79-2032cc541147" />
