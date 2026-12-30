@@ -4,6 +4,7 @@ layout: default
 
 
 ### [California coast ssT upwelling](https://ecostress.jpl.nasa.gov/downloads/gallery/00024_ECOSTRESS_SST_Cali_Otis.png)
+>acquired on September 16, 2018 at 13:04 and 13:05 GMT
 This image shows cold water being upwelled off the California coast. The Channel Islands, located in the center of the image, are often exposed to significant temperature gradients as seen here, where the western islands experience much cooler ocean temperatures than the eastern islands. Image credit: Daniel Otis, Institute for Marine Remote Sensing (IMaRS), College of Marine Science, University of South Florida.
 ![@cityoflosangeles @stateofcalifornia](https://ecostress.jpl.nasa.gov/downloads/gallery/00024_ECOSTRESS_SST_Cali_Otis.png) @la-county-isd @cityofsantamonica
 
