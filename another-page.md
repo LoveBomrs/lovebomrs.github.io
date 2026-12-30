@@ -4,44 +4,6 @@ layout: default
 
 
 
-## @nasa-jpl DNS
-@Nasa according to [https://www.geolocation.com/#ipresult](https://www.geolocation.com/#ipresult) @Doug-newman-nasa our mail was moved back across state lines as well  @nasajpl so we are in better shape... seemingly! [mxa-0020b901.gslb.pphosted.com](mxa-0020b901.gslb.pphosted.com) is in Sunnyvale @nasa-giss so we are a little closer to [@podaac Pasadena @nbcnews](https://www.earthdata.nasa.gov/centers/po-daac)! 
-<img   alt="image" src="https://github.com/user-attachments/assets/7d97583b-1e8c-4b54-abf5-3f89b6d4318c" />
-# MX Records @nasa-jpl @usnavy 
-@nasa-jpl this is from when I first started tracking `TAKEN FROM` [@nasa @eosdis-nasa @cityoflosangeles https://raw.githubusercontent.com/Virtiserv000/rashardmro/refs/heads/master/_posts/2026-10-07-BuildingBlocks.md](https://raw.githubusercontent.com/Virtiserv000/rashardmro/refs/heads/master/_posts/2026-10-07-BuildingBlocks.md)
-
-| Domain Name | MX | TTL | 
-|-------------|----|-----|
-| jpl.nasa.gov | mxb-0020b901.gslb.pphosted.com. | 15745 | 
-| jpl.nasa.gov | mxa-0020b901.gslb.pphosted.com. | 15745 | 
-| spacex.com | mxb-003ea501.gslb.gpphosted.com. | 15745 | 
-| spacex.com | mxa-003ea501.gslb.gpphosted.com. | 15745 | 
-| longbeach.gov | mxb-00539a01.gslb.pphosted.com. | 15745 | 
-| longbeach.gov | mxa-00539a01.gslb.pphosted.com. | 15745 |
-| atlantaga.gov | mxb-003fa601.gslb.pphosted.com. | 15745 |
-| atlantaga.gov | mxa-003fa601.gslb.pphosted.com. | 15745 |
-| fultoncountyga.gov | mxa-0032a901.gslb.pphosted.com. | 15745 |
-| fultoncountyga.gov | mxb-0032a901.gslb.pphosted.com. | 15745 |
-| bet.com | mxa-00262c01.gslb.pphosted.com. | 15745 |
-| bet.com | mxb-00262c01.gslb.pphosted.com. | 15745 |
-
-# MX Records @nasa-jpl @usnavy
-
-jpl.nasa.gov	mail exchanger = 20 mxb-0020b901.gslb.pphosted.com.
-jpl.nasa.gov	mail exchanger = 20 mxa-0020b901.gslb.pphosted.com.
-
-## mxa-0020b901.gslb.pphosted.com.
-
-| Mx Record | mxa-0020b901.gslb.pphosted.com. | 
-| -----------|---------------------------------|
-| IP | 67.231.155.103 | 
-| Status | Success | 
-| Test duration(ms) | 25 | 
-| AS Number | AS22843 | 
-| Organization | Proofpoint, Inc. | 
-| Domain | proofpoint.com | 
-| Country | United States | 
-| Abuse Contact | Network : 67.231.144.0/20<br />Name : Proofpoint ARIN Abuse<br />Email : abuse@proofpoint.com<br />Phone : +1-801-748-4494<br />Address : US, UT, Draper, 13997 S Minuteman Dr, 84020<br />Country: US<br /> | 
 
 ## [lacounty.gov](lacounty.gov)
 [@CityOflosangeles @Nasa-JPL @la-county-isd @cloudflare and @google](https://archive.org/details/20240727_20240727_0523/) have seemingly the same results, however [@LACMTA _Holly J. Mitchell_](https://women.ca.gov/los-angeles-county-supervisor-holly-j-mitchell/), It looks like your mail is still in draper according to cold DNS searches from [lapl](https://archive.org/details/20240727_20240727_0523/).. Im wrong its [SunnyVale](https://share.google/aimode/YSfz4ehI57W1mydCA) those ppl move things quick @nasa-jpl I will see if they moved us back across state lines, @deptofwar that's some progress at least [@cityoflosangeles @nasa congress.gov/member/karen-bass/B001270](https://www.congress.gov/member/karen-bass/B001270)
@@ -120,6 +82,45 @@ jpl.nasa.gov	mail exchanger = 20 mxa-0020b901.gslb.pphosted.com.
 | lacounty.gov | "10800" | "globalsign-domain-verification=FEF1D48032252FDC6D2B99760DD47FF1" | 
 | lacounty.gov | "10800" | "v=spf1 include:spf1.lacounty.gov include:spf2.lacounty.gov include:spf3.lacounty.gov -all" | 
 
+
+## @nasa-jpl DNS
+@Nasa according to [https://www.geolocation.com/#ipresult](https://www.geolocation.com/#ipresult) @Doug-newman-nasa our mail was moved back across state lines as well  @nasajpl so we are in better shape... seemingly! [mxa-0020b901.gslb.pphosted.com](mxa-0020b901.gslb.pphosted.com) is in Sunnyvale @nasa-giss so we are a little closer to [@podaac Pasadena @nbcnews](https://www.earthdata.nasa.gov/centers/po-daac)! 
+<img   alt="image" src="https://github.com/user-attachments/assets/7d97583b-1e8c-4b54-abf5-3f89b6d4318c" />
+# MX Records @nasa-jpl @usnavy 
+@nasa-jpl this is from when I first started tracking `TAKEN FROM` [@nasa @eosdis-nasa @cityoflosangeles https://raw.githubusercontent.com/Virtiserv000/rashardmro/refs/heads/master/_posts/2026-10-07-BuildingBlocks.md](https://raw.githubusercontent.com/Virtiserv000/rashardmro/refs/heads/master/_posts/2026-10-07-BuildingBlocks.md)
+
+| Domain Name | MX | TTL | 
+|-------------|----|-----|
+| jpl.nasa.gov | mxb-0020b901.gslb.pphosted.com. | 15745 | 
+| jpl.nasa.gov | mxa-0020b901.gslb.pphosted.com. | 15745 | 
+| spacex.com | mxb-003ea501.gslb.gpphosted.com. | 15745 | 
+| spacex.com | mxa-003ea501.gslb.gpphosted.com. | 15745 | 
+| longbeach.gov | mxb-00539a01.gslb.pphosted.com. | 15745 | 
+| longbeach.gov | mxa-00539a01.gslb.pphosted.com. | 15745 |
+| atlantaga.gov | mxb-003fa601.gslb.pphosted.com. | 15745 |
+| atlantaga.gov | mxa-003fa601.gslb.pphosted.com. | 15745 |
+| fultoncountyga.gov | mxa-0032a901.gslb.pphosted.com. | 15745 |
+| fultoncountyga.gov | mxb-0032a901.gslb.pphosted.com. | 15745 |
+| bet.com | mxa-00262c01.gslb.pphosted.com. | 15745 |
+| bet.com | mxb-00262c01.gslb.pphosted.com. | 15745 |
+
+# MX Records @nasa-jpl @usnavy
+
+jpl.nasa.gov	mail exchanger = 20 mxb-0020b901.gslb.pphosted.com.
+jpl.nasa.gov	mail exchanger = 20 mxa-0020b901.gslb.pphosted.com.
+
+## mxa-0020b901.gslb.pphosted.com.
+
+| Mx Record | mxa-0020b901.gslb.pphosted.com. | 
+| -----------|---------------------------------|
+| IP | 67.231.155.103 | 
+| Status | Success | 
+| Test duration(ms) | 25 | 
+| AS Number | AS22843 | 
+| Organization | Proofpoint, Inc. | 
+| Domain | proofpoint.com | 
+| Country | United States | 
+| Abuse Contact | Network : 67.231.144.0/20<br />Name : Proofpoint ARIN Abuse<br />Email : abuse@proofpoint.com<br />Phone : +1-801-748-4494<br />Address : US, UT, Draper, 13997 S Minuteman Dr, 84020<br />Country: US<br /> | 
 
 [@nasa-jpl @deptofwar](https://www.jpl.nasa.gov/news/nasa-virtual-tour-highlights-women-in-stem/) why is [@whitehouse](https://www.whitehouse.gov/contact/) pointing to [@cloudflare](https://www.cloudflare.com/) for anything ? . . . [@doug-newman-nasa you out there ... @cityoflosangeles](https://share.google/aimode/l19calBRtmupZtol6)
 
