@@ -3,6 +3,11 @@ layout: default
 ---
 
 
+![https://ecostress.jpl.nasa.gov/logo.png](https://ecostress.jpl.nasa.gov/logo.png)
+@emit-sds @nasa-jpl @nasa-pds hi the sign up for an [EcoStress newsletter](https://eyes.nasa.gov/apps/earth/#/satellites/iss-ecostress) form is broken... I don't have a change log here yet. . . [No webpage was found for the web address: https://www.jpl.nasa.gov/signup/index.php](https://www.jpl.nasa.gov/signup/index.php)
+<img   alt="image" src="https://github.com/user-attachments/assets/bd21b732-2107-42ed-bf59-e007e299d9d9" />
+
+
 ### [California coast ssT upwelling](https://ecostress.jpl.nasa.gov/downloads/gallery/00024_ECOSTRESS_SST_Cali_Otis.png)
 >acquired on September 16, 2018 at 13:04 and 13:05 GMT
 
