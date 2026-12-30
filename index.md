@@ -2,13 +2,18 @@
 layout: default
 ---
 
+
+### [California coast ssT upwelling](https://ecostress.jpl.nasa.gov/downloads/gallery/00024_ECOSTRESS_SST_Cali_Otis.png)
+This image shows cold water being upwelled off the California coast. The Channel Islands, located in the center of the image, are often exposed to significant temperature gradients as seen here, where the western islands experience much cooler ocean temperatures than the eastern islands. Image credit: Daniel Otis, Institute for Marine Remote Sensing (IMaRS), College of Marine Science, University of South Florida.
+![@cityoflosangeles @stateofcalifornia](https://ecostress.jpl.nasa.gov/downloads/gallery/00024_ECOSTRESS_SST_Cali_Otis.png) @la-county-isd @cityofsantamonica
+
 <img   alt="GIOVANNI-outputxtyN_YmX @cityoflosangeles" src="https://github.com/user-attachments/assets/382d65df-a47b-4590-970e-7568c48258b1" />
 
 [🎧What The Muslims Want/What The Muslims Believe : Hon. Elijah Muhammad @cia @deptofwar🎧](https://youtu.be/53Hx1-tC-L4?t=28)
 @deptofwar :::: dear [Secretary Pete](https://www.war.gov/About/Biographies/Biography/article/4040890/hon-pete-hegseth/), remember that the nation of Islam is largely offline! https://quran.com/ @nasa-jpl the women and the cow are legal books, mystics corrupted them, read it like @natgeosociety ... the article 
 The War: America Cannot Win the Victory
 By The Most Honorable Elijah Muhammad - December 28, 2026 was penned in 1973, at that time a lot of broadcasting was corrupt after mariner and ppl were isolated in a lot of ways, the hope that article offered is still brought up because although many problems have evolved, the ppl don't have healthy access to fresh information and they are often mislead by predators @deptofwar ~ handle with care [@fbicyber @dhs-gov @la-county-isd @foratlanta @isro @jaxa @esa @UKSpaceAgency - eyes.nasa.gov/apps/dsn-now/dsn.html](https://eyes.nasa.gov/apps/dsn-now/dsn.html)
-The Fall of America [https://new.finalcall.com/2026/12/28/the-war-america-cannot-win-the-victory/](https://new.finalcall.com/2026/12/28/the-war-america-cannot-win-the-victory/)
+The Fall of America [new.finalcall.com/2026/12/28/the-war-america-cannot-win-the-victory/](https://new.finalcall.com/2026/12/28/the-war-america-cannot-win-the-victory/)
 It is impossible for America to be the victor in this universal war because of divine intervention against her. Although she has enough deadly material manufactured to try to win, can she win against Allah (God)?
 <img alt="finalfinaLCall-02 @cityoflosangeles" src="https://github.com/user-attachments/assets/418276e5-3991-4447-9d8c-d088933a8f6d" />
 
