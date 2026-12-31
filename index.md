@@ -3,7 +3,7 @@ layout: default
 ---
 
 
-## @NASA-JPL @EOSDiS-NASA: 
+## [@NASA-JPL @EOSDiS-NASA](https://youtu.be/6-lCYmTRvQQ?t=1): 
 ### Rashard KElly @CiTYOFLOSANGELES @NASA FLOOD MONiTORiNG Report
 [🌎EARTHDATA_ earth.jpl.nasa.gov/](https://earth.jpl.nasa.gov/)
 <img  alt="tumblr_440f4ebd66cf316fee132764accb8dc1_72559538_1280" src="https://github.com/user-attachments/assets/3bb4a14c-cf3d-4fda-884c-1234293c508f" />
@@ -12,7 +12,10 @@ layout: default
 
 
 ## GMCOUNCiL,
-I am active mission / Earth sciences employees @nasa-jpl, During todays [@LACMTA ride](https://boardagendas.metro.net/person/holly-j-mitchell-39c7ff59ec43/) ArTesia had a lot of water in the LA RiVER TRibutARY near the casino, The Casino is in danger of flood damage, and so is best buy and home depot, @cityofcantamonica check the water color by i710 [@la-county-isd https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=17.98/-13160403.12/4012469.65&layers=AQV202610_chla_20261228_sentinel:1.00:0.00:30.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=17.98/-13160403.12/4012469.65&layers=AQV202610_chla_20261228_sentinel:1.00:0.00:30.00:default)
+I am active mission / Earth sciences employees @nasa-jpl, During todays [@LACMTA ride](https://boardagendas.metro.net/person/holly-j-mitchell-39c7ff59ec43/) ArTesia had a lot of water in the LA RiVER TRibutARY near the casino, The Casino is in danger of flood damage, and so is best buy and home depot, @cityofcantamonica check the water color by i710 [@la-county-isd https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=17.98/-13160403.12/4012469.65&layers=AQV202610_chla_20261228_sentinel:1.00:0.00:30.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=17.98/-13160403.12/4012469.65&layers=AQV202610_chla_20261228_sentinel:1.00:0.00:30.00:default) . . . [@stateofcalifornia old Long Beach flooding](https://rashardmro.tumblr.com/post/835102633958178817/cbssports-brandybrandybrandy)
+
+<img  alt=" @esa @cityoflosangeles @eu-cdse 2026-12-23-00_00_2026-12-23-23_59_Sentinel-2_L2A_True_color" src="https://github.com/user-attachments/assets/f2818eee-37bd-4801-8668-53c8095ee75b" />
+
 <img   alt="image" src="https://github.com/user-attachments/assets/d0da0b34-2f2d-416f-826a-9c4eb6a3d8d7" />
 
 
