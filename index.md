@@ -58,6 +58,8 @@ hi @tinashenow did mrs nelson catch u? @lanajharris @SupervisorHollyJMitchell @N
 
 </div> 
 
+![https://yt3.googleusercontent.com/sdsvPdf6k-nsE-y8LUVyh3t8UCOFKsRFLMCwMEUl45Z8HMCQMK-f623S_keahuXXzRlpvktDvQ=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj](https://yt3.googleusercontent.com/sdsvPdf6k-nsE-y8LUVyh3t8UCOFKsRFLMCwMEUl45Z8HMCQMK-f623S_keahuXXzRlpvktDvQ=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj)
+
 <img  alt="image" src="https://github.com/user-attachments/assets/ddb1c3b4-cec4-49f0-a568-85d37ca0e2cc" />
 
 ![https://ecostress.jpl.nasa.gov/logo.png](https://ecostress.jpl.nasa.gov/logo.png)
