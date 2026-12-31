@@ -27,6 +27,14 @@ hi @tinashenow did mrs nelson catch u? @lanajharris @SupervisorHollyJMitchell @N
 
 </div>
 
+## arroyo seco
+[@usgs https://waterdata.usgs.gov/monitoring-location/USGS-11098000/#period=P7D&dataTypeId=continuous-00060-0&showMedian=true&showFieldMeasurements=true](https://waterdata.usgs.gov/monitoring-location/USGS-11098000/#period=P7D&dataTypeId=continuous-00060-0&showMedian=true&showFieldMeasurements=true) hi @blackgirlscode @whitehouse 
+
+<img  alt="image" src="https://github.com/user-attachments/assets/b4235fb2-129e-4462-ae60-21e60a46c8de" />
+
+@nasa @la-county-isd @deptofwar @CityOFSANTAMONiCA [waterdata.usgs.gov/monitoring-location/USGS-11098000/statistical-graphs](https://waterdata.usgs.gov/monitoring-location/USGS-11098000/statistical-graphs)
+<img  alt="image" src="https://github.com/user-attachments/assets/6ce1df4d-898d-4a35-b230-996a85266f58" />
+
 <img  alt="image" src="https://github.com/user-attachments/assets/ddb1c3b4-cec4-49f0-a568-85d37ca0e2cc" />
 
 ![https://ecostress.jpl.nasa.gov/logo.png](https://ecostress.jpl.nasa.gov/logo.png)
