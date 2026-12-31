@@ -3,6 +3,21 @@ layout: default
 ---
 
 
+
+
+
+### L.A. Mayor Nithya Raman gives update on storm preparations with worst of the rain yet to come
+[📺 @cityoflosangeles `WATCH` @nasa-jpl youtu.be/2ftLUDAwZhw?t=1](https://youtu.be/2ftLUDAwZhw?t=1)
+<img  alt="image" src="https://github.com/user-attachments/assets/7b3dd644-0c02-4b91-ada0-4506d6a8efe8" />
+
+![https://mayor.lacity.gov/sites/g/files/wph2581/files/styles/xlarge_hero_image_992x343_58_384_133_/public/2026-12/IMG_6988.jpeg.webp?h=16b8ea6b&itok=SRlS7OOH](https://mayor.lacity.gov/sites/g/files/wph2581/files/styles/xlarge_hero_image_992x343_58_384_133_/public/2026-12/IMG_6988.jpeg.webp?h=16b8ea6b&itok=SRlS7OOH)
+
+![https://mayor.lacity.gov/sites/g/files/wph2581/themes/site/logo.svg](https://mayor.lacity.gov/sites/g/files/wph2581/themes/site/logo.svg) 
+
+Some of Pacific Palisades under evacuation orders or warnings due to intense rain [📺`WATCH`📺](https://youtu.be/SBKqI4P6RhA?si=HiP1eNDNOsQ1LFAp)
+@eosdis-nasa gm 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8306a297-22fb-4145-91c5-7fbd2aeac74a" />
+
 ## @CiTYoFLOSANGELES 
 Live: Los Angeles River Cam  [`LiVE` - https://youtu.be/9hlXcB3L-PI](https://youtu.be/9hlXcB3L-PI) 
 ```
