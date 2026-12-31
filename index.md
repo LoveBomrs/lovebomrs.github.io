@@ -7,7 +7,7 @@ layout: default
 
 
 ### [L.A. Mayor](https://en.wikipedia.org/wiki/List_of_mayors_of_Los_Angeles) [Nithya Raman](https://mayor.lacity.gov/about) gives update
-storm preparations with worst of the rain yet to come [📺 @cityoflosangeles `WATCH` @nasa-jpl youtu.be/2ftLUDAwZhw?t=1](https://youtu.be/2ftLUDAwZhw?t=1) // [Storm batters Southern California on New Year's Eve @foxbroadcasting](https://youtu.be/TIeQ_uGB35k) [@cityoflosangeles @deptofwar @youtube `folkArt`](https://youtu.be/ztygmWtWCjQ?si=P3CxL2PiAAoRiPjY) +++ [@CiTYOFLOSANGELES @CiTYOFSANTAMONiCA @LONGBEACHiNNOVATiONTEAM `Rio Ruidoso at Hollywood`](https://apps.usgs.gov/hivis/camera/NM_Rio_Ruidoso_at_Hollywood)
+storm preparations with worst of the rain yet to come [📺 @cityoflosangeles `WATCH` @nasa-jpl youtu.be/2ftLUDAwZhw?t=1](https://youtu.be/2ftLUDAwZhw?t=1) // [Storm batters Southern California on New Year's Eve @foxbroadcasting](https://youtu.be/TIeQ_uGB35k) [@cityoflosangeles @deptofwar @youtube `folkArt`](https://youtu.be/ztygmWtWCjQ?si=P3CxL2PiAAoRiPjY) +++ [@CiTYOFLOSANGELES @CiTYOFSANTAMONiCA @LONGBEACHiNNOVATiONTEAM `Rio Ruidoso at Hollywood`](https://apps.usgs.gov/hivis/camera/NM_Rio_Ruidoso_at_Hollywood) // [@nasa-pds fwd to `Mayor LA` pds-engineering.jpl.nasa.gov/](https://pds-engineering.jpl.nasa.gov/)
 
 <img  alt="image" src="https://github.com/user-attachments/assets/7b3dd644-0c02-4b91-ada0-4506d6a8efe8" />
 
