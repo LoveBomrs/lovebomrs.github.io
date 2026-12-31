@@ -14,6 +14,10 @@ storm preparations with worst of the rain yet to come [📺 @cityoflosangeles `W
 [📺 @cityoflosangeles `WATCH` Nasty Storms Bring Heavy Rain And Flooding To California For New Years](https://youtu.be/lVfY2_XobBI?t=42)
 <img   alt="image" src="https://github.com/user-attachments/assets/39f2aa34-3451-40bd-a316-1f115125e6cd" />
 
+[@usgs @nasa-jpl The camera at sepulveda is broken @deptofwar @cityoflosangeles](https://apps.usgs.gov/hivis/camera/CA_Los_Angeles_River_at_Sepulveda_Dam) `No images from the last 30 days. This camera's most recent image is from May 2, 2023`
++++ [Santa Ana R bl Prado Dam](https://apps.usgs.gov/hivis/camera/CA_Santa_Ana_R_bl_Prado_Dam)
+<img   alt="image" src="https://github.com/user-attachments/assets/6fb0afc4-5af2-4f90-b36b-4fc0ad1944de" />
+
 ![https://mayor.lacity.gov/sites/g/files/wph2581/files/styles/xlarge_hero_image_992x343_58_384_133_/public/2026-12/IMG_6988.jpeg.webp?h=16b8ea6b&itok=SRlS7OOH](https://mayor.lacity.gov/sites/g/files/wph2581/files/styles/xlarge_hero_image_992x343_58_384_133_/public/2026-12/IMG_6988.jpeg.webp?h=16b8ea6b&itok=SRlS7OOH)
 
 ![https://mayor.lacity.gov/sites/g/files/wph2581/themes/site/logo.svg](https://mayor.lacity.gov/sites/g/files/wph2581/themes/site/logo.svg) 
