@@ -5,6 +5,11 @@ layout: default
 
 ## [@NASA-JPL @EOSDiS-NASA](https://youtu.be/6-lCYmTRvQQ?t=1): 
 ### Rashard KElly @CiTYOFLOSANGELES @NASA FLOOD MONiTORiNG Report
+
+@CityOFLOSANGELES I want to wish [Anthony Capuano ](https://share.google/aimode/TrPRlC1yQtt4aW9do), staff a happy new year 💯 [@Rashardikelly @nasa / @eosdis-NASA @nasa-jpl](https://rashard-ecostress-jpl-iss.github.io/) The Yellow zones indicate places that have a recurring flooding issue, this map is from `Dec 16th, 2026` so the areas should be checks , [The North County Coast as well @nasa-jpl @weather-gov @la-county-isd](https://lance.modaps.eosdis.nasa.gov/flood/viewer/#d:2026-12-15,2026-12-15;l:modis_2day_flood_surface_water,viirs_2day_flood_surface_water,countries,earth;@-118.59,33.89,10.85z)
+[@cityoflosangeles lance.modaps.eosdis.nasa.gov/flood/viewer/#d:2026-12-15,2026-12-15;l:modis_2day_flood_surface_water,viirs_2day_flood_surface_water,countries,earth;@-118.108,33.716,13.153z @deptofwar @nasa-jpl @nasa ](https://lance.modaps.eosdis.nasa.gov/flood/viewer/#d:2026-12-15,2026-12-15;l:modis_2day_flood_surface_water,viirs_2day_flood_surface_water,countries,earth;@-118.108,33.716,13.153z)
+<img  alt="image" src="https://github.com/user-attachments/assets/515a79fc-c816-46e1-9d27-37d42eaa31d2" />
+
 [🌎EARTHDATA_ earth.jpl.nasa.gov/](https://earth.jpl.nasa.gov/)
 <img  alt="tumblr_440f4ebd66cf316fee132764accb8dc1_72559538_1280" src="https://github.com/user-attachments/assets/3bb4a14c-cf3d-4fda-884c-1234293c508f" />
 
