@@ -15,6 +15,10 @@ storm preparations with worst of the rain yet to come [📺 @cityoflosangeles `W
 @nasa-jpl hi its rashard! @usgs water dashboard is reporting an all-time high for the Arroyo Seco! even with the condition of [Devils Gate @la-county-isd!](https://pw.lacounty.gov/swe/devilsgate/) [@blACKGIRLSCODE PLZ @HULU ~ @nbcnews](https://pds.mcp.nasa.gov/data/store/img/lunar_reconnaissance_orbiter/pds4/lroc/lro-l-lroc-3-cdr/LROLRC_1068C/CATALOG/MISSION.CAT)
 <img    alt="image" src="https://github.com/user-attachments/assets/5c8f80d4-81b9-4061-8ce1-58549ef1beb6" />
 
+[Arroyo Seco NR Pasadena CA - USGS-11098000](https://waterdata.usgs.gov/monitoring-location/USGS-11098000/statistical-graphs)
+<img  alt="image" src="https://github.com/user-attachments/assets/ebb28fcf-2d64-4ec5-be89-5dac9a9eca3a" />
+
+
 ```
 County Of Los Angeles
 Access Denied
