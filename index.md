@@ -4,21 +4,27 @@ layout: default
 
 
 ## @NASA-JPL @EOSDiS-NASA: 
-### Rashard KElly @CiTYOFLOSANGELES @NASA FLOOD MONiTORiNG
+### Rashard KElly @CiTYOFLOSANGELES @NASA FLOOD MONiTORiNG Report
 [🌎EARTHDATA_ earth.jpl.nasa.gov/](https://earth.jpl.nasa.gov/)
+<img  alt="tumblr_440f4ebd66cf316fee132764accb8dc1_72559538_1280" src="https://github.com/user-attachments/assets/3bb4a14c-cf3d-4fda-884c-1234293c508f" />
 
-#GMCOUNCiL,
+<img  alt=" I am active mission / Earth sciences employees @nasa-jpl, During todays [@LACMTA ride](https://boardagendas.metro.net/person/holly-j-mitchell-39c7ff59ec43/) ArTesia had a lot of water in the LA RiVER TRibutARY near the casino, The Casino is in danger of flood damage, and so is best buy and home depot, @cityofcantamonica check the water color by i710 [@la-county-isd https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=17.98/-13160403.12/4012469.65&layers=AQV202610_chla_20261228_sentinel:1.00:0.00:30.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=17.98/-13160403.12/4012469.65&layers=AQV202610_chla_20261228_sentinel:1.00:0.00:30.00:default)tumblr_8ed1611d74bff94b22322f0ab1fe6f5a_a3131979_1280" src="https://github.com/user-attachments/assets/36c04059-e139-42e5-97f9-cfc8edcb5cf5" />
+
+
+## GMCOUNCiL,
 I am active mission / Earth sciences employees @nasa-jpl, During todays [@LACMTA ride](https://boardagendas.metro.net/person/holly-j-mitchell-39c7ff59ec43/) ArTesia had a lot of water in the LA RiVER TRibutARY near the casino, The Casino is in danger of flood damage, and so is best buy and home depot, @cityofcantamonica check the water color by i710 [@la-county-isd https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=17.98/-13160403.12/4012469.65&layers=AQV202610_chla_20261228_sentinel:1.00:0.00:30.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=17.98/-13160403.12/4012469.65&layers=AQV202610_chla_20261228_sentinel:1.00:0.00:30.00:default)
 <img   alt="image" src="https://github.com/user-attachments/assets/d0da0b34-2f2d-416f-826a-9c4eb6a3d8d7" />
 
-## Compton Creek
-had high volume on nye @cityoflosangeles @weather-gov 
-<img  alt=" had high volume on nye @cityoflosangeles @weather-gov v tumblr_b4e7c5ce91e34a060e132b990283ddfe_ef6a0385_1280" src="https://github.com/user-attachments/assets/f266bc09-0388-4e64-9184-994668246750" />
 
 ### [L.A. Mayor](https://en.wikipedia.org/wiki/List_of_mayors_of_Los_Angeles) [Nithya Raman](https://mayor.lacity.gov/about) gives update
 storm preparations with worst of the rain yet to come [📺 @cityoflosangeles `WATCH` @nasa-jpl youtu.be/2ftLUDAwZhw?t=1](https://youtu.be/2ftLUDAwZhw?t=1) // [Storm batters Southern California on New Year's Eve @foxbroadcasting](https://youtu.be/TIeQ_uGB35k) [@cityoflosangeles @deptofwar @youtube `folkArt`](https://youtu.be/ztygmWtWCjQ?si=P3CxL2PiAAoRiPjY) +++ [@CiTYOFLOSANGELES @CiTYOFSANTAMONiCA @LONGBEACHiNNOVATiONTEAM `Rio Ruidoso at Hollywood`](https://apps.usgs.gov/hivis/camera/NM_Rio_Ruidoso_at_Hollywood) // [@nasa-pds fwd to `Mayor LA` pds-engineering.jpl.nasa.gov/](https://pds-engineering.jpl.nasa.gov/)
 
 <img  alt="image" src="https://github.com/user-attachments/assets/7b3dd644-0c02-4b91-ada0-4506d6a8efe8" />
+
+## Compton Creek
+had high volume on nye @cityoflosangeles @weather-gov 
+<img  alt=" had high volume on nye @cityoflosangeles @weather-gov v tumblr_b4e7c5ce91e34a060e132b990283ddfe_ef6a0385_1280" src="https://github.com/user-attachments/assets/f266bc09-0388-4e64-9184-994668246750" />
+
 
 [@ESA ocean height @CityOFLosAngeles - https://odl.bzh/j4PDGPNO](https://odl.bzh/j4PDGPNO)
 <img  alt="image" src="https://github.com/user-attachments/assets/43b57fa0-b65b-470b-9518-643828c03b12" />
