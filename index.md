@@ -6,7 +6,7 @@ layout: default
 
 
 
-### L.A. Mayor Nithya Raman gives update on storm preparations with worst of the rain yet to come
+### [L.A. Mayor](https://en.wikipedia.org/wiki/List_of_mayors_of_Los_Angeles) [Nithya Raman](https://mayor.lacity.gov/about) gives update on storm preparations with worst of the rain yet to come
 [📺 @cityoflosangeles `WATCH` @nasa-jpl youtu.be/2ftLUDAwZhw?t=1](https://youtu.be/2ftLUDAwZhw?t=1)
 <img  alt="image" src="https://github.com/user-attachments/assets/7b3dd644-0c02-4b91-ada0-4506d6a8efe8" />
 
