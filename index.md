@@ -6,8 +6,9 @@ layout: default
 
 
 
-### [L.A. Mayor](https://en.wikipedia.org/wiki/List_of_mayors_of_Los_Angeles) [Nithya Raman](https://mayor.lacity.gov/about) gives update on storm preparations with worst of the rain yet to come
-[📺 @cityoflosangeles `WATCH` @nasa-jpl youtu.be/2ftLUDAwZhw?t=1](https://youtu.be/2ftLUDAwZhw?t=1)
+### [L.A. Mayor](https://en.wikipedia.org/wiki/List_of_mayors_of_Los_Angeles) [Nithya Raman](https://mayor.lacity.gov/about) gives update
+storm preparations with worst of the rain yet to come [📺 @cityoflosangeles `WATCH` @nasa-jpl youtu.be/2ftLUDAwZhw?t=1](https://youtu.be/2ftLUDAwZhw?t=1) // [Storm batters Southern California on New Year's Eve @foxbroadcasting](https://youtu.be/TIeQ_uGB35k)
+
 <img  alt="image" src="https://github.com/user-attachments/assets/7b3dd644-0c02-4b91-ada0-4506d6a8efe8" />
 
 ![https://mayor.lacity.gov/sites/g/files/wph2581/files/styles/xlarge_hero_image_992x343_58_384_133_/public/2026-12/IMG_6988.jpeg.webp?h=16b8ea6b&itok=SRlS7OOH](https://mayor.lacity.gov/sites/g/files/wph2581/files/styles/xlarge_hero_image_992x343_58_384_133_/public/2026-12/IMG_6988.jpeg.webp?h=16b8ea6b&itok=SRlS7OOH)
