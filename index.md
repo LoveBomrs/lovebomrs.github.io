@@ -30,7 +30,7 @@ Some of Pacific Palisades under evacuation orders or warnings due to intense rai
 [📺`WATCH`📺](https://youtu.be/SBKqI4P6RhA?si=HiP1eNDNOsQ1LFAp) @eosdis-nasa gm 
 <img   alt="image" src="https://github.com/user-attachments/assets/8306a297-22fb-4145-91c5-7fbd2aeac74a" />
 
-This Doodle celebrates New Year’s Eve 2026 [read]()
+This Doodle celebrates New Year’s Eve 2026 [read](https://doodles.google/doodle/new-years-eve-2026/)
 ![https://www.google.com/logos/doodles/2026/new-years-eve-2026-6753651837111026.2-2xa.gif](https://www.google.com/logos/doodles/2026/new-years-eve-2026-6753651837111026.2-2xa.gif) 
 
 ## @CiTYoFLOSANGELES 
