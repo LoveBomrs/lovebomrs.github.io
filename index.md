@@ -14,7 +14,7 @@ storm preparations with worst of the rain yet to come [📺 @cityoflosangeles `W
 [📺 @cityoflosangeles `WATCH` Nasty Storms Bring Heavy Rain And Flooding To California For New Years](https://youtu.be/lVfY2_XobBI?t=42)
 <img   alt="image" src="https://github.com/user-attachments/assets/39f2aa34-3451-40bd-a316-1f115125e6cd" />
 
-[@usgs @nasa-jpl The camera at sepulveda is broken @deptofwar @cityoflosangeles](https://apps.usgs.gov/hivis/camera/CA_Los_Angeles_River_at_Sepulveda_Dam) `No images from the last 30 days. This camera's most recent image is from May 2, 2023`
+[@usgs @nasa-jpl The camera at sepulveda is broken @deptofwar @cityoflosangeles](https://apps.usgs.gov/hivis/camera/CA_Los_Angeles_River_at_Sepulveda_Dam) `No images from the last 30 days. This camera's most recent image is from May 2, 2023` +++ [Topanga C A Hwy 1 Bridge nr Malibu = broken @doi-do](https://apps.usgs.gov/hivis/camera/CA_Topanga_C_A_Hwy_1_Bridge_nr_Malibu) `No images from the last 30 days. This camera's most recent image is from April 6, 2025.`
 +++ [Santa Ana R bl Prado Dam](https://apps.usgs.gov/hivis/camera/CA_Santa_Ana_R_bl_Prado_Dam)
 <img   alt="image" src="https://github.com/user-attachments/assets/6fb0afc4-5af2-4f90-b36b-4fc0ad1944de" />
 
