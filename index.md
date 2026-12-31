@@ -12,7 +12,7 @@ hi @tinashenow did mrs nelson catch u? @lanajharris @SupervisorHollyJMitchell @N
 ```
 <img alt="image" src="https://github.com/user-attachments/assets/75a01e3b-d0a4-48ac-bd68-ca0f63654e4b" />
 
-<img  alt="image" src="https://github.com/user-attachments/assets/96d66c5d-e15f-4161-8ee1-90a699e34c3d" />
+
 
 [@cityoflosangeles - @usgs https://waterdata.usgs.gov/monitoring-location/USGS-11092450](https://waterdata.usgs.gov/monitoring-location/USGS-11092450/#period=P7D&dataTypeId=continuous-00060-0&showMedian=true&showFieldMeasurements=true)
 <img  alt="image" src="https://github.com/user-attachments/assets/9d80b9c1-86bc-4e19-a02d-b37a1c1b76fd" />
@@ -41,8 +41,16 @@ hi @tinashenow did mrs nelson catch u? @lanajharris @SupervisorHollyJMitchell @N
 ## [Rio Hondo](https://www.spl.usace.army.mil/Missions/Asset-Management/Whittier-Narrows-Dam/) spills into the sangabriel 
 <img   alt="image" src="https://github.com/user-attachments/assets/1025ddb9-72a1-4888-b515-ffebc0e02f3b" />
 
+
+<img  alt="image" src="https://github.com/user-attachments/assets/c377c761-78e6-459f-8837-91a9b0e656f6" />
+
 ![https://www.spl.usace.army.mil/Portals/17/Users/201/93/1993/Whittier%20Narrows%20Cropped.jpg?ver=2016-07-12-165420-767](https://www.spl.usace.army.mil/Portals/17/Users/201/93/1993/Whittier%20Narrows%20Cropped.jpg?ver=2016-07-12-165420-767)
 
+<img  alt="image" src="https://github.com/user-attachments/assets/96d66c5d-e15f-4161-8ee1-90a699e34c3d" />
+
+
+![https://water.noaa.gov/assets/styles/public/images/nws-logo.svg](https://water.noaa.gov/assets/styles/public/images/nws-logo.svg)
+![https://water.noaa.gov/assets/styles/public/images/noaa-logo.svg @la-county-isd @cityoflosangeles](https://water.noaa.gov/assets/styles/public/images/noaa-logo.svg)
 <img  alt="image" src="https://github.com/user-attachments/assets/ddb1c3b4-cec4-49f0-a568-85d37ca0e2cc" />
 
 ![https://ecostress.jpl.nasa.gov/logo.png](https://ecostress.jpl.nasa.gov/logo.png)
