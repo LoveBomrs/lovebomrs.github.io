@@ -12,6 +12,8 @@ hi @tinashenow did mrs nelson catch u? @lanajharris @SupervisorHollyJMitchell @N
 ```
 <img alt="image" src="https://github.com/user-attachments/assets/75a01e3b-d0a4-48ac-bd68-ca0f63654e4b" />
 
+![https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/Sandwich/GOES18-CONUS-Sandwich-625x375.gif](https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/Sandwich/GOES18-CONUS-Sandwich-625x375.gif)
+![https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/DMW/latest.jpg](https://cdn.star.nesdis.noaa.gov/GOES18/ABI/CONUS/DMW/latest.jpg)
 @cityoflosangeles Coastal FLood Advisory [water.noaa.gov/#=hydrologic](https://water.noaa.gov/#@=-117.4718398,33.6540357,8.0526969&b=topographic&g=obsFcst,0!0!0!0!0!0!0!0!0!0!1!1!1!1!0!0!0!0!0!0,0.5,1!1!1!1!0,0,0,true,5,10,1!1!1!1!1!1&ab=0,0,#D94B4A,1,1,1,#cccccc,1,0,0,#B243B1,1,0,0,#98E09A,1,false&a=hydrologic,0.35,true&s=0,0,0.9,0.9,false&n=false,#72afe9,0.9,0,0.9,0,0.9,false&p=false,0.75,0,7,0,1,2026,12,30,0,false&d=1,1,1,1,1,1,1,1,#006EFF,1,#006EFF,1,#006EFF,true&q=)
 <img  alt="image" src="https://github.com/user-attachments/assets/ac6dbb37-9e9f-4bad-aec4-a0b2b80e862a" />
 
@@ -63,6 +65,18 @@ hi @tinashenow did mrs nelson catch u? @lanajharris @SupervisorHollyJMitchell @N
 
 </div> 
 
+{% highlight ruby %}
+1 # HOLE_TO_ANOTHER_UNiVERSE##############################
+2 # TO####################################################
+3 # ANOTHER###############################################
+4 # UNiVERSE##################HurricaneMArie @nasa-jpl####
+{% endhighlight %}
+
+ ## The Hurricane Missed California Its Waves Didn’t
+@Cbs-news-data @newshour 
+[`WATCH` - @WHiTEHOUSE @USGS youtu.be/gGKr9kvw4IY?si=AJUs9b1NEeEJWdab](https://youtu.be/gGKr9kvw4IY?si=AJUs9b1NEeEJWdab)
+[youtube.com/@JonathanPetramala](https://www.youtube.com/@JonathanPetramala)
+<img  alt="image" src="https://github.com/user-attachments/assets/9c4cbea5-a5ef-43ce-b638-714d49c56872" />
 ![https://yt3.googleusercontent.com/sdsvPdf6k-nsE-y8LUVyh3t8UCOFKsRFLMCwMEUl45Z8HMCQMK-f623S_keahuXXzRlpvktDvQ=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj](https://yt3.googleusercontent.com/sdsvPdf6k-nsE-y8LUVyh3t8UCOFKsRFLMCwMEUl45Z8HMCQMK-f623S_keahuXXzRlpvktDvQ=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj)
 
 <img  alt="image" src="https://github.com/user-attachments/assets/ddb1c3b4-cec4-49f0-a568-85d37ca0e2cc" />
