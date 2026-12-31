@@ -5,6 +5,13 @@ layout: default
 
 ## @CiTYoFLOSANGELES 
 Live: Los Angeles River Cam  [`LiVE` - https://youtu.be/9hlXcB3L-PI](https://youtu.be/9hlXcB3L-PI) 
+```
+@RashardkellyNasajpl
+​​@NASAJPL @mayorofla github.com/Virtiserv000/virtiserv000.github.io/commit/1e46887f518d1757d7c78e91c4e647a31fa230b3
+hi @tinashenow did mrs nelson catch u? @lanajharris @SupervisorHollyJMitchell @NBCLA
+```
+<img alt="image" src="https://github.com/user-attachments/assets/75a01e3b-d0a4-48ac-bd68-ca0f63654e4b" />
+
 <img  alt="image" src="https://github.com/user-attachments/assets/96d66c5d-e15f-4161-8ee1-90a699e34c3d" />
 
 [@cityoflosangeles - @usgs https://waterdata.usgs.gov/monitoring-location/USGS-11092450](https://waterdata.usgs.gov/monitoring-location/USGS-11092450/#period=P7D&dataTypeId=continuous-00060-0&showMedian=true&showFieldMeasurements=true)
