@@ -3,6 +3,20 @@ layout: default
 ---
 
 
+## @CiTYoFLOSANGELES 
+Live: Los Angeles River Cam  [`LiVE` - https://youtu.be/9hlXcB3L-PI](https://youtu.be/9hlXcB3L-PI) 
+<img  alt="image" src="https://github.com/user-attachments/assets/96d66c5d-e15f-4161-8ee1-90a699e34c3d" />
+
+[@cityoflosangeles - @usgs https://waterdata.usgs.gov/monitoring-location/USGS-11092450](https://waterdata.usgs.gov/monitoring-location/USGS-11092450/#period=P7D&dataTypeId=continuous-00060-0&showMedian=true&showFieldMeasurements=true)
+<img  alt="image" src="https://github.com/user-attachments/assets/9d80b9c1-86bc-4e19-a02d-b37a1c1b76fd" />
+
+[@usgs @la-county-isd Los Angeles R a Sepulveda Dam CA - USGS-11092450](https://waterdata.usgs.gov/monitoring-location/USGS-11092450/statistical-graphs)
+<img   alt="image" src="https://github.com/user-attachments/assets/1f05d4f9-d138-4fcf-b879-80fafa704598" />
+
+<img  alt="image" src="https://github.com/user-attachments/assets/b4a8e1f8-553c-4d4b-9021-67511e848c10" />
+
+<img  alt="image" src="https://github.com/user-attachments/assets/ddb1c3b4-cec4-49f0-a568-85d37ca0e2cc" />
+
 ![https://ecostress.jpl.nasa.gov/logo.png](https://ecostress.jpl.nasa.gov/logo.png)
 @emit-sds @nasa-jpl @nasa-pds hi the sign up for an [EcoStress newsletter](https://eyes.nasa.gov/apps/earth/#/satellites/iss-ecostress) form is broken... I don't have a change log here yet. . . [No webpage was found for the web address: https://www.jpl.nasa.gov/signup/index.php](https://www.jpl.nasa.gov/signup/index.php)
 <img   alt="image" src="https://github.com/user-attachments/assets/bd21b732-2107-42ed-bf59-e007e299d9d9" />
