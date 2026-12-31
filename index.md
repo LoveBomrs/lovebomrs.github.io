@@ -15,9 +15,11 @@ storm preparations with worst of the rain yet to come [📺 @cityoflosangeles `W
 
 ![https://mayor.lacity.gov/sites/g/files/wph2581/themes/site/logo.svg](https://mayor.lacity.gov/sites/g/files/wph2581/themes/site/logo.svg) 
 
-Some of Pacific Palisades under evacuation orders or warnings due to intense rain [📺`WATCH`📺](https://youtu.be/SBKqI4P6RhA?si=HiP1eNDNOsQ1LFAp)
-@eosdis-nasa gm 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8306a297-22fb-4145-91c5-7fbd2aeac74a" />
+Some of Pacific Palisades under evacuation orders or warnings due to intense rain 
+[📺`WATCH`📺](https://youtu.be/SBKqI4P6RhA?si=HiP1eNDNOsQ1LFAp) @eosdis-nasa gm 
+<img   alt="image" src="https://github.com/user-attachments/assets/8306a297-22fb-4145-91c5-7fbd2aeac74a" />
+
+![https://www.google.com/logos/doodles/2026/new-years-eve-2026-6753651837111026.2-2xa.gif](https://www.google.com/logos/doodles/2026/new-years-eve-2026-6753651837111026.2-2xa.gif) 
 
 ## @CiTYoFLOSANGELES 
 Live: Los Angeles River Cam  [`LiVE` - https://youtu.be/9hlXcB3L-PI](https://youtu.be/9hlXcB3L-PI) 
