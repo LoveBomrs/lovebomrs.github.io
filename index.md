@@ -5,19 +5,17 @@ layout: default
 
 
 
-
 ### [L.A. Mayor](https://en.wikipedia.org/wiki/List_of_mayors_of_Los_Angeles) [Nithya Raman](https://mayor.lacity.gov/about) gives update
 storm preparations with worst of the rain yet to come [📺 @cityoflosangeles `WATCH` @nasa-jpl youtu.be/2ftLUDAwZhw?t=1](https://youtu.be/2ftLUDAwZhw?t=1) // [Storm batters Southern California on New Year's Eve @foxbroadcasting](https://youtu.be/TIeQ_uGB35k) [@cityoflosangeles @deptofwar @youtube `folkArt`](https://youtu.be/ztygmWtWCjQ?si=P3CxL2PiAAoRiPjY) +++ [@CiTYOFLOSANGELES @CiTYOFSANTAMONiCA @LONGBEACHiNNOVATiONTEAM `Rio Ruidoso at Hollywood`](https://apps.usgs.gov/hivis/camera/NM_Rio_Ruidoso_at_Hollywood) // [@nasa-pds fwd to `Mayor LA` pds-engineering.jpl.nasa.gov/](https://pds-engineering.jpl.nasa.gov/)
 
 <img  alt="image" src="https://github.com/user-attachments/assets/7b3dd644-0c02-4b91-ada0-4506d6a8efe8" />
 
+[@ESA ocean height @CityOFLosAngeles - https://odl.bzh/j4PDGPNO](https://odl.bzh/j4PDGPNO)
+<img  alt="image" src="https://github.com/user-attachments/assets/43b57fa0-b65b-470b-9518-643828c03b12" />
+
 
 @nasa-jpl hi its rashard! @usgs water dashboard is reporting an all-time high for the Arroyo Seco! even with the condition of [Devils Gate @la-county-isd!](https://pw.lacounty.gov/swe/devilsgate/) [@blACKGIRLSCODE PLZ @HULU ~ @nbcnews](https://pds.mcp.nasa.gov/data/store/img/lunar_reconnaissance_orbiter/pds4/lroc/lro-l-lroc-3-cdr/LROLRC_1068C/CATALOG/MISSION.CAT)
 <img    alt="image" src="https://github.com/user-attachments/assets/5c8f80d4-81b9-4061-8ce1-58549ef1beb6" />
-
-[Arroyo Seco NR Pasadena CA - USGS-11098000](https://waterdata.usgs.gov/monitoring-location/USGS-11098000/statistical-graphs)
-<img  alt="image" src="https://github.com/user-attachments/assets/ebb28fcf-2d64-4ec5-be89-5dac9a9eca3a" />
-
 
 ```
 County Of Los Angeles
