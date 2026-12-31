@@ -2,6 +2,80 @@
 layout: default
 ---
 
+@Deptofwar what is legal polygamy and why are you guys using  akami servers for name services period? is it for trouble shooting in [The NEtherLands @mercedes-benz @whitehouse](https://dnschecker.org/all-dns-records-of-domain.php?query=war.gov&rtype=ALL&dns=cloudflare)? 
+[@nasa-pds share with a black Muslim personally](https://www.war.gov/UFO/) /// [@fema `relationship values` something is wrong `Katie Miller praised Pete Hegseth as a great husband. Critics mockingly reminded her he’s on his third wife`](https://www.independent.co.uk/news/world/americas/us-politics/katie-miller-pete-hegseth-marriages-b3110758.html)
+`https://tools.keycdn.com/geo?host=eur6.akam.net`
+```
+Location
+Country:The Netherlands (NL)
+Continent: Europe (EU)
+Coordinates: 52.3824 (lat) / 4.8995 (long)
+Time: 2027-01-01 00:45:06 (Europe/Amsterdam)
+Network
+IP address: 2.22.230.64
+Hostname: ns2-64.akam.net
+Provider: Akamai International B.V.
+ASN 21342
+```
+![https://media.defense.gov/2025/Nov/13/2003820335/825/780/0/251113-D-FN350-2120.JPG](https://media.defense.gov/2025/Nov/13/2003820335/825/780/0/251113-D-FN350-2120.JPG)
+
+# NS Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| war.gov | 86400 | eur6.akam.net. | 
+| war.gov | 86400 | usc5.akam.net. | 
+| war.gov | 86400 | use2.akam.net. | 
+| war.gov | 86400 | use9.akam.net. | 
+| war.gov | 86400 | asia2.akam.net. | 
+| war.gov | 86400 | asia3.akam.net. | 
+| war.gov | 86400 | ns1-95.akam.net. | 
+| war.gov | 86400 | ns1-116.akam.net. | 
+
+# A Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| war.gov | 1800 | 23.48.224.108 | 
+| war.gov | 1800 | 23.48.224.111 | 
+
+[The legacy of Danny Lewin, the first man to die on 9/11](https://www.cnn.com/2013/09/09/tech/innovation/danny-lewin-9-11-akamai) // [Akamai: Co-founder dies in WTC plane crash ](https://www.cnn.com/2001/TECH/industry/09/11/akamai.founder/index.html)
+![https://media.cnn.com/api/v1/images/stellar/prod/130906102538-danny-lewin-close.jpg](https://media.cnn.com/api/v1/images/stellar/prod/130906102538-danny-lewin-close.jpg) [Daniel Sieberg @cbs-news-data](https://donefirst.com/author/daniel-sieberg)
+[@CNN Science and Technology](https://www.cnn.com/fyi/subjects/sci.tech.html) (CNN) -- Daniel Lewin, co-founder and chief technology officer (CTO) at Akamai Technologies Inc., is said by his company to have died Tuesday as a passenger aboard American Airlines Flight 11. The Boeing 767, originally bound for Los Angeles from Boston, crashed into the World Trade Center in New York. Lewin was 31. @NewYorkCityCouncil
+
+# AAAA Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| war.gov | 1800 | 2600:141b:f000:d::684d:b296 | 
+| war.gov | 1800 | 2600:141b:f000:d::684d:b29f | 
+| war.gov | 1800 | 2600:141b:f000:d::684d:b2a4 | 
+| war.gov | 1800 | 2600:141b:f000:d::684d:b2ad | 
+| war.gov | 1800 | 2600:141b:f000:d::684d:b2ae | 
+
+
+
+# SOA Records 
+
+| Name | TTL | Mname | Rname | Serial | Refresh | Retry | Expire | 
+|------|-----|-------|-------|--------|---------|-------|--------|
+| war.gov | 86400 | asia2.akam.net. | hostmaster.war.gov. | 2025090514 | 3600 | 600 | 604800 | 
+
+# DS Records 
+
+| Name | TTL | Key Tag | Algorithm | Digest Type | Digest | 
+|------|-----|---------|-----------|-------------|--------|
+| war.gov | 3600 | 27207 | 13 | 2 | 8A16647059890015F7D0F48B201DA96189C7AAF3E994CD071C82F3302B8FED2D | 
+
+# DNSKEY Records 
+
+| Name | TTL | Algorithm ID | Protocol | Type | Key ID | Key | 
+|------|-----|--------------|----------|------|--------|-----|
+| war.gov | 875 | 13 | 3 | ZSK | 22366 | "LIKQCDHB+flv5GT1P4kf6pdl0bZizOEFGLjNIwaOmQlJrbLwN7qxU9BgvvWEeBoOoUuZKek+CFb5kFVQVRYg0Q==" | 
+| war.gov | 875 | 13 | 3 | ZSK | 37261 | "oJQOd842mcx161J11+w2lNVhaRuX+CkfvlxhzFYj0HUHlf6p4+00LgVmZg3750P1lbM6Pon5CGffC0PyF8PyeA==" | 
+| war.gov | 875 | 13 | 3 | KSK | 64900 | "RCbXLNgcAvcNxoPGgumYPxHVQXccZofkrwE6j3HGXKMcXy0HEioqUm9PiRejiEk1Vup/DzUo/xAg3Rkh+cr9xA==" | 
+| war.gov | 875 | 13 | 3 | KSK | 27207 | "ZIpoWpldaZ3plsjBy2twMX6sfRA5kXYzstE0M64h6aQ+W8TFCRRpE36cSUeRhRoWlwR7ECy6dW+MGbBxOSVrXw==" | 
+
 
 
 ## [@CityOfSantaMonica Dan HAll & Council](https://www.smgov.net/departments/council/content.aspx?id=13705) 
