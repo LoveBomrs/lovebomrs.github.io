@@ -17,7 +17,8 @@ Hostname: ns2-64.akam.net
 Provider: Akamai International B.V.
 ASN 21342
 ```
-![https://media.defense.gov/2025/Nov/13/2003820335/825/780/0/251113-D-FN350-2120.JPG](https://media.defense.gov/2025/Nov/13/2003820335/825/780/0/251113-D-FN350-2120.JPG)
+
+![https://media.defense.gov/2025/Nov/13/2003820335/825/780/0/251113-D-FN350-2120.JPG](https://d2cto119c3bgok.cloudfront.net/thumbs/photos/2511/9386272/1000w_q95.jpg)
 
 # NS Records 
 
@@ -53,7 +54,7 @@ ASN 21342
 | war.gov | 1800 | 2600:141b:f000:d::684d:b2ad | 
 | war.gov | 1800 | 2600:141b:f000:d::684d:b2ae | 
 
-
+![https://media.defense.gov/2025/Nov/13/2003820335/825/780/0/251113-D-FN350-2120.JPG](https://media.defense.gov/2025/Nov/13/2003820335/825/780/0/251113-D-FN350-2120.jpg)
 
 # SOA Records 
 
