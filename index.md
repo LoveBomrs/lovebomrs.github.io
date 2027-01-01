@@ -8,7 +8,7 @@ layout: default
 ![https://web.archive.org/web/20000815061534im_/http://www.lacity.org/update.gif](https://web.archive.org/web/20000815061534im_/http://www.lacity.org/update.gif)
 ## Incoming Los Angeles mayor appoints all-women leadership team
 @cityoflosangeles @deptofwar verify ipv6 Traffick @guardian for [lacity.gov](https://dnschecker.org/all-dns-records-of-domain.php?query=lacity.gov&rtype=ALL&dns=cloudflare) / [lacity.org](https://www.nslookup.io/domains/lacity.org./dns-records/#google)
-@Cisagov @nasa-jpl [@CiTYOFLOSANGELES](https://web.archive.org/web/20000304002645/http://www.lacity.org/) still has some .org websites and email hosted and they are on Akamai servers in virginia `Coordinates: 39.0469 (lat) / -77.4903 (long)` @usgs @doug-newman-nasa at least 2, but that's a [High Availability @brocade](https://community.broadcom.com/vmware-cloud-foundation/discussion/vsphere-high-availability-2-hosts) setup and thus likely very planned 
+@Cisagov @nasa-jpl [@CiTYOFLOSANGELES](https://web.archive.org/web/20000304002645/http://www.lacity.org/) still has some .org websites and email hosted and they are on Akamai servers in virginia `Coordinates: 39.0469 (lat) / -77.4903 (long)` @usgs @doug-newman-nasa at least 2, but that's a [High Availability @brocade](https://community.broadcom.com/vmware-cloud-foundation/discussion/vsphere-high-availability-2-hosts) setup and thus likely very planned +++ [@foratlanta @newshour](virtiserv000.github.io/another-page) -  [MORE DNS @nasa](https://github.com/Virtiserv000/virtiserv000.github.io/blob/master/another-page.md)
 
 ```
 Location
@@ -105,6 +105,38 @@ EU Metro Frontend
 | lacity.gov | "3600" | "v=spf1 include:_spf.google.com -all" | 
 | lacity.gov | "3600" | "google-site-verification=xvnsMe8Sc3LM_muzNrsFL7PqXACKRIl-IynS3e4CAEE" | 
 
+
+[MORE DNS](https://github.com/Virtiserv000/virtiserv000.github.io/blob/master/another-page.md)
+@Deptofwar what is legal polygamy and why are you guys using  akami servers for name services period? is it for trouble shooting in [The NEtherLands @mercedes-benz @whitehouse](https://dnschecker.org/all-dns-records-of-domain.php?query=war.gov&rtype=ALL&dns=cloudflare)? 
+[@nasa-pds share with a black Muslim personally](https://www.war.gov/UFO/) /// [@fema `relationship values` something is wrong `Katie Miller praised Pete Hegseth as a great husband. Critics mockingly reminded her he’s on his third wife`](https://www.independent.co.uk/news/world/americas/us-politics/katie-miller-pete-hegseth-marriages-b3110758.html)
+`https://tools.keycdn.com/geo?host=eur6.akam.net`
+```
+Location
+Country:The Netherlands (NL)
+Continent: Europe (EU)
+Coordinates: 52.3824 (lat) / 4.8995 (long)
+Time: 2027-01-01 00:45:06 (Europe/Amsterdam)
+Network
+IP address: 2.22.230.64
+Hostname: ns2-64.akam.net
+Provider: Akamai International B.V.
+ASN 21342
+```
+
+![https://media.defense.gov/2025/Nov/13/2003820335/825/780/0/251113-D-FN350-2120.JPG](https://d2cto119c3bgok.cloudfront.net/thumbs/photos/2511/9386272/1000w_q95.jpg)
+
+# NS Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| war.gov | 86400 | eur6.akam.net. | 
+| war.gov | 86400 | usc5.akam.net. | 
+| war.gov | 86400 | use2.akam.net. | 
+| war.gov | 86400 | use9.akam.net. | 
+| war.gov | 86400 | asia2.akam.net. | 
+| war.gov | 86400 | asia3.akam.net. | 
+| war.gov | 86400 | ns1-95.akam.net. | 
+| war.gov | 86400 | ns1-116.akam.net. | 
 
 
 <blockquote class="twitter-tweet" data-theme="dark"><p lang="en" dir="ltr">Tomorrow is the last day to give in 2026. 🧡
