@@ -5,9 +5,117 @@ layout: default
 
 ## [@NASA-JPL @EOSDiS-NASA](https://youtu.be/6-lCYmTRvQQ?t=1): 
 ### Rashard KElly @CiTYOFLOSANGELES @NASA FLOOD MONiTORiNG Report
+![https://web.archive.org/web/20000815061534im_/http://www.lacity.org/update.gif](https://web.archive.org/web/20000815061534im_/http://www.lacity.org/update.gif)
+## Incoming Los Angeles mayor appoints all-women leadership team
+@cityoflosangeles @deptofwar verify ipv6 Traffick @guardian for [lacity.gov](https://dnschecker.org/all-dns-records-of-domain.php?query=lacity.gov&rtype=ALL&dns=cloudflare) / [lacity.org](https://www.nslookup.io/domains/lacity.org./dns-records/#google)
+@Cisagov @nasa-jpl [@CiTYOFLOSANGELES](https://web.archive.org/web/20000304002645/http://www.lacity.org/) still has some .org websites and email hosted and they are on Akamai servers in virginia `Coordinates: 39.0469 (lat) / -77.4903 (long)` @usgs @doug-newman-nasa at least 2, but that's a [High Availability @brocade](https://community.broadcom.com/vmware-cloud-foundation/discussion/vsphere-high-availability-2-hosts) setup and thus likely very planned 
+
+```
+Location
+City: Ashburn
+Region: Virginia (VA)
+Postal code: 20149
+Country: United States (US)
+Continent: North America (NA)
+Metro code:511
+Coordinates: 39.0469 (lat) / -77.4903 (long)
+Time: 2026-12-31 19:17:41 (America/New_York)
+Network
+IP address: 23.48.104.134
+Hostname a23-48-104-134.deploy.static.akamaitechnologies.com
+Provider:Akamai International B.V.
+ASN20940
+```
+MX5 recordsRaw 
+
+AS15169
+IPv6 2a00:1450:400c:c23::1bWHOIS
+EU Metro Frontend
+
+
+![https://higherlogicdownload.s3.amazonaws.com/BROADCOM/VMW_images/56910i752253F9E2C5A7B3.png](https://higherlogicdownload.s3.amazonaws.com/BROADCOM/VMW_images/56910i752253F9E2C5A7B3.png) 
+
+![https://i.guim.co.uk/img/media/de0553be8f1e9959d7a8cc2b36c929f7d7aa7bef/1044_0_5609_4488/master/5609.jpg?width=620&dpr=1&s=none&crop=none](https://i.guim.co.uk/img/media/de0553be8f1e9959d7a8cc2b36c929f7d7aa7bef/1044_0_5609_4488/master/5609.jpg?width=620&dpr=1&s=none&crop=none) 
+
+<img   alt="image" src="https://github.com/user-attachments/assets/ba09321b-84df-45a1-aab1-323b758b47e9" />
+
+
+aS15169
+IPv6
+2a00:1450:400b:c02::1aWHOIS
+EU Metro Frontend
+
+
+AS15169
+IPv6
+2800:3f0:4003:c14::1bWHOIS
+Google Argentina SRL
+
+
+
+AS15169
+IPv6: 2a00:1450:4009:c0f::1aWHOIS
+EU Metro Frontend
+
+
+
+<img   alt="image" src="https://github.com/user-attachments/assets/fe11726a-3a66-46ad-a2c7-cb3acc9cec51" />
+
+# A Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| lacity.gov | 22076 | 23.48.203.43 | 
+| lacity.gov | 22076 | 23.48.203.37 | 
+
+# MX Records 
+
+| Name | TTL | Data | Address | Preferences | 
+|------|-----|------|---------|-------------|
+| lacity.gov | 3600 | 142.251.179.26 | aspmx.l.google.com. | 1 | 
+| lacity.gov | 3600 | 172.253.157.27 | alt4.aspmx.l.google.com. | 10 | 
+| lacity.gov | 3600 | 172.253.116.27 | alt2.aspmx.l.google.com. | 5 | 
+| lacity.gov | 3600 | 192.178.234.26 | alt1.aspmx.l.google.com. | 5 | 
+| lacity.gov | 3600 | 192.178.223.27 | alt3.aspmx.l.google.com. | 10 | 
+
+# NS Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| lacity.gov | 86400 | ns2.dnsmadeeasy.com. | 
+| lacity.gov | 86400 | ns0.dnsmadeeasy.com. | 
+| lacity.gov | 86400 | ns3.dnsmadeeasy.com. | 
+| lacity.gov | 86400 | ns4.dnsmadeeasy.com. | 
+| lacity.gov | 86400 | ns1.dnsmadeeasy.com. | 
+
+# SOA Records 
+
+| Name | TTL | Mname | Rname | Serial | Refresh | Retry | Expire | 
+|------|-----|-------|-------|--------|---------|-------|--------|
+| lacity.gov | 86400 | ns10.digicertdns.com. | dns.digicertdns.com. | 2009061322 | 43200 | 3600 | 1209600 | 
+
+# TXT Records 
+
+| Name | TTL | Data | 
+|------|-----|------|
+| lacity.gov | "3600" | "lucid-verification=!Sy4WneQkIq$" | 
+| lacity.gov | "3600" | "ms-domain-verification=a2e776d7-74c5-436e-9a58-a5771f8aa7fb" | 
+| lacity.gov | "3600" | "google-site-verification=gEBi2bgm0053bjwPWNKXVb7tBC81-EZ5M3XzErE8EFc" | 
+| lacity.gov | "3600" | "omnissa-connect-verification-074bd3d9-a8e2-4595-beed-2b73f378fadc" | 
+| lacity.gov | "3600" | "v=spf1 include:_spf.google.com -all" | 
+| lacity.gov | "3600" | "google-site-verification=xvnsMe8Sc3LM_muzNrsFL7PqXACKRIl-IynS3e4CAEE" | 
+
+
+
+<blockquote class="twitter-tweet" data-theme="dark"><p lang="en" dir="ltr">Tomorrow is the last day to give in 2026. 🧡
+
+If you have been meaning to give, this is the moment: https://t.co/0eRVHUUEEY https://t.co/LyHV1iIBpg</p>&mdash; Black Girls Code (@BlackGirlsCode) <a href="https://x.com/BlackGirlsCode/status/2138387348425486470?ref_src=twsrc%5Etfw">December 30, 2026</a></blockquote>
+
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 
 @CityOFLOSANGELES I want to wish [Anthony Capuano ](https://share.google/aimode/TrPRlC1yQtt4aW9do), staff a happy new year 💯 [@Rashardikelly @nasa / @eosdis-NASA @nasa-jpl](https://rashard-ecostress-jpl-iss.github.io/) The Yellow zones indicate places that have a recurring flooding issue, this map is from `Dec 16th, 2026` so the areas should be checks , [The North County Coast as well @nasa-jpl @weather-gov @la-county-isd](https://lance.modaps.eosdis.nasa.gov/flood/viewer/#d:2026-12-15,2026-12-15;l:modis_2day_flood_surface_water,viirs_2day_flood_surface_water,countries,earth;@-118.59,33.89,10.85z)
-[@cityoflosangeles lance.modaps.eosdis.nasa.gov/flood/viewer/#d:2026-12-15,2026-12-15;l:modis_2day_flood_surface_water,viirs_2day_flood_surface_water,countries,earth;@-118.108,33.716,13.153z @deptofwar @nasa-jpl @nasa ](https://lance.modaps.eosdis.nasa.gov/flood/viewer/#d:2026-12-15,2026-12-15;l:modis_2day_flood_surface_water,viirs_2day_flood_surface_water,countries,earth;@-118.108,33.716,13.153z)
+[@cityoflosangeles lance.modaps.eosdis.nasa.gov/flood/viewer/#d:2026-12-15,2026-12-15;l:modis_2day_flood_surface_water,viirs_2day_flood_surface_water,countries,earth;@-118.108,33.716,13.153z @deptofwar @nasa-jpl @nasa ](https://lance.modaps.eosdis.nasa.gov/flood/viewer/#d:2026-12-15,2026-12-15;l:modis_2day_flood_surface_water,viirs_2day_flood_surface_water,countries,earth;@-118.108,33.716,13.153z) /// @blackgirlscode happy new year 💯   WASHINGTON, D.C., DISTRICT OF COLUMBIA, UNITED STATES
+11.13.2025 [@nasas-jpl @eosdis-nasa Hegseth Installs War Department Sign `READ` ](https://www.dvidshub.net/image/9386272/sw-hegseth-installs-war-department-sign)
 <img  alt="image" src="https://github.com/user-attachments/assets/515a79fc-c816-46e1-9d27-37d42eaa31d2" />
 
 [🌎EARTHDATA_ earth.jpl.nasa.gov/](https://earth.jpl.nasa.gov/)
