@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-
+[MORE DNS](https://github.com/Virtiserv000/virtiserv000.github.io/blob/master/another-page.md)
 @Deptofwar what is legal polygamy and why are you guys using  akami servers for name services period? is it for trouble shooting in [The NEtherLands @mercedes-benz @whitehouse](https://dnschecker.org/all-dns-records-of-domain.php?query=war.gov&rtype=ALL&dns=cloudflare)? 
 [@nasa-pds share with a black Muslim personally](https://www.war.gov/UFO/) /// [@fema `relationship values` something is wrong `Katie Miller praised Pete Hegseth as a great husband. Critics mockingly reminded her he’s on his third wife`](https://www.independent.co.uk/news/world/americas/us-politics/katie-miller-pete-hegseth-marriages-b3110758.html)
 `https://tools.keycdn.com/geo?host=eur6.akam.net`
